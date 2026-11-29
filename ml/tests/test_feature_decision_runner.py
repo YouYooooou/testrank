@@ -79,7 +79,9 @@ class FeatureDecisionRunnerTests(unittest.TestCase):
 
         self.fixture.assert_recorded(result)
         self.assertEqual(result["status"], "collected")
-        record.assert_called_once_with(self.fixture.database.resolve(), "run-1", ["example.A", "example.B"])
+        record.assert_called_once_with(
+            self.fixture.database.resolve(), "run-1", ["example.A", "example.B"], candidate_selection=None
+        )
         self.assertEqual(events, ["decision-before-executor", "decision-before-spawn"])
         self.assertEqual(self.decision_rows(), saved_before_spawn)
         self.assert_decision_payload(result)
@@ -131,7 +133,9 @@ class FeatureDecisionRunnerTests(unittest.TestCase):
              patch.object(runner, "_provenance") as provenance, \
              patch.object(runner, "_spawn") as spawn:
             result = self.capture()
-        record.assert_called_once_with(self.fixture.database.resolve(), "run-1", ["example.A", "example.B"])
+        record.assert_called_once_with(
+            self.fixture.database.resolve(), "run-1", ["example.A", "example.B"], candidate_selection=None
+        )
         provenance.assert_not_called()
         spawn.assert_not_called()
         self.assertEqual(result["status"], "failed")
