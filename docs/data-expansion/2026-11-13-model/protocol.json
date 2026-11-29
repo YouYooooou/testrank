@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "kind": "fixed_shadow_model_campaign",
+  "recorded_at_utc": "2026-11-13T15:09:26.062025+00:00",
+  "previous_snapshot_sha256": "f4854aa43e94bb272054f7a7882fa357e00c920ec8eafb3f5b00a61efcea98e0",
+  "previous_split_sha256": "657564601f6dff1f5ca6966142cd9493fdf64628b17faee2761bfe4072030f7b",
+  "registry_rows_before": {
+    "runs": 32,
+    "run_reports": 266,
+    "observations": 266,
+    "provenance": 128,
+    "decisions": 29
+  },
+  "model_path": "data/processed/models/2026-11-13/logistic.json",
+  "model_sha256": "7a51b9387a7b922ecb43ab6329c5ae78237f92a37c0f508a95a0d5a28b7df2df",
+  "script_sha256": "726fd2d815ccd6ce21db520c8b989f1db05cc0f1f8daf0ad16ae8ad6f562effe",
+  "common_sha256": "50ee9690911120519150a6f591b152f3f8984c30bb13adfca5c1549e75a4911c",
+  "pipeline_sha256": {
+    "run_maven_capture.py": "2c62e0e5ad005cb0d59841bae1bba5098036809890ed0ee7b4734ad30aed1bca",
+    "collect_prospective.py": "1989ef33645b36c7fd41b28cbee2d0d369792f36dd2755d71459048bc69f1b25",
+    "prospective_features.py": "93bc120aa8bb8f2745cac46edb31957ede15ff2b472c9df6c3b299b04ebeab71",
+    "comparison_plan.py": "8717e6c64e0c7e3ef1144d1304f4ff6b08b2cfa2ab5e803ad69e72c4b426d6e3",
+    "evaluate_comparisons.py": "034c9bfbd4369cc9fa2da59bf4fad364ac683d3be65d71f1267b71537c4c6768",
+    "qualify_prospective.py": "ae23de3581882360afd2b9ee2c7d0d03328406bcc608cc7dfaf4275c678c4215",
+    "prepare_temporal_split.py": "2a57da82fe2c31b87a24e6d0168534113d25421123916ae25230d66b78a8a8df",
+    "rank_tests.py": "b72e6fe6117089c6517b98c3ed82d14a099da3a7bf6c0f4dc3343d52889b6613",
+    "target_snapshot.py": "0671c4a7f1588c9c9814e9227a80bf0236083e4355f4462d3a217ebc197ce3be"
+  },
+  "projects": {
+    "LittleProxy": {
+      "project": "adamfisk@LittleProxy",
+      "source": "C:\\testrank-workspaces\\2026-11-09-balanced\\LittleProxy",
+      "fork_count": null,
+      "classes": [
+        "org.littleshoot.proxy.impl.ProxyUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.StopProxyTest"
+      ],
+      "source_head": "b92ed54a99cc18125cf074d803aac511ba9216c9",
+      "workspace": "C:\\testrank-workspaces\\2026-11-13-model\\LittleProxy"
+    },
+    "jade4j": {
+      "project": "neuland@jade4j",
+      "source": "C:\\testrank-workspaces\\2026-11-08\\jade4j",
+      "fork_count": 0,
+      "classes": [
+        "de.neuland.jade4j.model.JadeModelTest",
+        "de.neuland.jade4j.parser.AssignmentParserTest",
+        "de.neuland.jade4j.parser.PathHelperTest",
+        "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+        "de.neuland.jade4j.util.CharacterParserTest",
+        "de.neuland.jade4j.util.ArgumentSplitterTest"
+      ],
+      "source_head": "bb914e57b23e0fd5485f5b971a711fe103839335",
+      "workspace": "C:\\testrank-workspaces\\2026-11-13-model\\jade4j"
+    }
+  },
+  "runs": [
+    {
+      "run_id": "LittleProxy-model-20261113-01-d1dffa8",
+      "project_key": "LittleProxy",
+      "project": "adamfisk@LittleProxy",
+      "head": "d1dffa874e953493d371a587fcf89d1439aeb31d",
+      "parent": "43ee962b0bb8f107409943670d49def683c2c082",
+      "workspace": "C:\\testrank-workspaces\\2026-11-13-model\\LittleProxy",
+      "candidate_classes": [
+        "org.littleshoot.proxy.impl.ProxyUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.StopProxyTest"
+      ],
+      "fork_count": null,
+      "source_sha256": {
+        "pom.xml": "7cc0c3361a8ff6c30d8f4216f3c572b024ef3fd847f71b7c427056e4b7d494e3",
+        "src/test/java/org/littleshoot/proxy/impl/ProxyUtilsTest.java": "ef4652a06caba4d335a8d4670dcf6406ca025eff13d30ca0adf40e58995e7fd1",
+        "src/test/java/org/littleshoot/proxy/impl/ProxyToServerConnectionUtilsTest.java": "06a315a0ac8475c1a58ccf8ba42e2d3bc36e23ed15983d912de0b62a03f64ce5",
+        "src/test/java/org/littleshoot/proxy/ProxyHeadersTest.java": "9f0f96c2c5c3211d3a4d01bde72853a1a6edd8e8c9c498c8ff3c922c26dd5fe2",
+        "src/test/java/org/littleshoot/proxy/StopProxyTest.java": "ec3d307ee43acfa3b711562b64dc382da10c11fae413adc0d93c0a3a871ee868"
+      }
+    },
+    {
+      "run_id": "jade4j-model-20261113-02-4d5dacb",
+      "project_key": "jade4j",
+      "project": "neuland@jade4j",
+      "head": "4d5dacbac2b3a42f9e9d13194d6794d44387b2be",
+      "parent": "bb914e57b23e0fd5485f5b971a711fe103839335",
+      "workspace": "C:\\testrank-workspaces\\2026-11-13-model\\jade4j",
+      "candidate_classes": [
+        "de.neuland.jade4j.model.JadeModelTest",
+        "de.neuland.jade4j.parser.AssignmentParserTest",
+        "de.neuland.jade4j.parser.PathHelperTest",
+        "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+        "de.neuland.jade4j.util.CharacterParserTest",
+        "de.neuland.jade4j.util.ArgumentSplitterTest"
+      ],
+      "fork_count": 0,
+      "source_sha256": {
+        "pom.xml": "f188dedb160c6e219e6e9f28b27247e7a3a46d740c6b28ede373a4a4bd0f1cb2",
+        "src/test/java/de/neuland/jade4j/model/JadeModelTest.java": "d1e4c88249fc3909a678d8f329a52c4ca8daa23a43a4597d4cbc55da9a2dcb53",
+        "src/test/java/de/neuland/jade4j/parser/AssignmentParserTest.java": "19ede71662679541a3befe26a2ee181b9870eb95ea71aacee50f82cb8669f9f6",
+        "src/test/java/de/neuland/jade4j/parser/PathHelperTest.java": "9d71b5afce879600d84c34c801d26e5c7082e92883be3ff2a060ad780b97e2d1",
+        "src/test/java/de/neuland/jade4j/parser/expression/BooleanUtilTest.java": "93cdfa5e5904b5f8ed37f04a1cc16112e9713706991c7b663ae4a4ea9460c243",
+        "src/test/java/de/neuland/jade4j/util/CharacterParserTest.java": "4b83d0099d73397d853652b815adbf5967d3adb8449a6c8ae4bc892c3a76726b",
+        "src/test/java/de/neuland/jade4j/util/ArgumentSplitterTest.java": "6c123288a2c6d47be06fffbd4650a1133d84ec58c6cc05fe6dd03aa9ea4d3dfb"
+      }
+    },
+    {
+      "run_id": "LittleProxy-model-20261113-03-070e6c1",
+      "project_key": "LittleProxy",
+      "project": "adamfisk@LittleProxy",
+      "head": "070e6c11574ebd1b0c2edb5f87421664d8b8db18",
+      "parent": "d1dffa874e953493d371a587fcf89d1439aeb31d",
+      "workspace": "C:\\testrank-workspaces\\2026-11-13-model\\LittleProxy",
+      "candidate_classes": [
+        "org.littleshoot.proxy.impl.ProxyUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.StopProxyTest"
+      ],
+      "fork_count": null,
+      "source_sha256": {
+        "pom.xml": "7cc0c3361a8ff6c30d8f4216f3c572b024ef3fd847f71b7c427056e4b7d494e3",
+        "src/test/java/org/littleshoot/proxy/impl/ProxyUtilsTest.java": "ef4652a06caba4d335a8d4670dcf6406ca025eff13d30ca0adf40e58995e7fd1",
+        "src/test/java/org/littleshoot/proxy/impl/ProxyToServerConnectionUtilsTest.java": "06a315a0ac8475c1a58ccf8ba42e2d3bc36e23ed15983d912de0b62a03f64ce5",
+        "src/test/java/org/littleshoot/proxy/ProxyHeadersTest.java": "9f0f96c2c5c3211d3a4d01bde72853a1a6edd8e8c9c498c8ff3c922c26dd5fe2",
+        "src/test/java/org/littleshoot/proxy/StopProxyTest.java": "ec3d307ee43acfa3b711562b64dc382da10c11fae413adc0d93c0a3a871ee868"
+      }
+    },
+    {
+      "run_id": "jade4j-model-20261113-04-8ba7aa4",
+      "project_key": "jade4j",
+      "project": "neuland@jade4j",
+      "head": "8ba7aa49d2bbf8c7b44abd24893ac20aeda088dc",
+      "parent": "4d5dacbac2b3a42f9e9d13194d6794d44387b2be",
+      "workspace": "C:\\testrank-workspaces\\2026-11-13-model\\jade4j",
+      "candidate_classes": [
+        "de.neuland.jade4j.model.JadeModelTest",
+        "de.neuland.jade4j.parser.AssignmentParserTest",
+        "de.neuland.jade4j.parser.PathHelperTest",
+        "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+        "de.neuland.jade4j.util.CharacterParserTest",
+        "de.neuland.jade4j.util.ArgumentSplitterTest"
+      ],
+      "fork_count": 0,
+      "source_sha256": {
+        "pom.xml": "32e5c79c0bace25f5a37b2a066da15452525712bf232d3f75c6705ed059bc3ad",
+        "src/test/java/de/neuland/jade4j/model/JadeModelTest.java": "d1e4c88249fc3909a678d8f329a52c4ca8daa23a43a4597d4cbc55da9a2dcb53",
+        "src/test/java/de/neuland/jade4j/parser/AssignmentParserTest.java": "19ede71662679541a3befe26a2ee181b9870eb95ea71aacee50f82cb8669f9f6",
+        "src/test/java/de/neuland/jade4j/parser/PathHelperTest.java": "9d71b5afce879600d84c34c801d26e5c7082e92883be3ff2a060ad780b97e2d1",
+        "src/test/java/de/neuland/jade4j/parser/expression/BooleanUtilTest.java": "93cdfa5e5904b5f8ed37f04a1cc16112e9713706991c7b663ae4a4ea9460c243",
+        "src/test/java/de/neuland/jade4j/util/CharacterParserTest.java": "4b83d0099d73397d853652b815adbf5967d3adb8449a6c8ae4bc892c3a76726b",
+        "src/test/java/de/neuland/jade4j/util/ArgumentSplitterTest.java": "6c123288a2c6d47be06fffbd4650a1133d84ec58c6cc05fe6dd03aa9ea4d3dfb"
+      }
+    }
+  ],
+  "comparison_seed": 20261101,
+  "baseline_orders": [
+    "selector_declared",
+    "random_seeded",
+    "history_failure_first",
+    "short_history_duration_first",
+    "changed_name_proximity_first"
+  ],
+  "maven": "mvn",
+  "java_home": "data/processed/tools/temurin8/jdk8u504-b01",
+  "requested_heap_mib": 512,
+  "timeout_seconds": 420,
+  "history_policy": "New isolated clones: no imported history; only already received results of this project's earlier capture may contribute.",
+  "selection_policy": "Four previously uncollected project/commit pairs fixed in source, with fixed test classes. DirectRequestTest omitted before results to avoid a historically volatile network-timing class. No fault injection, retraining or automatic extension.",
+  "metric_policy": "First failing class rank, rank divided by population size, and recall at ceil(20%); NULL when no failure. Per-run paired comparison of model and five frozen baseline orders.",
+  "claim_limits": "Selected local historical versions, not representative validation, not live CI. Scores precede each test process but are never applied as an order. Observed outcomes may depend on actual test order.",
+  "stop_policy": "Keep complete test failures and safe infrastructure failures; stop on unconfirmed process stop, interruption, or a failed pre-test scoring/launch. Never add captures based on results."
+}

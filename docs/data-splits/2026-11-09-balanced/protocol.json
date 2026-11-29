@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "temporal_split_protocol",
+  "policy_version": "prospective-temporal-components-v1",
+  "retrospective": true,
+  "heldout_blind": false,
+  "history_mode": "progressive_observed_history_frozen_parameters",
+  "partition_unit": "overlap_components_of_project_commit_groups",
+  "weights": {
+    "train": 60,
+    "validation": 20,
+    "test": 20
+  },
+  "allocation_rule": "floor_train_validation_min1_test_remainder_v1",
+  "allow_legacy_supervised_history": true,
+  "minimum_support": {
+    "train": {
+      "groups": 3,
+      "positive_groups": 2,
+      "negative_rows": 1
+    },
+    "validation": {
+      "groups": 2,
+      "positive_groups": 2,
+      "negative_rows": 1
+    },
+    "test": {
+      "groups": 2,
+      "positive_groups": 2,
+      "negative_rows": 1
+    }
+  },
+  "purpose": "New expanding-window retrospective preparation; earlier validation/test become training. No model is frozen or trained.",
+  "rules": [
+    "Group all clones/repeats by project and full commit, including ineligible members in interval bounds.",
+    "An unknown availability in any member quarantines that group; initial row exclusions remain exclusions.",
+    "Merge overlapping/touching group intervals transitively, including equality because labels must precede decisions strictly.",
+    "Only groups with eligible rows consume allocation slots. Fewer than three time components creates no partitions.",
+    "Allocate chronologically without consulting labels; percentages concern components, never rows.",
+    "Keep the recorded pre-execution features. In held-out periods, only already received outcomes may update history; future model parameters stay frozen.",
+    "Reconcile recorded contributing histories with the immutable registry; reject diagnostic contributors and future-partition dependencies.",
+    "Explicit feature allowlist excludes current outcomes, current durations, failure counts and cause annotations.",
+    "Report support after allocation without tuning the split for positives; existing outcomes have already been inspected."
+  ],
+  "recorded_at": "2026-11-09T09:23:57.456223+00:00",
+  "client_date": "2026-11-09",
+  "source_sha256": "e67b0f8ca33a4daf7393395eb97f19d9a35458db11d9ab75aad967ca47d156cc",
+  "collection_plan_sha256": "82320167165d2d27e35ebbce509a5d778da0b087758fa7349a897d4fcd45e8a0",
+  "collection_plan_recorded_at": "2026-11-09T09:11:14.515971+00:00",
+  "previous_split_sha256": "019a2f1e8b86d1707a41e01d1d8368d79ae1f9f9b7c1f21a4aeebb36d2797c40",
+  "previous_holdout_is_not_preserved_in_new_training": true
+}

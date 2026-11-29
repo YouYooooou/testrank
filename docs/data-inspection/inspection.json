@@ -1,0 +1,1057 @@
+{
+  "schema_version": 1,
+  "scope": "full_dataset",
+  "discovered_projects": 20,
+  "label": "failures > 0 or errors > 0 (class execution)",
+  "commit_mapping": {
+    "available": true,
+    "invalid_rows": 0,
+    "commit_column": "git_commit_id"
+  },
+  "projects": [
+    {
+      "project": "CloudifySource@cloudify",
+      "raw": {
+        "file_bytes": 23922628,
+        "rows": 295141,
+        "valid_rows": 295132,
+        "invalid_rows": 9,
+        "jobs": 5206,
+        "failed_jobs": 563,
+        "tests": 118,
+        "failed_test_executions": 701,
+        "zero_duration_rows": 11989,
+        "non_java_style_rows": 0,
+        "failure_rate": 0.0023752083813344538,
+        "failed_job_rate": 0.10814444871302344,
+        "total_duration_seconds": 475169.28499984904,
+        "methods": {
+          "count": 1018543,
+          "failures": 318,
+          "errors": 1191,
+          "skipped": 24223
+        },
+        "invalid_reasons": {
+          "invalid_duration": 9
+        },
+        "invalid_examples": [
+          {
+            "line": 17511,
+            "reason": "invalid_duration"
+          },
+          {
+            "line": 32808,
+            "reason": "invalid_duration"
+          },
+          {
+            "line": 94881,
+            "reason": "invalid_duration"
+          },
+          {
+            "line": 115787,
+            "reason": "invalid_duration"
+          },
+          {
+            "line": 214018,
+            "reason": "invalid_duration"
+          }
+        ],
+        "duplicates_checked": false
+      },
+      "build_mapping": {
+        "available": true,
+        "jobs_mapped": 496,
+        "jobs_unmapped": 4710,
+        "builds": 496,
+        "failed_builds": 496,
+        "jobs_with_multiple_builds": 0,
+        "invalid_rows": 0,
+        "timestamps_available": false
+      },
+      "warnings": [
+        "Invalid result rows were excluded from statistics; inspect the examples.",
+        "Some valid raw jobs have no build mapping.",
+        "Some executions have zero duration; assess timing quality before evaluating time savings.",
+        "Some valid raw jobs have no commit mapping.",
+        "Some jobs map to several commits; the complete relationship must be preserved."
+      ],
+      "commits": {
+        "jobs_mapped": 4973,
+        "jobs_unmapped": 233,
+        "distinct_commits": 5987,
+        "jobs_with_multiple_commits": 467
+      }
+    },
+    {
+      "project": "DSpace@DSpace",
+      "raw": {
+        "file_bytes": 14734090,
+        "rows": 210091,
+        "valid_rows": 210091,
+        "invalid_rows": 0,
+        "jobs": 3338,
+        "failed_jobs": 223,
+        "tests": 106,
+        "failed_test_executions": 3762,
+        "zero_duration_rows": 936,
+        "non_java_style_rows": 0,
+        "failure_rate": 0.01790652621959056,
+        "failed_job_rate": 0.06680647094068304,
+        "total_duration_seconds": 445892.95899998525,
+        "methods": {
+          "count": 2363919,
+          "failures": 2649,
+          "errors": 5275,
+          "skipped": 0
+        },
+        "invalid_reasons": {},
+        "invalid_examples": [],
+        "duplicates_checked": false
+      },
+      "build_mapping": {
+        "available": true,
+        "jobs_mapped": 82,
+        "jobs_unmapped": 3256,
+        "builds": 82,
+        "failed_builds": 82,
+        "jobs_with_multiple_builds": 0,
+        "invalid_rows": 0,
+        "timestamps_available": false
+      },
+      "warnings": [
+        "Some valid raw jobs have no build mapping.",
+        "Some executions have zero duration; assess timing quality before evaluating time savings.",
+        "Some valid raw jobs have no commit mapping.",
+        "Some jobs map to several commits; the complete relationship must be preserved."
+      ],
+      "commits": {
+        "jobs_mapped": 1929,
+        "jobs_unmapped": 1409,
+        "distinct_commits": 2440,
+        "jobs_with_multiple_commits": 234
+      }
+    },
+    {
+      "project": "Graylog2@graylog2-server",
+      "raw": {
+        "file_bytes": 106946453,
+        "rows": 1373749,
+        "valid_rows": 1373749,
+        "invalid_rows": 0,
+        "jobs": 10622,
+        "failed_jobs": 263,
+        "tests": 324,
+        "failed_test_executions": 431,
+        "zero_duration_rows": 18986,
+        "non_java_style_rows": 0,
+        "failure_rate": 0.0003137399918034517,
+        "failed_job_rate": 0.02475993221615515,
+        "total_duration_seconds": 9425833.056001479,
+        "methods": {
+          "count": 10018506,
+          "failures": 589,
+          "errors": 495,
+          "skipped": 83834
+        },
+        "invalid_reasons": {},
+        "invalid_examples": [],
+        "duplicates_checked": false
+      },
+      "build_mapping": {
+        "available": true,
+        "jobs_mapped": 247,
+        "jobs_unmapped": 10375,
+        "builds": 165,
+        "failed_builds": 165,
+        "jobs_with_multiple_builds": 0,
+        "invalid_rows": 0,
+        "timestamps_available": false
+      },
+      "warnings": [
+        "Some valid raw jobs have no build mapping.",
+        "Some executions have zero duration; assess timing quality before evaluating time savings.",
+        "Some valid raw jobs have no commit mapping.",
+        "Some jobs map to several commits; the complete relationship must be preserved."
+      ],
+      "commits": {
+        "jobs_mapped": 8384,
+        "jobs_unmapped": 2238,
+        "distinct_commits": 6041,
+        "jobs_with_multiple_commits": 1186
+      }
+    },
+    {
+      "project": "SonarSource@sonarqube",
+      "raw": {
+        "file_bytes": 1322598271,
+        "rows": 17134773,
+        "valid_rows": 17134772,
+        "invalid_rows": 1,
+        "jobs": 53307,
+        "failed_jobs": 3138,
+        "tests": 3365,
+        "failed_test_executions": 10968,
+        "zero_duration_rows": 1317327,
+        "non_java_style_rows": 0,
+        "failure_rate": 0.0006401018933896523,
+        "failed_job_rate": 0.05886656536664978,
+        "total_duration_seconds": 17720694.045486722,
+        "methods": {
+          "count": 103848959,
+          "failures": 11252,
+          "errors": 24963,
+          "skipped": 234191
+        },
+        "invalid_reasons": {
+          "invalid_duration": 1
+        },
+        "invalid_examples": [
+          {
+            "line": 2104787,
+            "reason": "invalid_duration"
+          }
+        ],
+        "duplicates_checked": false
+      },
+      "build_mapping": {
+        "available": true,
+        "jobs_mapped": 620,
+        "jobs_unmapped": 52687,
+        "builds": 489,
+        "failed_builds": 489,
+        "jobs_with_multiple_builds": 0,
+        "invalid_rows": 0,
+        "timestamps_available": false
+      },
+      "warnings": [
+        "Invalid result rows were excluded from statistics; inspect the examples.",
+        "Some valid raw jobs have no build mapping.",
+        "Some executions have zero duration; assess timing quality before evaluating time savings.",
+        "Some valid raw jobs have no commit mapping.",
+        "Some jobs map to several commits; the complete relationship must be preserved."
+      ],
+      "commits": {
+        "jobs_mapped": 20986,
+        "jobs_unmapped": 32321,
+        "distinct_commits": 5442,
+        "jobs_with_multiple_commits": 5977
+      }
+    },
+    {
+      "project": "adamfisk@LittleProxy",
+      "raw": {
+        "file_bytes": 1209894,
+        "rows": 15799,
+        "valid_rows": 15799,
+        "invalid_rows": 0,
+        "jobs": 581,
+        "failed_jobs": 77,
+        "tests": 52,
+        "failed_test_executions": 187,
+        "zero_duration_rows": 806,
+        "non_java_style_rows": 0,
+        "failure_rate": 0.011836192164061017,
+        "failed_job_rate": 0.13253012048192772,
+        "total_duration_seconds": 76845.53499999951,
+        "methods": {
+          "count": 67692,
+          "failures": 74,
+          "errors": 1015,
+          "skipped": 1025
+        },
+        "invalid_reasons": {},
+        "invalid_examples": [],
+        "duplicates_checked": false
+      },
+      "build_mapping": {
+        "available": true,
+        "jobs_mapped": 62,
+        "jobs_unmapped": 519,
+        "builds": 62,
+        "failed_builds": 62,
+        "jobs_with_multiple_builds": 0,
+        "invalid_rows": 0,
+        "timestamps_available": false
+      },
+      "warnings": [
+        "Some valid raw jobs have no build mapping.",
+        "Some executions have zero duration; assess timing quality before evaluating time savings.",
+        "Some valid raw jobs have no commit mapping.",
+        "Some jobs map to several commits; the complete relationship must be preserved."
+      ],
+      "commits": {
+        "jobs_mapped": 431,
+        "jobs_unmapped": 150,
+        "distinct_commits": 343,
+        "jobs_with_multiple_commits": 51
+      }
+    },
+    {
+      "project": "apache@sling",
+      "raw": {
+        "file_bytes": 138546984,
+        "rows": 1555645,
+        "valid_rows": 1555645,
+        "invalid_rows": 0,
+        "jobs": 8552,
+        "failed_jobs": 4815,
+        "tests": 673,
+        "failed_test_executions": 7686,
+        "zero_duration_rows": 31622,
+        "non_java_style_rows": 0,
+        "failure_rate": 0.004940715908835242,
+        "failed_job_rate": 0.5630261927034612,
+        "total_duration_seconds": 6173838.891999682,
+        "methods": {
+          "count": 8644053,
+          "failures": 11585,
+          "errors": 51488,
+          "skipped": 19460
+        },
+        "invalid_reasons": {},
+        "invalid_examples": [],
+        "duplicates_checked": false
+      },
+      "build_mapping": {
+        "available": true,
+        "jobs_mapped": 812,
+        "jobs_unmapped": 7740,
+        "builds": 812,
+        "failed_builds": 812,
+        "jobs_with_multiple_builds": 0,
+        "invalid_rows": 0,
+        "timestamps_available": false
+      },
+      "warnings": [
+        "Some valid raw jobs have no build mapping.",
+        "Some executions have zero duration; assess timing quality before evaluating time savings.",
+        "Some valid raw jobs have no commit mapping.",
+        "Some jobs map to several commits; the complete relationship must be preserved."
+      ],
+      "commits": {
+        "jobs_mapped": 1403,
+        "jobs_unmapped": 7149,
+        "distinct_commits": 13376,
+        "jobs_with_multiple_commits": 93
+      }
+    },
+    {
+      "project": "brettwooldridge@HikariCP",
+      "raw": {
+        "file_bytes": 2825388,
+        "rows": 46995,
+        "valid_rows": 46995,
+        "invalid_rows": 0,
+        "jobs": 1662,
+        "failed_jobs": 132,
+        "tests": 23,
+        "failed_test_executions": 417,
+        "zero_duration_rows": 2146,
+        "non_java_style_rows": 0,
+        "failure_rate": 0.00887328439195659,
+        "failed_job_rate": 0.07942238267148015,
+        "total_duration_seconds": 98542.6259999961,
+        "methods": {
+          "count": 195440,
+          "failures": 299,
+          "errors": 644,
+          "skipped": 0
+        },
+        "invalid_reasons": {},
+        "invalid_examples": [],
+        "duplicates_checked": false
+      },
+      "build_mapping": {
+        "available": true,
+        "jobs_mapped": 125,
+        "jobs_unmapped": 1537,
+        "builds": 125,
+        "failed_builds": 125,
+        "jobs_with_multiple_builds": 0,
+        "invalid_rows": 0,
+        "timestamps_available": false
+      },
+      "warnings": [
+        "Some valid raw jobs have no build mapping.",
+        "Some executions have zero duration; assess timing quality before evaluating time savings.",
+        "Some valid raw jobs have no commit mapping.",
+        "Some jobs map to several commits; the complete relationship must be preserved."
+      ],
+      "commits": {
+        "jobs_mapped": 1577,
+        "jobs_unmapped": 85,
+        "distinct_commits": 1628,
+        "jobs_with_multiple_commits": 116
+      }
+    },
+    {
+      "project": "deeplearning4j@deeplearning4j",
+      "raw": {
+        "file_bytes": 1174201,
+        "rows": 15511,
+        "valid_rows": 15511,
+        "invalid_rows": 0,
+        "jobs": 1038,
+        "failed_jobs": 587,
+        "tests": 174,
+        "failed_test_executions": 932,
+        "zero_duration_rows": 1705,
+        "non_java_style_rows": 0,
+        "failure_rate": 0.06008639030365547,
+        "failed_job_rate": 0.5655105973025049,
+        "total_duration_seconds": 492052.53099999024,
+        "methods": {
+          "count": 31987,
+          "failures": 112,
+          "errors": 1097,
+          "skipped": 1106
+        },
+        "invalid_reasons": {},
+        "invalid_examples": [],
+        "duplicates_checked": false
+      },
+      "build_mapping": {
+        "available": true,
+        "jobs_mapped": 566,
+        "jobs_unmapped": 472,
+        "builds": 566,
+        "failed_builds": 566,
+        "jobs_with_multiple_builds": 0,
+        "invalid_rows": 0,
+        "timestamps_available": false
+      },
+      "warnings": [
+        "Some valid raw jobs have no build mapping.",
+        "Some executions have zero duration; assess timing quality before evaluating time savings.",
+        "Some valid raw jobs have no commit mapping.",
+        "Some jobs map to several commits; the complete relationship must be preserved."
+      ],
+      "commits": {
+        "jobs_mapped": 982,
+        "jobs_unmapped": 56,
+        "distinct_commits": 948,
+        "jobs_with_multiple_commits": 66
+      }
+    },
+    {
+      "project": "doanduyhai@Achilles",
+      "raw": {
+        "file_bytes": 16610950,
+        "rows": 177366,
+        "valid_rows": 177366,
+        "invalid_rows": 0,
+        "jobs": 997,
+        "failed_jobs": 70,
+        "tests": 636,
+        "failed_test_executions": 774,
+        "zero_duration_rows": 9178,
+        "non_java_style_rows": 0,
+        "failure_rate": 0.004363857785595887,
+        "failed_job_rate": 0.07021063189568706,
+        "total_duration_seconds": 134480.71999997777,
+        "methods": {
+          "count": 1369290,
+          "failures": 207,
+          "errors": 5240,
+          "skipped": 2039
+        },
+        "invalid_reasons": {},
+        "invalid_examples": [],
+        "duplicates_checked": false
+      },
+      "build_mapping": {
+        "available": true,
+        "jobs_mapped": 27,
+        "jobs_unmapped": 970,
+        "builds": 23,
+        "failed_builds": 23,
+        "jobs_with_multiple_builds": 0,
+        "invalid_rows": 0,
+        "timestamps_available": false
+      },
+      "warnings": [
+        "Some valid raw jobs have no build mapping.",
+        "Some executions have zero duration; assess timing quality before evaluating time savings.",
+        "Some valid raw jobs have no commit mapping.",
+        "Some jobs map to several commits; the complete relationship must be preserved."
+      ],
+      "commits": {
+        "jobs_mapped": 773,
+        "jobs_unmapped": 224,
+        "distinct_commits": 733,
+        "jobs_with_multiple_commits": 162
+      }
+    },
+    {
+      "project": "dynjs@dynjs",
+      "raw": {
+        "file_bytes": 5006764,
+        "rows": 74741,
+        "valid_rows": 74741,
+        "invalid_rows": 0,
+        "jobs": 1020,
+        "failed_jobs": 55,
+        "tests": 85,
+        "failed_test_executions": 510,
+        "zero_duration_rows": 3586,
+        "non_java_style_rows": 0,
+        "failure_rate": 0.0068235640411554565,
+        "failed_job_rate": 0.05392156862745098,
+        "total_duration_seconds": 15824.148000002448,
+        "methods": {
+          "count": 861236,
+          "failures": 59,
+          "errors": 5278,
+          "skipped": 23782
+        },
+        "invalid_reasons": {},
+        "invalid_examples": [],
+        "duplicates_checked": false
+      },
+      "build_mapping": {
+        "available": true,
+        "jobs_mapped": 41,
+        "jobs_unmapped": 979,
+        "builds": 25,
+        "failed_builds": 25,
+        "jobs_with_multiple_builds": 0,
+        "invalid_rows": 0,
+        "timestamps_available": false
+      },
+      "warnings": [
+        "Some valid raw jobs have no build mapping.",
+        "Some executions have zero duration; assess timing quality before evaluating time savings.",
+        "Some valid raw jobs have no commit mapping.",
+        "Some jobs map to several commits; the complete relationship must be preserved."
+      ],
+      "commits": {
+        "jobs_mapped": 935,
+        "jobs_unmapped": 85,
+        "distinct_commits": 506,
+        "jobs_with_multiple_commits": 145
+      }
+    },
+    {
+      "project": "eclipse@jetty.project",
+      "raw": {
+        "file_bytes": 5128101,
+        "rows": 64113,
+        "valid_rows": 64113,
+        "invalid_rows": 0,
+        "jobs": 383,
+        "failed_jobs": 329,
+        "tests": 787,
+        "failed_test_executions": 417,
+        "zero_duration_rows": 568,
+        "non_java_style_rows": 0,
+        "failure_rate": 0.006504141125824716,
+        "failed_job_rate": 0.8590078328981723,
+        "total_duration_seconds": 194028.90199999718,
+        "methods": {
+          "count": 562331,
+          "failures": 574,
+          "errors": 674,
+          "skipped": 12107
+        },
+        "invalid_reasons": {},
+        "invalid_examples": [],
+        "duplicates_checked": false
+      },
+      "build_mapping": {
+        "available": true,
+        "jobs_mapped": 327,
+        "jobs_unmapped": 56,
+        "builds": 174,
+        "failed_builds": 174,
+        "jobs_with_multiple_builds": 0,
+        "invalid_rows": 0,
+        "timestamps_available": false
+      },
+      "warnings": [
+        "Some valid raw jobs have no build mapping.",
+        "Some executions have zero duration; assess timing quality before evaluating time savings.",
+        "Some valid raw jobs have no commit mapping.",
+        "Some jobs map to several commits; the complete relationship must be preserved."
+      ],
+      "commits": {
+        "jobs_mapped": 381,
+        "jobs_unmapped": 2,
+        "distinct_commits": 235,
+        "jobs_with_multiple_commits": 68
+      }
+    },
+    {
+      "project": "facebook@buck",
+      "raw": {
+        "file_bytes": 58350145,
+        "rows": 783990,
+        "valid_rows": 783990,
+        "invalid_rows": 0,
+        "jobs": 1148,
+        "failed_jobs": 479,
+        "tests": 894,
+        "failed_test_executions": 2293,
+        "zero_duration_rows": 620502,
+        "non_java_style_rows": 7765,
+        "failure_rate": 0.002924782203854641,
+        "failed_job_rate": 0.4172473867595819,
+        "total_duration_seconds": 1853963.0,
+        "methods": {
+          "count": 4652178,
+          "failures": 3994,
+          "errors": 0,
+          "skipped": 231516
+        },
+        "invalid_reasons": {},
+        "invalid_examples": [],
+        "duplicates_checked": false
+      },
+      "build_mapping": {
+        "available": true,
+        "jobs_mapped": 341,
+        "jobs_unmapped": 807,
+        "builds": 341,
+        "failed_builds": 341,
+        "jobs_with_multiple_builds": 0,
+        "invalid_rows": 0,
+        "timestamps_available": false
+      },
+      "warnings": [
+        "Some valid raw jobs have no build mapping.",
+        "Some test names start with //; verify compatibility with Java/Maven.",
+        "Some executions have zero duration; assess timing quality before evaluating time savings.",
+        "Some valid raw jobs have no commit mapping.",
+        "Some jobs map to several commits; the complete relationship must be preserved."
+      ],
+      "commits": {
+        "jobs_mapped": 855,
+        "jobs_unmapped": 293,
+        "distinct_commits": 2518,
+        "jobs_with_multiple_commits": 231
+      }
+    },
+    {
+      "project": "jOOQ@jOOQ",
+      "raw": {
+        "file_bytes": 4714395,
+        "rows": 83374,
+        "valid_rows": 83374,
+        "invalid_rows": 0,
+        "jobs": 3245,
+        "failed_jobs": 534,
+        "tests": 51,
+        "failed_test_executions": 584,
+        "zero_duration_rows": 6472,
+        "non_java_style_rows": 0,
+        "failure_rate": 0.007004581764099119,
+        "failed_job_rate": 0.16456086286594762,
+        "total_duration_seconds": 43529.977999997725,
+        "methods": {
+          "count": 1239101,
+          "failures": 768,
+          "errors": 332,
+          "skipped": 642398
+        },
+        "invalid_reasons": {},
+        "invalid_examples": [],
+        "duplicates_checked": false
+      },
+      "build_mapping": {
+        "available": true,
+        "jobs_mapped": 523,
+        "jobs_unmapped": 2722,
+        "builds": 403,
+        "failed_builds": 403,
+        "jobs_with_multiple_builds": 0,
+        "invalid_rows": 0,
+        "timestamps_available": false
+      },
+      "warnings": [
+        "Some valid raw jobs have no build mapping.",
+        "Some executions have zero duration; assess timing quality before evaluating time savings.",
+        "Some valid raw jobs have no commit mapping.",
+        "Some jobs map to several commits; the complete relationship must be preserved."
+      ],
+      "commits": {
+        "jobs_mapped": 3166,
+        "jobs_unmapped": 79,
+        "distinct_commits": 1496,
+        "jobs_with_multiple_commits": 259
+      }
+    },
+    {
+      "project": "jcabi@jcabi-github",
+      "raw": {
+        "file_bytes": 33776298,
+        "rows": 555139,
+        "valid_rows": 555139,
+        "invalid_rows": 0,
+        "jobs": 3241,
+        "failed_jobs": 470,
+        "tests": 201,
+        "failed_test_executions": 1110,
+        "zero_duration_rows": 58986,
+        "non_java_style_rows": 0,
+        "failure_rate": 0.001999499224518544,
+        "failed_job_rate": 0.14501697007096576,
+        "total_duration_seconds": 2286768.809000006,
+        "methods": {
+          "count": 1962322,
+          "failures": 792,
+          "errors": 986,
+          "skipped": 242658
+        },
+        "invalid_reasons": {},
+        "invalid_examples": [],
+        "duplicates_checked": false
+      },
+      "build_mapping": {
+        "available": true,
+        "jobs_mapped": 337,
+        "jobs_unmapped": 2904,
+        "builds": 205,
+        "failed_builds": 205,
+        "jobs_with_multiple_builds": 0,
+        "invalid_rows": 0,
+        "timestamps_available": false
+      },
+      "warnings": [
+        "Some valid raw jobs have no build mapping.",
+        "Some executions have zero duration; assess timing quality before evaluating time savings.",
+        "Some valid raw jobs have no commit mapping.",
+        "Some jobs map to several commits; the complete relationship must be preserved."
+      ],
+      "commits": {
+        "jobs_mapped": 2310,
+        "jobs_unmapped": 931,
+        "distinct_commits": 813,
+        "jobs_with_multiple_commits": 331
+      }
+    },
+    {
+      "project": "jsprit@jsprit",
+      "raw": {
+        "file_bytes": 7601225,
+        "rows": 94253,
+        "valid_rows": 94253,
+        "invalid_rows": 0,
+        "jobs": 1089,
+        "failed_jobs": 59,
+        "tests": 110,
+        "failed_test_executions": 135,
+        "zero_duration_rows": 9408,
+        "non_java_style_rows": 0,
+        "failure_rate": 0.0014323151517723575,
+        "failed_job_rate": 0.05417814508723599,
+        "total_duration_seconds": 25206.736000005363,
+        "methods": {
+          "count": 1085881,
+          "failures": 242,
+          "errors": 988,
+          "skipped": 488
+        },
+        "invalid_reasons": {},
+        "invalid_examples": [],
+        "duplicates_checked": false
+      },
+      "build_mapping": {
+        "available": true,
+        "jobs_mapped": 51,
+        "jobs_unmapped": 1038,
+        "builds": 14,
+        "failed_builds": 14,
+        "jobs_with_multiple_builds": 0,
+        "invalid_rows": 0,
+        "timestamps_available": false
+      },
+      "warnings": [
+        "Some valid raw jobs have no build mapping.",
+        "Some executions have zero duration; assess timing quality before evaluating time savings.",
+        "Some valid raw jobs have no commit mapping.",
+        "Some jobs map to several commits; the complete relationship must be preserved."
+      ],
+      "commits": {
+        "jobs_mapped": 1061,
+        "jobs_unmapped": 28,
+        "distinct_commits": 317,
+        "jobs_with_multiple_commits": 141
+      }
+    },
+    {
+      "project": "julianhyde@optiq",
+      "raw": {
+        "file_bytes": 5513498,
+        "rows": 79843,
+        "valid_rows": 79843,
+        "invalid_rows": 0,
+        "jobs": 1808,
+        "failed_jobs": 132,
+        "tests": 64,
+        "failed_test_executions": 179,
+        "zero_duration_rows": 1849,
+        "non_java_style_rows": 0,
+        "failure_rate": 0.002241899728216625,
+        "failed_job_rate": 0.07300884955752213,
+        "total_duration_seconds": 3827373.2839999846,
+        "methods": {
+          "count": 2562989,
+          "failures": 159,
+          "errors": 1104,
+          "skipped": 155243
+        },
+        "invalid_reasons": {},
+        "invalid_examples": [],
+        "duplicates_checked": false
+      },
+      "build_mapping": {
+        "available": true,
+        "jobs_mapped": 70,
+        "jobs_unmapped": 1738,
+        "builds": 38,
+        "failed_builds": 38,
+        "jobs_with_multiple_builds": 0,
+        "invalid_rows": 0,
+        "timestamps_available": false
+      },
+      "warnings": [
+        "Some valid raw jobs have no build mapping.",
+        "Some executions have zero duration; assess timing quality before evaluating time savings.",
+        "Some valid raw jobs have no commit mapping.",
+        "Some jobs map to several commits; the complete relationship must be preserved."
+      ],
+      "commits": {
+        "jobs_mapped": 1306,
+        "jobs_unmapped": 502,
+        "distinct_commits": 556,
+        "jobs_with_multiple_commits": 207
+      }
+    },
+    {
+      "project": "l0rdn1kk0n@wicket-bootstrap",
+      "raw": {
+        "file_bytes": 5055771,
+        "rows": 51169,
+        "valid_rows": 51169,
+        "invalid_rows": 0,
+        "jobs": 1110,
+        "failed_jobs": 414,
+        "tests": 97,
+        "failed_test_executions": 10860,
+        "zero_duration_rows": 588,
+        "non_java_style_rows": 0,
+        "failure_rate": 0.21223787840293928,
+        "failed_job_rate": 0.372972972972973,
+        "total_duration_seconds": 8407.00900000051,
+        "methods": {
+          "count": 177519,
+          "failures": 41,
+          "errors": 36303,
+          "skipped": 775
+        },
+        "invalid_reasons": {},
+        "invalid_examples": [],
+        "duplicates_checked": false
+      },
+      "build_mapping": {
+        "available": true,
+        "jobs_mapped": 342,
+        "jobs_unmapped": 768,
+        "builds": 342,
+        "failed_builds": 342,
+        "jobs_with_multiple_builds": 0,
+        "invalid_rows": 0,
+        "timestamps_available": false
+      },
+      "warnings": [
+        "Some valid raw jobs have no build mapping.",
+        "Some executions have zero duration; assess timing quality before evaluating time savings.",
+        "Some valid raw jobs have no commit mapping.",
+        "Some jobs map to several commits; the complete relationship must be preserved."
+      ],
+      "commits": {
+        "jobs_mapped": 907,
+        "jobs_unmapped": 203,
+        "distinct_commits": 1057,
+        "jobs_with_multiple_commits": 138
+      }
+    },
+    {
+      "project": "neuland@jade4j",
+      "raw": {
+        "file_bytes": 2534462,
+        "rows": 35887,
+        "valid_rows": 35887,
+        "invalid_rows": 0,
+        "jobs": 932,
+        "failed_jobs": 96,
+        "tests": 46,
+        "failed_test_executions": 1323,
+        "zero_duration_rows": 11375,
+        "non_java_style_rows": 0,
+        "failure_rate": 0.036865717390698584,
+        "failed_job_rate": 0.10300429184549356,
+        "total_duration_seconds": 4097.526000000341,
+        "methods": {
+          "count": 241259,
+          "failures": 3096,
+          "errors": 3936,
+          "skipped": 6393
+        },
+        "invalid_reasons": {},
+        "invalid_examples": [],
+        "duplicates_checked": false
+      },
+      "build_mapping": {
+        "available": true,
+        "jobs_mapped": 96,
+        "jobs_unmapped": 836,
+        "builds": 59,
+        "failed_builds": 59,
+        "jobs_with_multiple_builds": 0,
+        "invalid_rows": 0,
+        "timestamps_available": false
+      },
+      "warnings": [
+        "Some valid raw jobs have no build mapping.",
+        "Some executions have zero duration; assess timing quality before evaluating time savings.",
+        "Some valid raw jobs have no commit mapping.",
+        "Some jobs map to several commits; the complete relationship must be preserved."
+      ],
+      "commits": {
+        "jobs_mapped": 931,
+        "jobs_unmapped": 1,
+        "distinct_commits": 350,
+        "jobs_with_multiple_commits": 39
+      }
+    },
+    {
+      "project": "square@okhttp",
+      "raw": {
+        "file_bytes": 28818604,
+        "rows": 414963,
+        "valid_rows": 414963,
+        "invalid_rows": 0,
+        "jobs": 9772,
+        "failed_jobs": 1947,
+        "tests": 292,
+        "failed_test_executions": 2706,
+        "zero_duration_rows": 35540,
+        "non_java_style_rows": 0,
+        "failure_rate": 0.006521063323718018,
+        "failed_job_rate": 0.19924273434302087,
+        "total_duration_seconds": 1043374.0460005042,
+        "methods": {
+          "count": 11685029,
+          "failures": 2137,
+          "errors": 13696,
+          "skipped": 196023
+        },
+        "invalid_reasons": {},
+        "invalid_examples": [],
+        "duplicates_checked": false
+      },
+      "build_mapping": {
+        "available": true,
+        "jobs_mapped": 779,
+        "jobs_unmapped": 8993,
+        "builds": 749,
+        "failed_builds": 749,
+        "jobs_with_multiple_builds": 0,
+        "invalid_rows": 0,
+        "timestamps_available": false
+      },
+      "warnings": [
+        "Some valid raw jobs have no build mapping.",
+        "Some executions have zero duration; assess timing quality before evaluating time savings.",
+        "Some valid raw jobs have no commit mapping.",
+        "Some jobs map to several commits; the complete relationship must be preserved."
+      ],
+      "commits": {
+        "jobs_mapped": 5497,
+        "jobs_unmapped": 4275,
+        "distinct_commits": 2316,
+        "jobs_with_multiple_commits": 115
+      }
+    },
+    {
+      "project": "thinkaurelius@titan",
+      "raw": {
+        "file_bytes": 4991603,
+        "rows": 49998,
+        "valid_rows": 49991,
+        "invalid_rows": 7,
+        "jobs": 1075,
+        "failed_jobs": 295,
+        "tests": 121,
+        "failed_test_executions": 678,
+        "zero_duration_rows": 1822,
+        "non_java_style_rows": 0,
+        "failure_rate": 0.013562441239423096,
+        "failed_job_rate": 0.2744186046511628,
+        "total_duration_seconds": 2628949.37,
+        "methods": {
+          "count": 513824,
+          "failures": 238,
+          "errors": 6174,
+          "skipped": 46
+        },
+        "invalid_reasons": {
+          "invalid_duration": 7
+        },
+        "invalid_examples": [
+          {
+            "line": 12456,
+            "reason": "invalid_duration"
+          },
+          {
+            "line": 16288,
+            "reason": "invalid_duration"
+          },
+          {
+            "line": 29034,
+            "reason": "invalid_duration"
+          },
+          {
+            "line": 39301,
+            "reason": "invalid_duration"
+          },
+          {
+            "line": 43752,
+            "reason": "invalid_duration"
+          }
+        ],
+        "duplicates_checked": false
+      },
+      "build_mapping": {
+        "available": true,
+        "jobs_mapped": 254,
+        "jobs_unmapped": 821,
+        "builds": 157,
+        "failed_builds": 156,
+        "jobs_with_multiple_builds": 0,
+        "invalid_rows": 0,
+        "timestamps_available": false
+      },
+      "warnings": [
+        "Invalid result rows were excluded from statistics; inspect the examples.",
+        "Some valid raw jobs have no build mapping.",
+        "Some executions have zero duration; assess timing quality before evaluating time savings.",
+        "Some valid raw jobs have no commit mapping.",
+        "Some jobs map to several commits; the complete relationship must be preserved."
+      ],
+      "commits": {
+        "jobs_mapped": 941,
+        "jobs_unmapped": 134,
+        "distinct_commits": 619,
+        "jobs_with_multiple_commits": 198
+      }
+    }
+  ],
+  "warnings": [
+    "No build start/end timestamps were verified. CSV row order and numeric IDs do not establish a leakage-free temporal split.",
+    "Keep all jobs from the same build together; use only results available before the next prediction.",
+    "Statistics count valid raw rows as class executions. Duplicate (job, test) rows and duplicate positions have not been checked.",
+    "Maven compatibility, multi-module scope and dataset license have not been verified by this script.",
+    "The optimal-* baselines use known outcomes and must never become model features."
+  ]
+}

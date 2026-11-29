@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "kind": "prerecorded_order_simulation_summary",
+  "snapshot_sha256": "e67b0f8ca33a4daf7393395eb97f19d9a35458db11d9ab75aad967ca47d156cc",
+  "source_comparisons_sha256": "b7ba2c516172b3ac4d55473eed2b62ace1237b5b976ab2d6203c9872f897aa90",
+  "rows": [
+    {
+      "run_id": "littleproxy-balanced-20261109-01-7bf4483",
+      "project": "adamfisk@LittleProxy",
+      "failed_class_count": 1,
+      "detection_metrics_available": true,
+      "first_failing_class_rank": {
+        "changed_name_proximity_first": 3,
+        "history_failure_first": 3,
+        "random_seeded": 1,
+        "selector_declared": 3,
+        "short_history_duration_first": 3
+      },
+      "apfd": null
+    },
+    {
+      "run_id": "jade-balanced-20261109-01-f2e2d5f",
+      "project": "neuland@jade4j",
+      "failed_class_count": 1,
+      "detection_metrics_available": true,
+      "first_failing_class_rank": {
+        "changed_name_proximity_first": 13,
+        "history_failure_first": 1,
+        "random_seeded": 10,
+        "selector_declared": 1,
+        "short_history_duration_first": 1
+      },
+      "apfd": null
+    },
+    {
+      "run_id": "littleproxy-balanced-20261109-02-098e16a",
+      "project": "adamfisk@LittleProxy",
+      "failed_class_count": 1,
+      "detection_metrics_available": true,
+      "first_failing_class_rank": {
+        "changed_name_proximity_first": 3,
+        "history_failure_first": 1,
+        "random_seeded": 1,
+        "selector_declared": 3,
+        "short_history_duration_first": 5
+      },
+      "apfd": null
+    },
+    {
+      "run_id": "jade-balanced-20261109-02-b91f08a",
+      "project": "neuland@jade4j",
+      "failed_class_count": 0,
+      "detection_metrics_available": false,
+      "first_failing_class_rank": {
+        "changed_name_proximity_first": null,
+        "history_failure_first": null,
+        "random_seeded": null,
+        "selector_declared": null,
+        "short_history_duration_first": null
+      },
+      "apfd": null
+    },
+    {
+      "run_id": "littleproxy-balanced-20261109-03-904aea3",
+      "project": "adamfisk@LittleProxy",
+      "failed_class_count": 0,
+      "detection_metrics_available": false,
+      "first_failing_class_rank": {
+        "changed_name_proximity_first": null,
+        "history_failure_first": null,
+        "random_seeded": null,
+        "selector_declared": null,
+        "short_history_duration_first": null
+      },
+      "apfd": null
+    },
+    {
+      "run_id": "jade-balanced-20261109-03-b92f378",
+      "project": "neuland@jade4j",
+      "failed_class_count": 0,
+      "detection_metrics_available": false,
+      "first_failing_class_rank": {
+        "changed_name_proximity_first": null,
+        "history_failure_first": null,
+        "random_seeded": null,
+        "selector_declared": null,
+        "short_history_duration_first": null
+      },
+      "apfd": null
+    },
+    {
+      "run_id": "littleproxy-balanced-20261109-04-27dc4f4",
+      "project": "adamfisk@LittleProxy",
+      "failed_class_count": 0,
+      "detection_metrics_available": false,
+      "first_failing_class_rank": {
+        "changed_name_proximity_first": null,
+        "history_failure_first": null,
+        "random_seeded": null,
+        "selector_declared": null,
+        "short_history_duration_first": null
+      },
+      "apfd": null
+    },
+    {
+      "run_id": "jade-balanced-20261109-04-5a7f2c7",
+      "project": "neuland@jade4j",
+      "failed_class_count": 0,
+      "detection_metrics_available": false,
+      "first_failing_class_rank": {
+        "changed_name_proximity_first": null,
+        "history_failure_first": null,
+        "random_seeded": null,
+        "selector_declared": null,
+        "short_history_duration_first": null
+      },
+      "apfd": null
+    },
+    {
+      "run_id": "littleproxy-balanced-20261109-05-b92ed54",
+      "project": "adamfisk@LittleProxy",
+      "failed_class_count": 0,
+      "detection_metrics_available": false,
+      "first_failing_class_rank": {
+        "changed_name_proximity_first": null,
+        "history_failure_first": null,
+        "random_seeded": null,
+        "selector_declared": null,
+        "short_history_duration_first": null
+      },
+      "apfd": null
+    },
+    {
+      "run_id": "jade-balanced-20261109-05-ea6ef5b",
+      "project": "neuland@jade4j",
+      "failed_class_count": 0,
+      "detection_metrics_available": false,
+      "first_failing_class_rank": {
+        "changed_name_proximity_first": null,
+        "history_failure_first": null,
+        "random_seeded": null,
+        "selector_declared": null,
+        "short_history_duration_first": null
+      },
+      "apfd": null
+    }
+  ],
+  "model_trained": false,
+  "actual_execution_order_changed": false,
+  "ci_speedup_measured": false,
+  "limits": [
+    "All alternative orders were recorded before captures but not applied to Surefire.",
+    "Only one fixed random seed and three failing class observations in this lot; no general superiority.",
+    "No distinct-fault APFD; no-failure detection metrics remain unknown."
+  ]
+}

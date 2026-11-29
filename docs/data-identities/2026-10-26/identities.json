@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "policy_version": "java-static-original-v1",
+  "project": "adamfisk@LittleProxy",
+  "capture_completed_at": "2026-10-26T17:33:58.476458+00:00",
+  "source": {
+    "database": "data/processed/test-executions.sqlite",
+    "sha256": "9302e4e17c9f65e198ddaee5032dfa41955750c41619684624e312b50bbc1ab4"
+  },
+  "repository": "data/raw/rtptorrent/MSR2/repo/adamfisk@LittleProxy",
+  "totals": {
+    "observations": 15799,
+    "class_groups": 15772,
+    "jobs": 581,
+    "original_commits": 264,
+    "available_original_commits": 225,
+    "source_matches": 7672,
+    "groups_by_status": {
+      "missing_original_commit": 4798,
+      "original_object_missing": 3301,
+      "source_match": 7672,
+      "unqualified_or_unsupported_name": 1
+    },
+    "observations_by_status": {
+      "missing_original_commit": 4801,
+      "original_object_missing": 3307,
+      "source_match": 7690,
+      "unqualified_or_unsupported_name": 1
+    },
+    "maven_shapes": {
+      "single_root_pom_no_declared_modules": 225
+    }
+  },
+  "training_enabled": false,
+  "limits": [
+    "Une correspondance statique ne prouve ni le checkout CI, ni la compilation, ni l'exécution de cette classe.",
+    "original_commit est le rôle donné par les métadonnées ; les commits inclus ne sont pas des snapshots de remplacement.",
+    "Recherche limitée aux types de premier niveau des fichiers suivis sous src/test/java ; sources générées, dépendances et autres racines restent à examiner.",
+    "Classes imbriquées, noms paramétrés et syntaxe non prise en charge restent inconclusifs, sans transformation du nom rapporté.",
+    "L'absence d'annotation locale ne rejette pas une classe : ses méthodes de tests peuvent être héritées.",
+    "Le POM est lu statiquement ; parents, profils, plugins et POM effectif ne sont pas résolus et aucun build n'est lancé.",
+    "Les labels candidats précédents ne sont pas modifiés ; aucune autorisation d'entraînement ni preuve de disponibilité temporelle n'est produite."
+  ],
+  "details": {
+    "path": "data/processed/test-identities-2026-10-26.json",
+    "sha256": "90cc9d46df7442ecca6f74110fd6dd732bde20d0398562240f27ff1b52f662f9",
+    "bytes": 12844728,
+    "relationship_rows": 1537
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "kind": "temporal_split_protocol",
+  "policy_version": "prospective-temporal-components-v1",
+  "recorded_at": "2026-11-08T11:46:17.579957+00:00",
+  "client_date": "2026-11-08",
+  "source_sha256": "b7ed922f35c33829e863a899ba9a2632ab8fc03efb5f041b946eb281a3db1c44",
+  "retrospective": true,
+  "heldout_blind": false,
+  "history_mode": "progressive_observed_history_frozen_parameters",
+  "partition_unit": "overlap_components_of_project_commit_groups",
+  "weights": {
+    "train": 60,
+    "validation": 20,
+    "test": 20
+  },
+  "allocation_rule": "floor_train_validation_min1_test_remainder_v1",
+  "allow_legacy_supervised_history": true,
+  "minimum_support": {
+    "train": {
+      "groups": 3,
+      "positive_groups": 2,
+      "negative_rows": 1
+    },
+    "validation": {
+      "groups": 2,
+      "positive_groups": 2,
+      "negative_rows": 1
+    },
+    "test": {
+      "groups": 2,
+      "positive_groups": 2,
+      "negative_rows": 1
+    }
+  },
+  "purpose": "Retrospective engineering preparation only; does not authorize model training or unbiased held-out claims.",
+  "rules": [
+    "Group all clones/repeats by project and full commit, including ineligible members in interval bounds.",
+    "An unknown availability in any member quarantines that group; initial row exclusions remain exclusions.",
+    "Merge overlapping/touching group intervals transitively, including equality because labels must precede decisions strictly.",
+    "Only groups with eligible rows consume allocation slots. Fewer than three time components creates no partitions.",
+    "Allocate chronologically without consulting labels; percentages concern components, never rows.",
+    "Keep the recorded pre-execution features. In held-out periods, only already received outcomes may update history; future model parameters stay frozen.",
+    "Reconcile recorded contributing histories with the immutable registry; reject diagnostic contributors and future-partition dependencies.",
+    "Explicit feature allowlist excludes current outcomes, current durations, failure counts and cause annotations.",
+    "Report support after allocation without tuning the split for positives; existing outcomes have already been inspected."
+  ]
+}

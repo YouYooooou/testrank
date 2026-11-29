@@ -1,0 +1,616 @@
+{
+  "verified_at_utc": "2026-11-04T17:35:52.809232+00:00",
+  "method": "Independent stdlib SQL/XML/Git/hash/event arithmetic, no production auditor imports",
+  "snapshot_sha256": "71b5f66603b4aaa74ab475fbdf498252dc1263217d993efeb8c505a0aa532ae3",
+  "protocol_sha256": "28cd2be4300e8ffca57f054aa1d378bfe6ccba75884713a356e318a5ab619133",
+  "runs": [
+    {
+      "run_id": "lp-phase-20261104-01-first",
+      "actual_reported_order": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.StopProxyTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyUtilsTest"
+      ],
+      "event_file_sha256": "b19f78a07762031c5995ce226edff959d19fae1726dacdd9b2596df203f2c214",
+      "jvm_pid": 572,
+      "java_version": "1.8.0_504",
+      "max_heap_bytes": 954728448,
+      "methods": [
+        {
+          "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+          "body_ns": 3871542300,
+          "phase_ns": {
+            "proxy_start": 1571892800,
+            "hostname": 51400,
+            "http": 1622253600,
+            "http_client_build": 626002400,
+            "http_execute": 987936700,
+            "http_consume": 1638700,
+            "http_client_close": 528700
+          }
+        },
+        {
+          "name": "testAnswerFromFilterShouldBeServed",
+          "body_ns": 77720300,
+          "phase_ns": {
+            "proxy_start": 22391400,
+            "hostname": 7100,
+            "http": 34411800,
+            "http_client_build": 1980900,
+            "http_execute": 32048400,
+            "http_consume": 257700,
+            "http_client_close": 27200
+          }
+        },
+        {
+          "name": "testHttpsShouldCancelConnection",
+          "body_ns": 280989000,
+          "phase_ns": {
+            "proxy_start": 24647100,
+            "hostname": 11700,
+            "http": null,
+            "http_client_build": 2659700,
+            "http_execute": null,
+            "http_consume": null,
+            "http_client_close": null
+          }
+        },
+        {
+          "name": "testAllowRequestToOriginServerWithOverride",
+          "body_ns": 112802300,
+          "phase_ns": {
+            "proxy_start": 27639100,
+            "hostname": null,
+            "http": 56909900,
+            "http_client_build": 2800200,
+            "http_execute": 53815300,
+            "http_consume": 2500,
+            "http_client_close": 203200
+          }
+        }
+      ],
+      "transformed_classes_verified_against_unchanged_disk_bytecode": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.impl.DefaultHttpProxyServer$DefaultHttpProxyServerBootstrap",
+        "org.littleshoot.proxy.impl.ProxyUtils",
+        "org.littleshoot.proxy.test.HttpClientUtil"
+      ]
+    },
+    {
+      "run_id": "lp-phase-20261104-02-last",
+      "actual_reported_order": [
+        "org.littleshoot.proxy.impl.ProxyUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.StopProxyTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.DirectRequestTest"
+      ],
+      "event_file_sha256": "b9f938c3ce92ee3f10c2373fe28874c0e69808d3c4f6052d1e3c0529bbda858c",
+      "jvm_pid": 24376,
+      "java_version": "1.8.0_504",
+      "max_heap_bytes": 954728448,
+      "methods": [
+        {
+          "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+          "body_ns": 173508200,
+          "phase_ns": {
+            "proxy_start": 35219500,
+            "hostname": 13000,
+            "http": 133915600,
+            "http_client_build": 100581600,
+            "http_execute": 32464500,
+            "http_consume": 213100,
+            "http_client_close": 511300
+          }
+        },
+        {
+          "name": "testAnswerFromFilterShouldBeServed",
+          "body_ns": 46820700,
+          "phase_ns": {
+            "proxy_start": 20861300,
+            "hostname": 7700,
+            "http": 23052400,
+            "http_client_build": 9676200,
+            "http_execute": 12974200,
+            "http_consume": 305400,
+            "http_client_close": 25200
+          }
+        },
+        {
+          "name": "testHttpsShouldCancelConnection",
+          "body_ns": 133806900,
+          "phase_ns": {
+            "proxy_start": 21169400,
+            "hostname": 7200,
+            "http": null,
+            "http_client_build": 1783200,
+            "http_execute": null,
+            "http_consume": null,
+            "http_client_close": null
+          }
+        },
+        {
+          "name": "testAllowRequestToOriginServerWithOverride",
+          "body_ns": 40723000,
+          "phase_ns": {
+            "proxy_start": 20825600,
+            "hostname": null,
+            "http": 16356500,
+            "http_client_build": 2068900,
+            "http_execute": 14017700,
+            "http_consume": 2200,
+            "http_client_close": 196600
+          }
+        }
+      ],
+      "transformed_classes_verified_against_unchanged_disk_bytecode": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.impl.ProxyUtils",
+        "org.littleshoot.proxy.impl.DefaultHttpProxyServer$DefaultHttpProxyServerBootstrap",
+        "org.littleshoot.proxy.test.HttpClientUtil"
+      ]
+    },
+    {
+      "run_id": "lp-phase-20261104-03-last",
+      "actual_reported_order": [
+        "org.littleshoot.proxy.impl.ProxyUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.StopProxyTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.DirectRequestTest"
+      ],
+      "event_file_sha256": "20f08bcb92cd140e1b095f7bcff5f537385e4ec1c3e9e406c3dfa8337311dc9f",
+      "jvm_pid": 30776,
+      "java_version": "1.8.0_504",
+      "max_heap_bytes": 954728448,
+      "methods": [
+        {
+          "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+          "body_ns": 169270900,
+          "phase_ns": {
+            "proxy_start": 28910600,
+            "hostname": 7500,
+            "http": 136019200,
+            "http_client_build": 100997300,
+            "http_execute": 34175700,
+            "http_consume": 202600,
+            "http_client_close": 497200
+          }
+        },
+        {
+          "name": "testAnswerFromFilterShouldBeServed",
+          "body_ns": 43379600,
+          "phase_ns": {
+            "proxy_start": 26168900,
+            "hostname": 9600,
+            "http": 13671800,
+            "http_client_build": 1731200,
+            "http_execute": 11584800,
+            "http_consume": 268200,
+            "http_client_close": 25100
+          }
+        },
+        {
+          "name": "testHttpsShouldCancelConnection",
+          "body_ns": 144622800,
+          "phase_ns": {
+            "proxy_start": 27539600,
+            "hostname": 10000,
+            "http": null,
+            "http_client_build": 7325400,
+            "http_execute": null,
+            "http_consume": null,
+            "http_client_close": null
+          }
+        },
+        {
+          "name": "testAllowRequestToOriginServerWithOverride",
+          "body_ns": 44221900,
+          "phase_ns": {
+            "proxy_start": 24975600,
+            "hostname": null,
+            "http": 15809400,
+            "http_client_build": 2040400,
+            "http_execute": 13494800,
+            "http_consume": 2300,
+            "http_client_close": 187200
+          }
+        }
+      ],
+      "transformed_classes_verified_against_unchanged_disk_bytecode": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.impl.ProxyUtils",
+        "org.littleshoot.proxy.impl.DefaultHttpProxyServer$DefaultHttpProxyServerBootstrap",
+        "org.littleshoot.proxy.test.HttpClientUtil"
+      ]
+    },
+    {
+      "run_id": "lp-phase-20261104-04-first",
+      "actual_reported_order": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.StopProxyTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyUtilsTest"
+      ],
+      "event_file_sha256": "8c64f08821091578afb7838358059026c196edc3b7b03155b13ceeb9a33cca5b",
+      "jvm_pid": 19504,
+      "java_version": "1.8.0_504",
+      "max_heap_bytes": 954728448,
+      "methods": [
+        {
+          "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+          "body_ns": 2719016400,
+          "phase_ns": {
+            "proxy_start": 1386225900,
+            "hostname": 52500,
+            "http": 773739500,
+            "http_client_build": 393372700,
+            "http_execute": 372735900,
+            "http_consume": 1434400,
+            "http_client_close": 604900
+          }
+        },
+        {
+          "name": "testAnswerFromFilterShouldBeServed",
+          "body_ns": 47428400,
+          "phase_ns": {
+            "proxy_start": 30089200,
+            "hostname": 9000,
+            "http": 13123000,
+            "http_client_build": 2169100,
+            "http_execute": 10532000,
+            "http_consume": 276500,
+            "http_client_close": 37600
+          }
+        },
+        {
+          "name": "testHttpsShouldCancelConnection",
+          "body_ns": 157644200,
+          "phase_ns": {
+            "proxy_start": 32846200,
+            "hostname": 9100,
+            "http": null,
+            "http_client_build": 2828500,
+            "http_execute": null,
+            "http_consume": null,
+            "http_client_close": null
+          }
+        },
+        {
+          "name": "testAllowRequestToOriginServerWithOverride",
+          "body_ns": 43584000,
+          "phase_ns": {
+            "proxy_start": 22982000,
+            "hostname": null,
+            "http": 17379300,
+            "http_client_build": 2304100,
+            "http_execute": 14738200,
+            "http_consume": 2300,
+            "http_client_close": 230100
+          }
+        }
+      ],
+      "transformed_classes_verified_against_unchanged_disk_bytecode": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.impl.DefaultHttpProxyServer$DefaultHttpProxyServerBootstrap",
+        "org.littleshoot.proxy.impl.ProxyUtils",
+        "org.littleshoot.proxy.test.HttpClientUtil"
+      ]
+    },
+    {
+      "run_id": "lp-phase-20261104-05-last",
+      "actual_reported_order": [
+        "org.littleshoot.proxy.impl.ProxyUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.StopProxyTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.DirectRequestTest"
+      ],
+      "event_file_sha256": "6b0b415c5dd122c6c28f23263eaed6070ca1981892900aa723d4eacc400dc4f9",
+      "jvm_pid": 14788,
+      "java_version": "1.8.0_504",
+      "max_heap_bytes": 954728448,
+      "methods": [
+        {
+          "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+          "body_ns": 147327600,
+          "phase_ns": {
+            "proxy_start": 23464700,
+            "hostname": 11700,
+            "http": 119242400,
+            "http_client_build": 85223400,
+            "http_execute": 33173200,
+            "http_consume": 208500,
+            "http_client_close": 505200
+          }
+        },
+        {
+          "name": "testAnswerFromFilterShouldBeServed",
+          "body_ns": 38389700,
+          "phase_ns": {
+            "proxy_start": 21566600,
+            "hostname": 8500,
+            "http": 13401100,
+            "http_client_build": 1733400,
+            "http_execute": 11282900,
+            "http_consume": 293400,
+            "http_client_close": 25700
+          }
+        },
+        {
+          "name": "testHttpsShouldCancelConnection",
+          "body_ns": 143358100,
+          "phase_ns": {
+            "proxy_start": 23570600,
+            "hostname": 8000,
+            "http": null,
+            "http_client_build": 6038000,
+            "http_execute": null,
+            "http_consume": null,
+            "http_client_close": null
+          }
+        },
+        {
+          "name": "testAllowRequestToOriginServerWithOverride",
+          "body_ns": 50401300,
+          "phase_ns": {
+            "proxy_start": 30201200,
+            "hostname": null,
+            "http": 16524900,
+            "http_client_build": 2134400,
+            "http_execute": 14105000,
+            "http_consume": 2200,
+            "http_client_close": 196300
+          }
+        }
+      ],
+      "transformed_classes_verified_against_unchanged_disk_bytecode": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.impl.ProxyUtils",
+        "org.littleshoot.proxy.impl.DefaultHttpProxyServer$DefaultHttpProxyServerBootstrap",
+        "org.littleshoot.proxy.test.HttpClientUtil"
+      ]
+    },
+    {
+      "run_id": "lp-phase-20261104-06-first",
+      "actual_reported_order": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.StopProxyTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyUtilsTest"
+      ],
+      "event_file_sha256": "ea01f87a8315bbf03dd3a8021f7e2f5a47f69e8d7ad3afe2d53ad81480f45467",
+      "jvm_pid": 3272,
+      "java_version": "1.8.0_504",
+      "max_heap_bytes": 954728448,
+      "methods": [
+        {
+          "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+          "body_ns": 2691979000,
+          "phase_ns": {
+            "proxy_start": 1364406000,
+            "hostname": 48300,
+            "http": 780481200,
+            "http_client_build": 406611000,
+            "http_execute": 365791300,
+            "http_consume": 1492400,
+            "http_client_close": 576600
+          }
+        },
+        {
+          "name": "testAnswerFromFilterShouldBeServed",
+          "body_ns": 38027400,
+          "phase_ns": {
+            "proxy_start": 25382200,
+            "hostname": 6700,
+            "http": 9672900,
+            "http_client_build": 2053200,
+            "http_execute": 7081700,
+            "http_consume": 378100,
+            "http_client_close": 58100
+          }
+        },
+        {
+          "name": "testHttpsShouldCancelConnection",
+          "body_ns": 150856300,
+          "phase_ns": {
+            "proxy_start": 33828300,
+            "hostname": 8600,
+            "http": null,
+            "http_client_build": 1947400,
+            "http_execute": null,
+            "http_consume": null,
+            "http_client_close": null
+          }
+        },
+        {
+          "name": "testAllowRequestToOriginServerWithOverride",
+          "body_ns": 42517600,
+          "phase_ns": {
+            "proxy_start": 24213100,
+            "hostname": null,
+            "http": 15250000,
+            "http_client_build": 2080900,
+            "http_execute": 12869400,
+            "http_consume": 2600,
+            "http_client_close": 210100
+          }
+        }
+      ],
+      "transformed_classes_verified_against_unchanged_disk_bytecode": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.impl.DefaultHttpProxyServer$DefaultHttpProxyServerBootstrap",
+        "org.littleshoot.proxy.impl.ProxyUtils",
+        "org.littleshoot.proxy.test.HttpClientUtil"
+      ]
+    },
+    {
+      "run_id": "lp-phase-20261104-07-first",
+      "actual_reported_order": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.StopProxyTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyUtilsTest"
+      ],
+      "event_file_sha256": "25880ff499c9da32226f46454d85405588616a50f95fcdbae4ebb3e891875626",
+      "jvm_pid": 22816,
+      "java_version": "1.8.0_504",
+      "max_heap_bytes": 954728448,
+      "methods": [
+        {
+          "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+          "body_ns": 2728490900,
+          "phase_ns": {
+            "proxy_start": 1367644200,
+            "hostname": 48200,
+            "http": 753027200,
+            "http_client_build": 382358900,
+            "http_execute": 363040400,
+            "http_consume": 1440500,
+            "http_client_close": 601800
+          }
+        },
+        {
+          "name": "testAnswerFromFilterShouldBeServed",
+          "body_ns": 39524400,
+          "phase_ns": {
+            "proxy_start": 25716500,
+            "hostname": 6500,
+            "http": 10386100,
+            "http_client_build": 2172200,
+            "http_execute": 7663300,
+            "http_consume": 378500,
+            "http_client_close": 60000
+          }
+        },
+        {
+          "name": "testHttpsShouldCancelConnection",
+          "body_ns": 155835900,
+          "phase_ns": {
+            "proxy_start": 34639600,
+            "hostname": 11300,
+            "http": null,
+            "http_client_build": 2780300,
+            "http_execute": null,
+            "http_consume": null,
+            "http_client_close": null
+          }
+        },
+        {
+          "name": "testAllowRequestToOriginServerWithOverride",
+          "body_ns": 42527800,
+          "phase_ns": {
+            "proxy_start": 22851000,
+            "hostname": null,
+            "http": 16640800,
+            "http_client_build": 2240400,
+            "http_execute": 14044100,
+            "http_consume": 2800,
+            "http_client_close": 227100
+          }
+        }
+      ],
+      "transformed_classes_verified_against_unchanged_disk_bytecode": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.impl.DefaultHttpProxyServer$DefaultHttpProxyServerBootstrap",
+        "org.littleshoot.proxy.impl.ProxyUtils",
+        "org.littleshoot.proxy.test.HttpClientUtil"
+      ]
+    },
+    {
+      "run_id": "lp-phase-20261104-08-last",
+      "actual_reported_order": [
+        "org.littleshoot.proxy.impl.ProxyUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.StopProxyTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.DirectRequestTest"
+      ],
+      "event_file_sha256": "fbcbbe9624628765a6c002cdeab095ea7992041092daaad31f7936fc482f5483",
+      "jvm_pid": 26524,
+      "java_version": "1.8.0_504",
+      "max_heap_bytes": 954728448,
+      "methods": [
+        {
+          "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+          "body_ns": 171708400,
+          "phase_ns": {
+            "proxy_start": 35853500,
+            "hostname": 14300,
+            "http": 130949700,
+            "http_client_build": 93383300,
+            "http_execute": 36613400,
+            "http_consume": 230200,
+            "http_client_close": 583100
+          }
+        },
+        {
+          "name": "testAnswerFromFilterShouldBeServed",
+          "body_ns": 47557000,
+          "phase_ns": {
+            "proxy_start": 29065100,
+            "hostname": 10100,
+            "http": 15533500,
+            "http_client_build": 1919900,
+            "http_execute": 13205900,
+            "http_consume": 308300,
+            "http_client_close": 30400
+          }
+        },
+        {
+          "name": "testHttpsShouldCancelConnection",
+          "body_ns": 154545900,
+          "phase_ns": {
+            "proxy_start": 25816500,
+            "hostname": 13400,
+            "http": null,
+            "http_client_build": 6525700,
+            "http_execute": null,
+            "http_consume": null,
+            "http_client_close": null
+          }
+        },
+        {
+          "name": "testAllowRequestToOriginServerWithOverride",
+          "body_ns": 44128600,
+          "phase_ns": {
+            "proxy_start": 22444200,
+            "hostname": null,
+            "http": 18542100,
+            "http_client_build": 2543000,
+            "http_execute": 15701900,
+            "http_consume": 2000,
+            "http_client_close": 217400
+          }
+        }
+      ],
+      "transformed_classes_verified_against_unchanged_disk_bytecode": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.impl.ProxyUtils",
+        "org.littleshoot.proxy.impl.DefaultHttpProxyServer$DefaultHttpProxyServerBootstrap",
+        "org.littleshoot.proxy.test.HttpClientUtil"
+      ]
+    }
+  ],
+  "counts": {
+    "runs": 8,
+    "reports": 40,
+    "class_observations": 40,
+    "method_executions": 120,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "health_and_bytecode_checks": "passed",
+  "actual_orders_verified": true,
+  "all_medians_independently_recomputed": true,
+  "hostname_probe_caveat": "Agent obtains pid via RuntimeMXBean.getName before tests; JDK8 VMManagementImpl.getVmId resolves local hostname. Low measured hostname cost cannot exclude earlier DNS cost in uninstrumented runs.",
+  "jdk_vm_management_source_sha256": "f4f1106f683404617d227c86965e59b7c498208619feea107a526f1bee99d85d",
+  "root_cause_established": false,
+  "training_or_ranking": false
+}

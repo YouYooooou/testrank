@@ -1,0 +1,70 @@
+{
+  "verified": true,
+  "method": "independent stdlib SQL/XML/logistic scores and rank arithmetic",
+  "protocol_sha256": "59ab1d1c744c0d7185f522e6df7ef6430a41d941aeb14a5f609c06aa2f46f7dc",
+  "model_sha256": "7a51b9387a7b922ecb43ab6329c5ae78237f92a37c0f508a95a0d5a28b7df2df",
+  "snapshot_sha256": "6b9d64cc0c69ce2032eedd48e308a009e942dc16a3230b548cf7de5ff30d7f81",
+  "prior_rows_preserved": {
+    "runs": 32,
+    "run_reports": 266,
+    "observations": 266,
+    "provenance": 128,
+    "decisions": 29
+  },
+  "runs": [
+    {
+      "run_id": "LittleProxy-model-20261113-01-d1dffa8",
+      "reports": 4,
+      "complete": true,
+      "failing_classes": [],
+      "pre_execution_score_verified": true
+    },
+    {
+      "run_id": "jade4j-model-20261113-02-4d5dacb",
+      "reports": 6,
+      "complete": true,
+      "failing_classes": [],
+      "pre_execution_score_verified": true
+    },
+    {
+      "run_id": "LittleProxy-model-20261113-03-070e6c1",
+      "reports": 4,
+      "complete": true,
+      "failing_classes": [],
+      "pre_execution_score_verified": true
+    },
+    {
+      "run_id": "jade4j-model-20261113-04-8ba7aa4",
+      "reports": 6,
+      "complete": true,
+      "failing_classes": [],
+      "pre_execution_score_verified": true
+    }
+  ],
+  "retrospective_demonstration": {
+    "run_id": "LittleProxy-followup-20261112-01-7062538",
+    "first_failing_class_rank": 1,
+    "classes": 2
+  },
+  "retraining_reproduces_model_and_holdout_checks_byte_for_byte": true,
+  "new_population": {
+    "observations": 20,
+    "method_cases": 60,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "registry_totals": {
+    "runs": 36,
+    "observations": 286,
+    "method_cases": 1438,
+    "skipped": 20
+  },
+  "report_sha256": "af1342533de690f6632106a440b15aa7e7d025f2f1e0e5316e2af12ca5d5cc86",
+  "targeted_tests": {
+    "passed": 83,
+    "python": "3.13.0",
+    "seconds": 34.411
+  },
+  "verified_at_utc": "2026-11-13T15:17:25.856016+00:00"
+}

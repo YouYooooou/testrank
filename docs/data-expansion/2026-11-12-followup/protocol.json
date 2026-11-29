@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "purpose": "later local exploratory test-order comparison on selected historical commits",
+  "recorded_at_utc": "2026-11-12T14:41:54.712123+00:00",
+  "projects": {
+    "LittleProxy": {
+      "project": "adamfisk@LittleProxy",
+      "source": "C:/testrank-workspaces/2026-11-09-balanced/LittleProxy",
+      "fork_count": null,
+      "classes": [
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyUtilsTest"
+      ]
+    },
+    "jade4j": {
+      "project": "neuland@jade4j",
+      "source": "C:/testrank-workspaces/2026-11-09-balanced/jade4j",
+      "fork_count": 0,
+      "classes": [
+        "de.neuland.jade4j.parser.PathHelperTest",
+        "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+        "de.neuland.jade4j.util.CharacterParserTest"
+      ]
+    }
+  },
+  "runs": [
+    {
+      "project_key": "LittleProxy",
+      "head": "70625387d556caf85a437fa59888f5fade14fc75",
+      "selection": "Active test for removal of sdch from a list of encodings. A literal replacement can leave the leading comma in the first combined header case.",
+      "project": "adamfisk@LittleProxy",
+      "parent": "27dc4f448a5afa53656f8445edc7efe1f71e9e14",
+      "run_id": "LittleProxy-followup-20261112-01-7062538",
+      "workspace": "C:\\testrank-workspaces\\2026-11-12-followup\\LittleProxy",
+      "source_sha256": {
+        "pom.xml": "1b6468ae68987c05aa562ce9b2ec95805d3dd508e6703c8e6e093fa7dea3dff5",
+        "src/test/java/org/littleshoot/proxy/impl/ProxyToServerConnectionUtilsTest.java": "06a315a0ac8475c1a58ccf8ba42e2d3bc36e23ed15983d912de0b62a03f64ce5",
+        "src/test/java/org/littleshoot/proxy/impl/ProxyUtilsTest.java": "7a868221e93a462cf86d22c19ae4aaccd061fab71078309ac6b4b36724f07e9e"
+      }
+    },
+    {
+      "project_key": "jade4j",
+      "head": "24eb359abfbd9c5bd1281f225583e326d28e6afb",
+      "selection": "Active PathHelperTest.shouldResolvePathWindows expects slashes despite platform-native normalization in commons-io.",
+      "project": "neuland@jade4j",
+      "parent": "830bb4ec33a061a6d4154aa3d2004f46e95e2b43",
+      "run_id": "jade4j-followup-20261112-02-24eb359",
+      "workspace": "C:\\testrank-workspaces\\2026-11-12-followup\\jade4j",
+      "source_sha256": {
+        "pom.xml": "ce481cfc44e90bbac1dc3c6496dfccd04526d4f672b20becbd48cd43ba450055",
+        "src/test/java/de/neuland/jade4j/parser/PathHelperTest.java": "b947df69721f95d7d5f7b53a5ddff6af85568ea2f1edcda34bd63e6015c2f1bc",
+        "src/test/java/de/neuland/jade4j/parser/expression/BooleanUtilTest.java": "93cdfa5e5904b5f8ed37f04a1cc16112e9713706991c7b663ae4a4ea9460c243",
+        "src/test/java/de/neuland/jade4j/util/CharacterParserTest.java": "4b83d0099d73397d853652b815adbf5967d3adb8449a6c8ae4bc892c3a76726b"
+      }
+    },
+    {
+      "project_key": "LittleProxy",
+      "head": "faba98f3693c79f9ac4d42c8f717e8c9ea1f24d1",
+      "selection": "Direct child switches to regex replacement and corrects a separate typo in the test data. Same POM and candidate population.",
+      "project": "adamfisk@LittleProxy",
+      "parent": "70625387d556caf85a437fa59888f5fade14fc75",
+      "run_id": "LittleProxy-followup-20261112-03-faba98f",
+      "workspace": "C:\\testrank-workspaces\\2026-11-12-followup\\LittleProxy",
+      "source_sha256": {
+        "pom.xml": "1b6468ae68987c05aa562ce9b2ec95805d3dd508e6703c8e6e093fa7dea3dff5",
+        "src/test/java/org/littleshoot/proxy/impl/ProxyToServerConnectionUtilsTest.java": "06a315a0ac8475c1a58ccf8ba42e2d3bc36e23ed15983d912de0b62a03f64ce5",
+        "src/test/java/org/littleshoot/proxy/impl/ProxyUtilsTest.java": "fc6103df51b4273b1b39712def11186f7706d884e9119e9c20bdabd59fc4d318"
+      }
+    },
+    {
+      "project_key": "jade4j",
+      "head": "20f39c575255aa1a02b7397cabbbab1ebd7c5700",
+      "selection": "Direct child computes the expected separator using the local system. The change only touches PathHelperTest.java.",
+      "project": "neuland@jade4j",
+      "parent": "24eb359abfbd9c5bd1281f225583e326d28e6afb",
+      "run_id": "jade4j-followup-20261112-04-20f39c5",
+      "workspace": "C:\\testrank-workspaces\\2026-11-12-followup\\jade4j",
+      "source_sha256": {
+        "pom.xml": "ce481cfc44e90bbac1dc3c6496dfccd04526d4f672b20becbd48cd43ba450055",
+        "src/test/java/de/neuland/jade4j/parser/PathHelperTest.java": "a30ed5c64328e46295dc725d60e6b07241b076d4a10d0de1cb479282315f0a8a",
+        "src/test/java/de/neuland/jade4j/parser/expression/BooleanUtilTest.java": "93cdfa5e5904b5f8ed37f04a1cc16112e9713706991c7b663ae4a4ea9460c243",
+        "src/test/java/de/neuland/jade4j/util/CharacterParserTest.java": "4b83d0099d73397d853652b815adbf5967d3adb8449a6c8ae4bc892c3a76726b"
+      }
+    }
+  ],
+  "previous_snapshot_sha256": "e67b0f8ca33a4daf7393395eb97f19d9a35458db11d9ab75aad967ca47d156cc",
+  "previous_split_sha256": "657564601f6dff1f5ca6966142cd9493fdf64628b17faee2761bfe4072030f7b",
+  "registry_rows_before": {
+    "runs": 26,
+    "run_reports": 262,
+    "observations": 262,
+    "provenance": 104,
+    "decisions": 23
+  },
+  "python": "3.13.0",
+  "maven": "mvn",
+  "java_home": "data/processed/tools/temurin8/jdk8u504-b01",
+  "requested_heap_mib": 512,
+  "timeout_seconds": 420,
+  "comparison_seed": 20261101,
+  "comparison_orders": [
+    "selector_declared",
+    "random_seeded",
+    "history_failure_first",
+    "short_history_duration_first",
+    "changed_name_proximity_first"
+  ],
+  "history_policy": "Progressive within each new clone, based on results received before each decision.",
+  "selection_policy": "Targeted pairs chosen from upstream fixes identified in Git. Per project, the first version contains the active test and the second is its direct child with the expected fix. Supporting classes were chosen for ordinary stable unit behavior. The declared order is ascending fully qualified class name. Source inspection gives an expectation but does not establish the result of this local run.",
+  "metrics": {
+    "primary": "first failing class rank per run",
+    "secondary": [
+      "rank divided by class count",
+      "recall at ceil(20% of classes)"
+    ],
+    "denominator": "Only runs with a complete candidate population and at least one class failure/error.",
+    "no_failures": null,
+    "pool_projects": false
+  },
+  "context": "Git source, POM and tests from the selected commits. Default OS encoding. No Surefire order override.",
+  "completion_policy": "Attempt the fixed list. Keep failed and incomplete attempts. Stop on unresolved process or active registry entry.",
+  "use": {
+    "cohort": "exploratory_followup",
+    "representative_sample": false,
+    "blind_predictive_test": false,
+    "train_model": false
+  },
+  "script_sha256": "a6dcc5fb9de53723bca4daef02bc357d2f6fc24324adae9b23335319dd7285b7",
+  "pipeline_sha256": {
+    "run_maven_capture.py": "23d0a5cfb95a74ff58e0193b5a3dbc9b1c2aff3164a11f7d6280bed02f71daf3",
+    "collect_prospective.py": "1989ef33645b36c7fd41b28cbee2d0d369792f36dd2755d71459048bc69f1b25",
+    "comparison_plan.py": "8717e6c64e0c7e3ef1144d1304f4ff6b08b2cfa2ab5e803ad69e72c4b426d6e3",
+    "prospective_features.py": "93bc120aa8bb8f2745cac46edb31957ede15ff2b472c9df6c3b299b04ebeab71",
+    "qualify_prospective.py": "ae23de3581882360afd2b9ee2c7d0d03328406bcc608cc7dfaf4275c678c4215",
+    "evaluate_comparisons.py": "034c9bfbd4369cc9fa2da59bf4fad364ac683d3be65d71f1267b71537c4c6768"
+  }
+}

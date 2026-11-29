@@ -1,0 +1,438 @@
+{
+  "schema_version": 1,
+  "kind": "shadow_model_results",
+  "generated_at_utc": "2026-11-13T15:14:42.307568+00:00",
+  "protocol_sha256": "59ab1d1c744c0d7185f522e6df7ef6430a41d941aeb14a5f609c06aa2f46f7dc",
+  "snapshot_sha256": "6b9d64cc0c69ce2032eedd48e308a009e942dc16a3230b548cf7de5ff30d7f81",
+  "model_sha256": "7a51b9387a7b922ecb43ab6329c5ae78237f92a37c0f508a95a0d5a28b7df2df",
+  "planned_captures": 4,
+  "attempted_captures": 4,
+  "complete_populations": 4,
+  "captures_with_failing_class": 0,
+  "capture_status_counts": {
+    "collected": 4
+  },
+  "qualification_counts": {
+    "runs": 36,
+    "class_rows": 301,
+    "projects": 2,
+    "project_commit_groups": 29,
+    "eligible_class_rows": 278,
+    "eligible_commit_groups": 24,
+    "observed_failure_groups": 8
+  },
+  "runs": [
+    {
+      "run_id": "LittleProxy-model-20261113-01-d1dffa8",
+      "project": "adamfisk@LittleProxy",
+      "head": "d1dffa874e953493d371a587fcf89d1439aeb31d",
+      "class_count": 4,
+      "recall_budget": 1,
+      "effective_budget_fraction": 0.25,
+      "capture_status": "collected",
+      "evaluation_status": "evaluated",
+      "reason": null,
+      "score_receipt": {
+        "path": "data/processed/expansion/2026-11-13-model/preexecution-scores/LittleProxy-model-20261113-01-d1dffa8.json",
+        "sha256": "fc9a0fa61f5369ae79efbccf86fca243105b2f84ff226ad8e0de603b19300359",
+        "recorded_at": "2026-11-13T15:09:47.789426+00:00",
+        "before_test_process": true
+      },
+      "orders": {
+        "changed_name_proximity_first": {
+          "order": [
+            "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+            "org.littleshoot.proxy.impl.ProxyUtilsTest",
+            "org.littleshoot.proxy.ProxyHeadersTest",
+            "org.littleshoot.proxy.StopProxyTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "history_failure_first": {
+          "order": [
+            "org.littleshoot.proxy.impl.ProxyUtilsTest",
+            "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+            "org.littleshoot.proxy.ProxyHeadersTest",
+            "org.littleshoot.proxy.StopProxyTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "random_seeded": {
+          "order": [
+            "org.littleshoot.proxy.StopProxyTest",
+            "org.littleshoot.proxy.ProxyHeadersTest",
+            "org.littleshoot.proxy.impl.ProxyUtilsTest",
+            "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "selector_declared": {
+          "order": [
+            "org.littleshoot.proxy.impl.ProxyUtilsTest",
+            "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+            "org.littleshoot.proxy.ProxyHeadersTest",
+            "org.littleshoot.proxy.StopProxyTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "short_history_duration_first": {
+          "order": [
+            "org.littleshoot.proxy.impl.ProxyUtilsTest",
+            "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+            "org.littleshoot.proxy.ProxyHeadersTest",
+            "org.littleshoot.proxy.StopProxyTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "logistic_model": {
+          "order": [
+            "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+            "org.littleshoot.proxy.impl.ProxyUtilsTest",
+            "org.littleshoot.proxy.ProxyHeadersTest",
+            "org.littleshoot.proxy.StopProxyTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        }
+      },
+      "maven_exit": 0,
+      "registry_state": "finished_with_reports",
+      "reports": 4,
+      "coverage": {
+        "missing": [],
+        "unexpected": [],
+        "repeated": [],
+        "all_skipped": []
+      },
+      "observed_available_at": "2026-11-13T15:11:10.615004+00:00",
+      "observed_failing_classes": []
+    },
+    {
+      "run_id": "jade4j-model-20261113-02-4d5dacb",
+      "project": "neuland@jade4j",
+      "head": "4d5dacbac2b3a42f9e9d13194d6794d44387b2be",
+      "class_count": 6,
+      "recall_budget": 2,
+      "effective_budget_fraction": 0.3333333333333333,
+      "capture_status": "collected",
+      "evaluation_status": "evaluated",
+      "reason": null,
+      "score_receipt": {
+        "path": "data/processed/expansion/2026-11-13-model/preexecution-scores/jade4j-model-20261113-02-4d5dacb.json",
+        "sha256": "b18ddf6e0ab7e9e4a75fa8af821c9c4efbab7cb94a3b0474c448b47b1f34d74e",
+        "recorded_at": "2026-11-13T15:11:17.122922+00:00",
+        "before_test_process": true
+      },
+      "orders": {
+        "changed_name_proximity_first": {
+          "order": [
+            "de.neuland.jade4j.model.JadeModelTest",
+            "de.neuland.jade4j.parser.AssignmentParserTest",
+            "de.neuland.jade4j.parser.PathHelperTest",
+            "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+            "de.neuland.jade4j.util.CharacterParserTest",
+            "de.neuland.jade4j.util.ArgumentSplitterTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "history_failure_first": {
+          "order": [
+            "de.neuland.jade4j.model.JadeModelTest",
+            "de.neuland.jade4j.parser.AssignmentParserTest",
+            "de.neuland.jade4j.parser.PathHelperTest",
+            "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+            "de.neuland.jade4j.util.CharacterParserTest",
+            "de.neuland.jade4j.util.ArgumentSplitterTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "random_seeded": {
+          "order": [
+            "de.neuland.jade4j.parser.AssignmentParserTest",
+            "de.neuland.jade4j.util.CharacterParserTest",
+            "de.neuland.jade4j.parser.PathHelperTest",
+            "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+            "de.neuland.jade4j.util.ArgumentSplitterTest",
+            "de.neuland.jade4j.model.JadeModelTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "selector_declared": {
+          "order": [
+            "de.neuland.jade4j.model.JadeModelTest",
+            "de.neuland.jade4j.parser.AssignmentParserTest",
+            "de.neuland.jade4j.parser.PathHelperTest",
+            "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+            "de.neuland.jade4j.util.CharacterParserTest",
+            "de.neuland.jade4j.util.ArgumentSplitterTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "short_history_duration_first": {
+          "order": [
+            "de.neuland.jade4j.model.JadeModelTest",
+            "de.neuland.jade4j.parser.AssignmentParserTest",
+            "de.neuland.jade4j.parser.PathHelperTest",
+            "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+            "de.neuland.jade4j.util.CharacterParserTest",
+            "de.neuland.jade4j.util.ArgumentSplitterTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "logistic_model": {
+          "order": [
+            "de.neuland.jade4j.model.JadeModelTest",
+            "de.neuland.jade4j.parser.AssignmentParserTest",
+            "de.neuland.jade4j.parser.PathHelperTest",
+            "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+            "de.neuland.jade4j.util.CharacterParserTest",
+            "de.neuland.jade4j.util.ArgumentSplitterTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        }
+      },
+      "maven_exit": 0,
+      "registry_state": "finished_with_reports",
+      "reports": 6,
+      "coverage": {
+        "missing": [],
+        "unexpected": [],
+        "repeated": [],
+        "all_skipped": []
+      },
+      "observed_available_at": "2026-11-13T15:12:42.367163+00:00",
+      "observed_failing_classes": []
+    },
+    {
+      "run_id": "LittleProxy-model-20261113-03-070e6c1",
+      "project": "adamfisk@LittleProxy",
+      "head": "070e6c11574ebd1b0c2edb5f87421664d8b8db18",
+      "class_count": 4,
+      "recall_budget": 1,
+      "effective_budget_fraction": 0.25,
+      "capture_status": "collected",
+      "evaluation_status": "evaluated",
+      "reason": null,
+      "score_receipt": {
+        "path": "data/processed/expansion/2026-11-13-model/preexecution-scores/LittleProxy-model-20261113-03-070e6c1.json",
+        "sha256": "f2f2c612386f62368019aa87c2be122d4825e4d36dce4cc3e125a65c0ea3b4a3",
+        "recorded_at": "2026-11-13T15:12:50.262976+00:00",
+        "before_test_process": true
+      },
+      "orders": {
+        "changed_name_proximity_first": {
+          "order": [
+            "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+            "org.littleshoot.proxy.impl.ProxyUtilsTest",
+            "org.littleshoot.proxy.ProxyHeadersTest",
+            "org.littleshoot.proxy.StopProxyTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "history_failure_first": {
+          "order": [
+            "org.littleshoot.proxy.impl.ProxyUtilsTest",
+            "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+            "org.littleshoot.proxy.ProxyHeadersTest",
+            "org.littleshoot.proxy.StopProxyTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "random_seeded": {
+          "order": [
+            "org.littleshoot.proxy.StopProxyTest",
+            "org.littleshoot.proxy.ProxyHeadersTest",
+            "org.littleshoot.proxy.impl.ProxyUtilsTest",
+            "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "selector_declared": {
+          "order": [
+            "org.littleshoot.proxy.impl.ProxyUtilsTest",
+            "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+            "org.littleshoot.proxy.ProxyHeadersTest",
+            "org.littleshoot.proxy.StopProxyTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "short_history_duration_first": {
+          "order": [
+            "org.littleshoot.proxy.impl.ProxyUtilsTest",
+            "org.littleshoot.proxy.StopProxyTest",
+            "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+            "org.littleshoot.proxy.ProxyHeadersTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "logistic_model": {
+          "order": [
+            "org.littleshoot.proxy.ProxyHeadersTest",
+            "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+            "org.littleshoot.proxy.StopProxyTest",
+            "org.littleshoot.proxy.impl.ProxyUtilsTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        }
+      },
+      "maven_exit": 0,
+      "registry_state": "finished_with_reports",
+      "reports": 4,
+      "coverage": {
+        "missing": [],
+        "unexpected": [],
+        "repeated": [],
+        "all_skipped": []
+      },
+      "observed_available_at": "2026-11-13T15:13:25.356779+00:00",
+      "observed_failing_classes": []
+    },
+    {
+      "run_id": "jade4j-model-20261113-04-8ba7aa4",
+      "project": "neuland@jade4j",
+      "head": "8ba7aa49d2bbf8c7b44abd24893ac20aeda088dc",
+      "class_count": 6,
+      "recall_budget": 2,
+      "effective_budget_fraction": 0.3333333333333333,
+      "capture_status": "collected",
+      "evaluation_status": "evaluated",
+      "reason": null,
+      "score_receipt": {
+        "path": "data/processed/expansion/2026-11-13-model/preexecution-scores/jade4j-model-20261113-04-8ba7aa4.json",
+        "sha256": "cbe59dfb0623a0f11714c34d2591b27c918349753457d6c06d82a3b2a3834a66",
+        "recorded_at": "2026-11-13T15:13:30.888661+00:00",
+        "before_test_process": true
+      },
+      "orders": {
+        "changed_name_proximity_first": {
+          "order": [
+            "de.neuland.jade4j.model.JadeModelTest",
+            "de.neuland.jade4j.parser.AssignmentParserTest",
+            "de.neuland.jade4j.parser.PathHelperTest",
+            "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+            "de.neuland.jade4j.util.CharacterParserTest",
+            "de.neuland.jade4j.util.ArgumentSplitterTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "history_failure_first": {
+          "order": [
+            "de.neuland.jade4j.model.JadeModelTest",
+            "de.neuland.jade4j.parser.AssignmentParserTest",
+            "de.neuland.jade4j.parser.PathHelperTest",
+            "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+            "de.neuland.jade4j.util.CharacterParserTest",
+            "de.neuland.jade4j.util.ArgumentSplitterTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "random_seeded": {
+          "order": [
+            "de.neuland.jade4j.parser.AssignmentParserTest",
+            "de.neuland.jade4j.util.CharacterParserTest",
+            "de.neuland.jade4j.parser.PathHelperTest",
+            "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+            "de.neuland.jade4j.util.ArgumentSplitterTest",
+            "de.neuland.jade4j.model.JadeModelTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "selector_declared": {
+          "order": [
+            "de.neuland.jade4j.model.JadeModelTest",
+            "de.neuland.jade4j.parser.AssignmentParserTest",
+            "de.neuland.jade4j.parser.PathHelperTest",
+            "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+            "de.neuland.jade4j.util.CharacterParserTest",
+            "de.neuland.jade4j.util.ArgumentSplitterTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "short_history_duration_first": {
+          "order": [
+            "de.neuland.jade4j.parser.PathHelperTest",
+            "de.neuland.jade4j.util.ArgumentSplitterTest",
+            "de.neuland.jade4j.model.JadeModelTest",
+            "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+            "de.neuland.jade4j.util.CharacterParserTest",
+            "de.neuland.jade4j.parser.AssignmentParserTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "logistic_model": {
+          "order": [
+            "de.neuland.jade4j.parser.AssignmentParserTest",
+            "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+            "de.neuland.jade4j.util.CharacterParserTest",
+            "de.neuland.jade4j.model.JadeModelTest",
+            "de.neuland.jade4j.parser.PathHelperTest",
+            "de.neuland.jade4j.util.ArgumentSplitterTest"
+          ],
+          "first_failing_class_rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        }
+      },
+      "maven_exit": 0,
+      "registry_state": "finished_with_reports",
+      "reports": 6,
+      "coverage": {
+        "missing": [],
+        "unexpected": [],
+        "repeated": [],
+        "all_skipped": []
+      },
+      "observed_available_at": "2026-11-13T15:13:58.561425+00:00",
+      "observed_failing_classes": []
+    }
+  ],
+  "apfd": null,
+  "training_ready": false,
+  "model_order_applied": false,
+  "ci_speedup_measured": false
+}

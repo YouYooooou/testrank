@@ -1,0 +1,67 @@
+{
+  "verified_at_utc": "2026-11-04T17:50:44.877598+00:00",
+  "python_tests": {
+    "command": ".\\.venv\\Scripts\\python.exe -m unittest discover -s ml/tests -v",
+    "count": 378,
+    "seconds": 341.646,
+    "result": "OK",
+    "log": "data/processed/expansion/2026-11-04-retry/tests.log",
+    "log_sha256": "43f7027328525da45c392d9cad45b17000ade0219bf785b08aa16cb5bd6a16d6"
+  },
+  "snapshots_verified_sha256": {
+    "data/processed/prospective-snapshot-2026-10-31.sqlite": "33ce185a8f7f99eb402bf5d6abe0484426ed3b6c734288c9fe1f8f555bf54ec9",
+    "data/processed/prospective-snapshot-features-2026-10-31.sqlite": "4517f7c80fd90710ab29f61de01dc91dadcf79a00ae9e650e3207601cfafa088",
+    "data/processed/prospective-snapshot-comparisons-2026-11-01.sqlite": "28beb1f4bd01e626d346388b8107e1a33520f3dd5e471f7906680ec1d449c665",
+    "data/processed/timeout-diagnostics/2026-11-02/registry-snapshot.sqlite": "4e29dd284eaf3cfdf11a4a23700d945f00d839fda638d6256569f769eb8948b1",
+    "data/processed/phase-diagnostics/2026-11-04/registry-snapshot.sqlite": "71b5f66603b4aaa74ab475fbdf498252dc1263217d993efeb8c505a0aa532ae3",
+    "data/processed/expansion/2026-11-04-retry/prospective-snapshot-expansion-2026-11-04.sqlite": "a719f48aa42536846ef6d3a0bba1f20000db54316ba9e0662190261948938c1d"
+  },
+  "old_workspaces_and_new_clones_clean_at_expected_heads": {
+    "data/processed/workspaces/2026-10-31/LittleProxy": "70edbe1c502d79449fb5ceb9d00cca6a0759d56f",
+    "data/processed/workspaces/2026-11-01/LittleProxy": "43ee962b0bb8f107409943670d49def683c2c082",
+    "data/processed/workspaces/2026-11-02-diagnostics/LittleProxy": "43ee962b0bb8f107409943670d49def683c2c082",
+    "data/processed/workspaces/2026-11-04-phases/LittleProxy": "43ee962b0bb8f107409943670d49def683c2c082",
+    "data/processed/workspaces/2026-11-04-expansion/jade4j": "bb914e57b23e0fd5485f5b971a711fe103839335"
+  },
+  "all_snapshot_rows_present_unchanged_in_main": {
+    "runs": 11,
+    "run_reports": 32,
+    "observations": 32,
+    "provenance": 44,
+    "decisions": 8
+  },
+  "original_seven_run_rows_preserved": {
+    "runs": 7,
+    "run_reports": 23,
+    "observations": 23,
+    "provenance": 28,
+    "decisions": 4
+  },
+  "executed_code_archives_match_preexecution_pins": true,
+  "retry_capture_modules_still_match_executed_code": true,
+  "qualification_replay_identical_except_generated_at": true,
+  "phase_audit_replay_identical_except_generated_at": true,
+  "previous_seven_comparison_evaluations_unchanged": true,
+  "new_comparison_replay_identical": true,
+  "independent_phase_verification_sha256": "3af046b5691e002697121e0f0bbbefe4f1e27a3f5f75668431fe39603a9e5461",
+  "independent_expansion_verification_sha256": "ae7ee3786881b428b382ced2b0832e42ab46f3ef2b956d991837d11675487068",
+  "python_syntax_files": 45,
+  "json_files_checked_before_this_receipt": 6,
+  "local_markdown_links": 122,
+  "git_diff_check": "passed",
+  "current_module_sha256": {
+    "run_maven_capture.py": "23d0a5cfb95a74ff58e0193b5a3dbc9b1c2aff3164a11f7d6280bed02f71daf3",
+    "audit_phase_timings.py": "ef18faaf878700b7720e8d4f50f826934fff85fd4fb5bfdacc61618df84db01f",
+    "qualify_prospective.py": "ae23de3581882360afd2b9ee2c7d0d03328406bcc608cc7dfaf4275c678c4215",
+    "audit_timeout_repeats.py": "cc0b8ab0cf840212a75ca6213a0714c64d34ed1b6224970454bfe4f252ed1564",
+    "evaluate_comparisons.py": "034c9bfbd4369cc9fa2da59bf4fad364ac683d3be65d71f1267b71537c4c6768"
+  },
+  "report_sha256": "4043acbccda56adc12fb2dbc46a01d17afef2d7a300fa3a31c5f61639b535e6f",
+  "training_ready": false,
+  "review_notes": [
+    "Independent read-only agent review reproduced qualification output.",
+    "Diagnostic historical inputs remain separated by registry and clone; shared feature policy does not itself filter instrumentation provenance.",
+    "temporal_groups is lexically sorted, not a ready temporal split.",
+    "PID initialization can prewarm hostname; no established DNS exclusion or original timeout cause."
+  ]
+}

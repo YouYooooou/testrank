@@ -1,0 +1,700 @@
+{
+  "schema_version": 1,
+  "kind": "prospective_expanded_class_collection",
+  "preregistered_at_utc": "2026-11-08T11:26:27.266280+00:00",
+  "client_date": "2026-11-08",
+  "project": "neuland@jade4j",
+  "source_repository": "data/processed/workspaces/2026-11-04-expansion/jade4j",
+  "repository": "C:\\testrank-workspaces\\2026-11-08\\jade4j",
+  "registry": "data/processed/prospective.sqlite",
+  "output": "data/processed/expansion/2026-11-08",
+  "snapshot_name": "prospective-snapshot-expanded-2026-11-08.sqlite",
+  "runs": [
+    {
+      "run_id": "jade-20261108-01-dd99bc8",
+      "head_sha": "dd99bc817ab563df93fab38e177ee2524f5829c6",
+      "change_base": "ea6ef5b047fe29241d57e810424d8150b67c115d",
+      "selected_source_inputs": [
+        {
+          "path": "pom.xml",
+          "git_blob": "873a157e22fc8b2c3877fe151c38d6877bd71196",
+          "sha256": "7f23fb005aaa3dd42bf656f22e05276f18ec38b069ff7616486efe207cfd21e9"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/compiler/CompilerIndentationErrorTest.java",
+          "git_blob": "67da391059a525d5982dc478498e0cbb5609290d",
+          "sha256": "d4b09416d4881413c0e0249b25d4a705c875b40c83321f485f12dc83a1642ec0"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/compiler/CompilerTagErrorTest.java",
+          "git_blob": "3fd3641411e91cb300d9c99d5062ad62ef632db8",
+          "sha256": "7396f3dc2016f89db3eabfd9083f57a7f0f884b8bcab8a1173033fa1d6c29d82"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/compiler/CompilerTest.java",
+          "git_blob": "2b14147c255271716e1a5a495d20177c3082693e",
+          "sha256": "fe3e898a2a6df69f58461c8bf9d7ca6efc366c271be78a68665eb1f42b8c77db"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/exceptions/JadeExceptionTest.java",
+          "git_blob": "d4f7d229f2c756501c7fc2e2f8b25728841ff0f8",
+          "sha256": "41ff8b288cbe35384a32f9a4decfef70e2fc3f5114a99f307116af7894501f5f"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/model/JadeModelTest.java",
+          "git_blob": "308288b1d52be673b71c660bc6b35443fa71021c",
+          "sha256": "d1e4c88249fc3909a678d8f329a52c4ca8daa23a43a4597d4cbc55da9a2dcb53"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/AssignmentParserTest.java",
+          "git_blob": "8c2c9bb9fae5ea9396a9de3da4b4e565b34b44b3",
+          "sha256": "19ede71662679541a3befe26a2ee181b9870eb95ea71aacee50f82cb8669f9f6"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/ComplexIndentOutdentParserTest.java",
+          "git_blob": "5d0187d7ab84d03ff14c936b8e94193c701a7f39",
+          "sha256": "e531a4b5d107a1eb2c325ed87e50b2da12239d96e84b9df9c67d90143084d12f"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/DoctypeParserTest.java",
+          "git_blob": "f673e56e89f182c3c2fa0907a30fc033440e304b",
+          "sha256": "b2612ac72b147f5c794d190f423b656febca7293b15f602bc3745cd76346a6dc"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/FileNameBuilderTest.java",
+          "git_blob": "3fb51a153b0527c1dfbfc16499651e089ec619a5",
+          "sha256": "b926e4cd24306e1c0a859f33c101c426b525624410d7ca719bf4eb18d256ccdd"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/IncludeParserTest.java",
+          "git_blob": "9185580808e940eb138ed8315461ffeb3008f6a2",
+          "sha256": "d872589006ab612fea811df3580b9f92d4fef171e840ce2523d7139ec09c71a2"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/JadeParserTest.java",
+          "git_blob": "f8d66a6d680cc53e26644b5ca168fb51fc25794a",
+          "sha256": "2fc4c6b2739abd2d2347a8f6281e69c706350874eced46f88fe3971b9bdb5d06"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/LargeBodyTextParserTest.java",
+          "git_blob": "b97ddd88ffd52ce824a4262f9f738f841f8c1cbc",
+          "sha256": "71a392e900c5d121d4fd08da64b52152b623b005748132a6a08639934c57376c"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/PathHelperTest.java",
+          "git_blob": "b536f23c48074a11dfdfb0abb6c4b1c5f05fe23a",
+          "sha256": "7461963b6a2e751627982c64220a8907dea1bd0fd9810eb852c49c9a76e87808"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/expression/BooleanUtilTest.java",
+          "git_blob": "b7ee7d8ab22382e6b91305eda10c7370486e003b",
+          "sha256": "93cdfa5e5904b5f8ed37f04a1cc16112e9713706991c7b663ae4a4ea9460c243"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/node/TagNodeTest.java",
+          "git_blob": "bde6af729c6f5fe00796d5fa531d49fce1708400",
+          "sha256": "857cb129f13b7f007d70119a24595e9000c213e6608a9141235164b1f8265f91"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/template/JadeConfigurationTest.java",
+          "git_blob": "deec518a6e54be5ffa74d925cdf8a84770baae45",
+          "sha256": "0aaea0da8e082141b535169badf1d72e36680a062cb943b73da5175cc6faa46d"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/template/JadeRunFullTemplateTest.java",
+          "git_blob": "4b9fd74e7ca4846a0a17d35f083bf47a3b5a9527",
+          "sha256": "c2faa40c205c33cb16efc80a356a0b06110991ab4906d8668c9cebb484d46a79"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/template/ReaderTemplateLoaderTest.java",
+          "git_blob": "f4e7aa657d58b564ffcf5af4a81e58fb63a8a55e",
+          "sha256": "233a735a1c2bf1a5130129d958deb7c151ccf23e43370dcd1f5b2a592d53f327"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/util/ArgumentSplitterTest.java",
+          "git_blob": "cdad8ae81e153f11d5e38345934dd9122bf81333",
+          "sha256": "6c123288a2c6d47be06fffbd4650a1133d84ec58c6cc05fe6dd03aa9ea4d3dfb"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/util/CharacterParserTest.java",
+          "git_blob": "2946af2e3c42fcc80f0482bb72f7d863598f06fc",
+          "sha256": "4b83d0099d73397d853652b815adbf5967d3adb8449a6c8ae4bc892c3a76726b"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/util/JadeEscapeTest.java",
+          "git_blob": "bb4e5746ee5a735b406c1273cba222bd33a83951",
+          "sha256": "f3072251765017c0c45e93827f4dc134a84933f9b33cdc241bdea46c52df0d69"
+        }
+      ],
+      "diff_name_status": [
+        "M\tsrc/main/java/de/neuland/jade4j/template/ReaderTemplateLoader.java",
+        "M\tsrc/test/java/de/neuland/jade4j/compiler/IssuesTest.java",
+        "A\tsrc/test/java/de/neuland/jade4j/template/ReaderTemplateLoaderTest.java"
+      ]
+    },
+    {
+      "run_id": "jade-20261108-02-b1b95a4",
+      "head_sha": "b1b95a403c12d41ead35e9c050d1336f313d6dbc",
+      "change_base": "dd99bc817ab563df93fab38e177ee2524f5829c6",
+      "selected_source_inputs": [
+        {
+          "path": "pom.xml",
+          "git_blob": "873a157e22fc8b2c3877fe151c38d6877bd71196",
+          "sha256": "7f23fb005aaa3dd42bf656f22e05276f18ec38b069ff7616486efe207cfd21e9"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/compiler/CompilerIndentationErrorTest.java",
+          "git_blob": "67da391059a525d5982dc478498e0cbb5609290d",
+          "sha256": "d4b09416d4881413c0e0249b25d4a705c875b40c83321f485f12dc83a1642ec0"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/compiler/CompilerTagErrorTest.java",
+          "git_blob": "3fd3641411e91cb300d9c99d5062ad62ef632db8",
+          "sha256": "7396f3dc2016f89db3eabfd9083f57a7f0f884b8bcab8a1173033fa1d6c29d82"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/compiler/CompilerTest.java",
+          "git_blob": "2b14147c255271716e1a5a495d20177c3082693e",
+          "sha256": "fe3e898a2a6df69f58461c8bf9d7ca6efc366c271be78a68665eb1f42b8c77db"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/exceptions/JadeExceptionTest.java",
+          "git_blob": "d4f7d229f2c756501c7fc2e2f8b25728841ff0f8",
+          "sha256": "41ff8b288cbe35384a32f9a4decfef70e2fc3f5114a99f307116af7894501f5f"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/model/JadeModelTest.java",
+          "git_blob": "308288b1d52be673b71c660bc6b35443fa71021c",
+          "sha256": "d1e4c88249fc3909a678d8f329a52c4ca8daa23a43a4597d4cbc55da9a2dcb53"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/AssignmentParserTest.java",
+          "git_blob": "8c2c9bb9fae5ea9396a9de3da4b4e565b34b44b3",
+          "sha256": "19ede71662679541a3befe26a2ee181b9870eb95ea71aacee50f82cb8669f9f6"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/ComplexIndentOutdentParserTest.java",
+          "git_blob": "5d0187d7ab84d03ff14c936b8e94193c701a7f39",
+          "sha256": "e531a4b5d107a1eb2c325ed87e50b2da12239d96e84b9df9c67d90143084d12f"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/DoctypeParserTest.java",
+          "git_blob": "f673e56e89f182c3c2fa0907a30fc033440e304b",
+          "sha256": "b2612ac72b147f5c794d190f423b656febca7293b15f602bc3745cd76346a6dc"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/FileNameBuilderTest.java",
+          "git_blob": "3fb51a153b0527c1dfbfc16499651e089ec619a5",
+          "sha256": "b926e4cd24306e1c0a859f33c101c426b525624410d7ca719bf4eb18d256ccdd"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/IncludeParserTest.java",
+          "git_blob": "9185580808e940eb138ed8315461ffeb3008f6a2",
+          "sha256": "d872589006ab612fea811df3580b9f92d4fef171e840ce2523d7139ec09c71a2"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/JadeParserTest.java",
+          "git_blob": "f8d66a6d680cc53e26644b5ca168fb51fc25794a",
+          "sha256": "2fc4c6b2739abd2d2347a8f6281e69c706350874eced46f88fe3971b9bdb5d06"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/LargeBodyTextParserTest.java",
+          "git_blob": "b97ddd88ffd52ce824a4262f9f738f841f8c1cbc",
+          "sha256": "71a392e900c5d121d4fd08da64b52152b623b005748132a6a08639934c57376c"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/PathHelperTest.java",
+          "git_blob": "b536f23c48074a11dfdfb0abb6c4b1c5f05fe23a",
+          "sha256": "7461963b6a2e751627982c64220a8907dea1bd0fd9810eb852c49c9a76e87808"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/expression/BooleanUtilTest.java",
+          "git_blob": "b7ee7d8ab22382e6b91305eda10c7370486e003b",
+          "sha256": "93cdfa5e5904b5f8ed37f04a1cc16112e9713706991c7b663ae4a4ea9460c243"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/node/TagNodeTest.java",
+          "git_blob": "bde6af729c6f5fe00796d5fa531d49fce1708400",
+          "sha256": "857cb129f13b7f007d70119a24595e9000c213e6608a9141235164b1f8265f91"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/template/JadeConfigurationTest.java",
+          "git_blob": "deec518a6e54be5ffa74d925cdf8a84770baae45",
+          "sha256": "0aaea0da8e082141b535169badf1d72e36680a062cb943b73da5175cc6faa46d"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/template/JadeRunFullTemplateTest.java",
+          "git_blob": "4b9fd74e7ca4846a0a17d35f083bf47a3b5a9527",
+          "sha256": "c2faa40c205c33cb16efc80a356a0b06110991ab4906d8668c9cebb484d46a79"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/template/ReaderTemplateLoaderTest.java",
+          "git_blob": "f4e7aa657d58b564ffcf5af4a81e58fb63a8a55e",
+          "sha256": "233a735a1c2bf1a5130129d958deb7c151ccf23e43370dcd1f5b2a592d53f327"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/util/ArgumentSplitterTest.java",
+          "git_blob": "cdad8ae81e153f11d5e38345934dd9122bf81333",
+          "sha256": "6c123288a2c6d47be06fffbd4650a1133d84ec58c6cc05fe6dd03aa9ea4d3dfb"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/util/CharacterParserTest.java",
+          "git_blob": "2946af2e3c42fcc80f0482bb72f7d863598f06fc",
+          "sha256": "4b83d0099d73397d853652b815adbf5967d3adb8449a6c8ae4bc892c3a76726b"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/util/JadeEscapeTest.java",
+          "git_blob": "bb4e5746ee5a735b406c1273cba222bd33a83951",
+          "sha256": "f3072251765017c0c45e93827f4dc134a84933f9b33cdc241bdea46c52df0d69"
+        }
+      ],
+      "diff_name_status": [
+        "M\tHistory.md"
+      ]
+    },
+    {
+      "run_id": "jade-20261108-03-12a7ee7",
+      "head_sha": "12a7ee75382229da9019c878e821189a73c56a3f",
+      "change_base": "b1b95a403c12d41ead35e9c050d1336f313d6dbc",
+      "selected_source_inputs": [
+        {
+          "path": "pom.xml",
+          "git_blob": "873a157e22fc8b2c3877fe151c38d6877bd71196",
+          "sha256": "7f23fb005aaa3dd42bf656f22e05276f18ec38b069ff7616486efe207cfd21e9"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/compiler/CompilerIndentationErrorTest.java",
+          "git_blob": "853b6a43b037dea11f71f74a5bceaf9e68da3988",
+          "sha256": "a2a3ef3f152f32ca81c3c6142983544d1894c0fc29b623cb42664b37e8ee02a7"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/compiler/CompilerTagErrorTest.java",
+          "git_blob": "a75ff62b4fa591efd7d49058af1f02996ee2e011",
+          "sha256": "a418c483a9df5eabe4483eb78d61b6d55d31b9924f0bcb41db9984e21e6b627b"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/compiler/CompilerTest.java",
+          "git_blob": "e1b615d2bc58bbdea2482a7e53fe5ce2192584ab",
+          "sha256": "f3db42d22f04272e12ca426a590cbaf1007ca944b59b94477531cd8e9bbde78a"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/exceptions/JadeExceptionTest.java",
+          "git_blob": "d4f7d229f2c756501c7fc2e2f8b25728841ff0f8",
+          "sha256": "41ff8b288cbe35384a32f9a4decfef70e2fc3f5114a99f307116af7894501f5f"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/model/JadeModelTest.java",
+          "git_blob": "308288b1d52be673b71c660bc6b35443fa71021c",
+          "sha256": "d1e4c88249fc3909a678d8f329a52c4ca8daa23a43a4597d4cbc55da9a2dcb53"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/AssignmentParserTest.java",
+          "git_blob": "8c2c9bb9fae5ea9396a9de3da4b4e565b34b44b3",
+          "sha256": "19ede71662679541a3befe26a2ee181b9870eb95ea71aacee50f82cb8669f9f6"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/ComplexIndentOutdentParserTest.java",
+          "git_blob": "5d0187d7ab84d03ff14c936b8e94193c701a7f39",
+          "sha256": "e531a4b5d107a1eb2c325ed87e50b2da12239d96e84b9df9c67d90143084d12f"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/DoctypeParserTest.java",
+          "git_blob": "f673e56e89f182c3c2fa0907a30fc033440e304b",
+          "sha256": "b2612ac72b147f5c794d190f423b656febca7293b15f602bc3745cd76346a6dc"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/FileNameBuilderTest.java",
+          "git_blob": "3fb51a153b0527c1dfbfc16499651e089ec619a5",
+          "sha256": "b926e4cd24306e1c0a859f33c101c426b525624410d7ca719bf4eb18d256ccdd"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/IncludeParserTest.java",
+          "git_blob": "9185580808e940eb138ed8315461ffeb3008f6a2",
+          "sha256": "d872589006ab612fea811df3580b9f92d4fef171e840ce2523d7139ec09c71a2"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/JadeParserTest.java",
+          "git_blob": "f8d66a6d680cc53e26644b5ca168fb51fc25794a",
+          "sha256": "2fc4c6b2739abd2d2347a8f6281e69c706350874eced46f88fe3971b9bdb5d06"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/LargeBodyTextParserTest.java",
+          "git_blob": "b97ddd88ffd52ce824a4262f9f738f841f8c1cbc",
+          "sha256": "71a392e900c5d121d4fd08da64b52152b623b005748132a6a08639934c57376c"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/PathHelperTest.java",
+          "git_blob": "83a3339cfdcd2c43e371fa804a81db645d55d5bf",
+          "sha256": "9d71b5afce879600d84c34c801d26e5c7082e92883be3ff2a060ad780b97e2d1"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/expression/BooleanUtilTest.java",
+          "git_blob": "b7ee7d8ab22382e6b91305eda10c7370486e003b",
+          "sha256": "93cdfa5e5904b5f8ed37f04a1cc16112e9713706991c7b663ae4a4ea9460c243"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/node/TagNodeTest.java",
+          "git_blob": "bde6af729c6f5fe00796d5fa531d49fce1708400",
+          "sha256": "857cb129f13b7f007d70119a24595e9000c213e6608a9141235164b1f8265f91"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/template/JadeConfigurationTest.java",
+          "git_blob": "2ba489513b943e5f3efd31ad62c36bee4f53f19a",
+          "sha256": "6654b76b74a5a58dcc767049eae1a09f3c128de385966f972eed4e68d71167f0"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/template/JadeRunFullTemplateTest.java",
+          "git_blob": "4b9fd74e7ca4846a0a17d35f083bf47a3b5a9527",
+          "sha256": "c2faa40c205c33cb16efc80a356a0b06110991ab4906d8668c9cebb484d46a79"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/template/ReaderTemplateLoaderTest.java",
+          "git_blob": "f4e7aa657d58b564ffcf5af4a81e58fb63a8a55e",
+          "sha256": "233a735a1c2bf1a5130129d958deb7c151ccf23e43370dcd1f5b2a592d53f327"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/util/ArgumentSplitterTest.java",
+          "git_blob": "cdad8ae81e153f11d5e38345934dd9122bf81333",
+          "sha256": "6c123288a2c6d47be06fffbd4650a1133d84ec58c6cc05fe6dd03aa9ea4d3dfb"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/util/CharacterParserTest.java",
+          "git_blob": "2946af2e3c42fcc80f0482bb72f7d863598f06fc",
+          "sha256": "4b83d0099d73397d853652b815adbf5967d3adb8449a6c8ae4bc892c3a76726b"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/util/JadeEscapeTest.java",
+          "git_blob": "bb4e5746ee5a735b406c1273cba222bd33a83951",
+          "sha256": "f3072251765017c0c45e93827f4dc134a84933f9b33cdc241bdea46c52df0d69"
+        }
+      ],
+      "diff_name_status": [
+        "M\tsrc/main/java/de/neuland/jade4j/Jade4J.java",
+        "M\tsrc/main/java/de/neuland/jade4j/JadeConfiguration.java",
+        "A\tsrc/main/java/de/neuland/jade4j/exceptions/JadeTemplateLoaderException.java",
+        "M\tsrc/main/java/de/neuland/jade4j/lexer/Lexer.java",
+        "M\tsrc/main/java/de/neuland/jade4j/parser/Parser.java",
+        "M\tsrc/main/java/de/neuland/jade4j/parser/PathHelper.java",
+        "M\tsrc/main/java/de/neuland/jade4j/template/FileTemplateLoader.java",
+        "M\tsrc/test/java/de/neuland/jade4j/compiler/CompilerIndentationErrorTest.java",
+        "M\tsrc/test/java/de/neuland/jade4j/compiler/CompilerTagErrorTest.java",
+        "M\tsrc/test/java/de/neuland/jade4j/compiler/CompilerTest.java",
+        "M\tsrc/test/java/de/neuland/jade4j/compiler/OriginalJade20150515Test.java",
+        "M\tsrc/test/java/de/neuland/jade4j/compiler/OriginalJade20150927Test.java",
+        "M\tsrc/test/java/de/neuland/jade4j/parser/ParserTest.java",
+        "M\tsrc/test/java/de/neuland/jade4j/parser/PathHelperTest.java",
+        "M\tsrc/test/java/de/neuland/jade4j/template/JadeConfigurationTest.java"
+      ]
+    },
+    {
+      "run_id": "jade-20261108-04-5ec464d",
+      "head_sha": "5ec464dce5a6850cce9d764d65a463a42ca90be2",
+      "change_base": "12a7ee75382229da9019c878e821189a73c56a3f",
+      "selected_source_inputs": [
+        {
+          "path": "pom.xml",
+          "git_blob": "873a157e22fc8b2c3877fe151c38d6877bd71196",
+          "sha256": "7f23fb005aaa3dd42bf656f22e05276f18ec38b069ff7616486efe207cfd21e9"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/compiler/CompilerIndentationErrorTest.java",
+          "git_blob": "853b6a43b037dea11f71f74a5bceaf9e68da3988",
+          "sha256": "a2a3ef3f152f32ca81c3c6142983544d1894c0fc29b623cb42664b37e8ee02a7"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/compiler/CompilerTagErrorTest.java",
+          "git_blob": "a75ff62b4fa591efd7d49058af1f02996ee2e011",
+          "sha256": "a418c483a9df5eabe4483eb78d61b6d55d31b9924f0bcb41db9984e21e6b627b"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/compiler/CompilerTest.java",
+          "git_blob": "e1b615d2bc58bbdea2482a7e53fe5ce2192584ab",
+          "sha256": "f3db42d22f04272e12ca426a590cbaf1007ca944b59b94477531cd8e9bbde78a"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/exceptions/JadeExceptionTest.java",
+          "git_blob": "d4f7d229f2c756501c7fc2e2f8b25728841ff0f8",
+          "sha256": "41ff8b288cbe35384a32f9a4decfef70e2fc3f5114a99f307116af7894501f5f"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/model/JadeModelTest.java",
+          "git_blob": "308288b1d52be673b71c660bc6b35443fa71021c",
+          "sha256": "d1e4c88249fc3909a678d8f329a52c4ca8daa23a43a4597d4cbc55da9a2dcb53"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/AssignmentParserTest.java",
+          "git_blob": "8c2c9bb9fae5ea9396a9de3da4b4e565b34b44b3",
+          "sha256": "19ede71662679541a3befe26a2ee181b9870eb95ea71aacee50f82cb8669f9f6"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/ComplexIndentOutdentParserTest.java",
+          "git_blob": "5d0187d7ab84d03ff14c936b8e94193c701a7f39",
+          "sha256": "e531a4b5d107a1eb2c325ed87e50b2da12239d96e84b9df9c67d90143084d12f"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/DoctypeParserTest.java",
+          "git_blob": "f673e56e89f182c3c2fa0907a30fc033440e304b",
+          "sha256": "b2612ac72b147f5c794d190f423b656febca7293b15f602bc3745cd76346a6dc"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/FileNameBuilderTest.java",
+          "git_blob": "3fb51a153b0527c1dfbfc16499651e089ec619a5",
+          "sha256": "b926e4cd24306e1c0a859f33c101c426b525624410d7ca719bf4eb18d256ccdd"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/IncludeParserTest.java",
+          "git_blob": "9185580808e940eb138ed8315461ffeb3008f6a2",
+          "sha256": "d872589006ab612fea811df3580b9f92d4fef171e840ce2523d7139ec09c71a2"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/JadeParserTest.java",
+          "git_blob": "f8d66a6d680cc53e26644b5ca168fb51fc25794a",
+          "sha256": "2fc4c6b2739abd2d2347a8f6281e69c706350874eced46f88fe3971b9bdb5d06"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/LargeBodyTextParserTest.java",
+          "git_blob": "b97ddd88ffd52ce824a4262f9f738f841f8c1cbc",
+          "sha256": "71a392e900c5d121d4fd08da64b52152b623b005748132a6a08639934c57376c"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/PathHelperTest.java",
+          "git_blob": "83a3339cfdcd2c43e371fa804a81db645d55d5bf",
+          "sha256": "9d71b5afce879600d84c34c801d26e5c7082e92883be3ff2a060ad780b97e2d1"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/expression/BooleanUtilTest.java",
+          "git_blob": "b7ee7d8ab22382e6b91305eda10c7370486e003b",
+          "sha256": "93cdfa5e5904b5f8ed37f04a1cc16112e9713706991c7b663ae4a4ea9460c243"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/node/TagNodeTest.java",
+          "git_blob": "bde6af729c6f5fe00796d5fa531d49fce1708400",
+          "sha256": "857cb129f13b7f007d70119a24595e9000c213e6608a9141235164b1f8265f91"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/template/JadeConfigurationTest.java",
+          "git_blob": "f06fb3e281469f394d680e13eb81ed97e87c81d4",
+          "sha256": "582ffcbe00df8d8cc93c49f0c6c0356b0b42d35682683716d5331ec89b5d185d"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/template/JadeRunFullTemplateTest.java",
+          "git_blob": "4b9fd74e7ca4846a0a17d35f083bf47a3b5a9527",
+          "sha256": "c2faa40c205c33cb16efc80a356a0b06110991ab4906d8668c9cebb484d46a79"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/template/ReaderTemplateLoaderTest.java",
+          "git_blob": "f4e7aa657d58b564ffcf5af4a81e58fb63a8a55e",
+          "sha256": "233a735a1c2bf1a5130129d958deb7c151ccf23e43370dcd1f5b2a592d53f327"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/util/ArgumentSplitterTest.java",
+          "git_blob": "cdad8ae81e153f11d5e38345934dd9122bf81333",
+          "sha256": "6c123288a2c6d47be06fffbd4650a1133d84ec58c6cc05fe6dd03aa9ea4d3dfb"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/util/CharacterParserTest.java",
+          "git_blob": "2946af2e3c42fcc80f0482bb72f7d863598f06fc",
+          "sha256": "4b83d0099d73397d853652b815adbf5967d3adb8449a6c8ae4bc892c3a76726b"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/util/JadeEscapeTest.java",
+          "git_blob": "bb4e5746ee5a735b406c1273cba222bd33a83951",
+          "sha256": "f3072251765017c0c45e93827f4dc134a84933f9b33cdc241bdea46c52df0d69"
+        }
+      ],
+      "diff_name_status": [
+        "M\tsrc/test/java/de/neuland/jade4j/template/JadeConfigurationTest.java"
+      ]
+    },
+    {
+      "run_id": "jade-20261108-05-bb914e5",
+      "head_sha": "bb914e57b23e0fd5485f5b971a711fe103839335",
+      "change_base": "5ec464dce5a6850cce9d764d65a463a42ca90be2",
+      "selected_source_inputs": [
+        {
+          "path": "pom.xml",
+          "git_blob": "7abd4dc4b04a433f14546e476ecec79f90d6d114",
+          "sha256": "d1fee289aead04e5138f6f03177a0504664d3db13fb5185420fee45414ab4a59"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/compiler/CompilerIndentationErrorTest.java",
+          "git_blob": "853b6a43b037dea11f71f74a5bceaf9e68da3988",
+          "sha256": "a2a3ef3f152f32ca81c3c6142983544d1894c0fc29b623cb42664b37e8ee02a7"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/compiler/CompilerTagErrorTest.java",
+          "git_blob": "a75ff62b4fa591efd7d49058af1f02996ee2e011",
+          "sha256": "a418c483a9df5eabe4483eb78d61b6d55d31b9924f0bcb41db9984e21e6b627b"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/compiler/CompilerTest.java",
+          "git_blob": "e1b615d2bc58bbdea2482a7e53fe5ce2192584ab",
+          "sha256": "f3db42d22f04272e12ca426a590cbaf1007ca944b59b94477531cd8e9bbde78a"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/exceptions/JadeExceptionTest.java",
+          "git_blob": "d4f7d229f2c756501c7fc2e2f8b25728841ff0f8",
+          "sha256": "41ff8b288cbe35384a32f9a4decfef70e2fc3f5114a99f307116af7894501f5f"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/model/JadeModelTest.java",
+          "git_blob": "308288b1d52be673b71c660bc6b35443fa71021c",
+          "sha256": "d1e4c88249fc3909a678d8f329a52c4ca8daa23a43a4597d4cbc55da9a2dcb53"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/AssignmentParserTest.java",
+          "git_blob": "8c2c9bb9fae5ea9396a9de3da4b4e565b34b44b3",
+          "sha256": "19ede71662679541a3befe26a2ee181b9870eb95ea71aacee50f82cb8669f9f6"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/ComplexIndentOutdentParserTest.java",
+          "git_blob": "5d0187d7ab84d03ff14c936b8e94193c701a7f39",
+          "sha256": "e531a4b5d107a1eb2c325ed87e50b2da12239d96e84b9df9c67d90143084d12f"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/DoctypeParserTest.java",
+          "git_blob": "f673e56e89f182c3c2fa0907a30fc033440e304b",
+          "sha256": "b2612ac72b147f5c794d190f423b656febca7293b15f602bc3745cd76346a6dc"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/FileNameBuilderTest.java",
+          "git_blob": "3fb51a153b0527c1dfbfc16499651e089ec619a5",
+          "sha256": "b926e4cd24306e1c0a859f33c101c426b525624410d7ca719bf4eb18d256ccdd"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/IncludeParserTest.java",
+          "git_blob": "9185580808e940eb138ed8315461ffeb3008f6a2",
+          "sha256": "d872589006ab612fea811df3580b9f92d4fef171e840ce2523d7139ec09c71a2"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/JadeParserTest.java",
+          "git_blob": "f8d66a6d680cc53e26644b5ca168fb51fc25794a",
+          "sha256": "2fc4c6b2739abd2d2347a8f6281e69c706350874eced46f88fe3971b9bdb5d06"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/LargeBodyTextParserTest.java",
+          "git_blob": "b97ddd88ffd52ce824a4262f9f738f841f8c1cbc",
+          "sha256": "71a392e900c5d121d4fd08da64b52152b623b005748132a6a08639934c57376c"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/PathHelperTest.java",
+          "git_blob": "83a3339cfdcd2c43e371fa804a81db645d55d5bf",
+          "sha256": "9d71b5afce879600d84c34c801d26e5c7082e92883be3ff2a060ad780b97e2d1"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/expression/BooleanUtilTest.java",
+          "git_blob": "b7ee7d8ab22382e6b91305eda10c7370486e003b",
+          "sha256": "93cdfa5e5904b5f8ed37f04a1cc16112e9713706991c7b663ae4a4ea9460c243"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/parser/node/TagNodeTest.java",
+          "git_blob": "bde6af729c6f5fe00796d5fa531d49fce1708400",
+          "sha256": "857cb129f13b7f007d70119a24595e9000c213e6608a9141235164b1f8265f91"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/template/JadeConfigurationTest.java",
+          "git_blob": "f06fb3e281469f394d680e13eb81ed97e87c81d4",
+          "sha256": "582ffcbe00df8d8cc93c49f0c6c0356b0b42d35682683716d5331ec89b5d185d"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/template/JadeRunFullTemplateTest.java",
+          "git_blob": "4b9fd74e7ca4846a0a17d35f083bf47a3b5a9527",
+          "sha256": "c2faa40c205c33cb16efc80a356a0b06110991ab4906d8668c9cebb484d46a79"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/template/ReaderTemplateLoaderTest.java",
+          "git_blob": "f4e7aa657d58b564ffcf5af4a81e58fb63a8a55e",
+          "sha256": "233a735a1c2bf1a5130129d958deb7c151ccf23e43370dcd1f5b2a592d53f327"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/util/ArgumentSplitterTest.java",
+          "git_blob": "cdad8ae81e153f11d5e38345934dd9122bf81333",
+          "sha256": "6c123288a2c6d47be06fffbd4650a1133d84ec58c6cc05fe6dd03aa9ea4d3dfb"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/util/CharacterParserTest.java",
+          "git_blob": "2946af2e3c42fcc80f0482bb72f7d863598f06fc",
+          "sha256": "4b83d0099d73397d853652b815adbf5967d3adb8449a6c8ae4bc892c3a76726b"
+        },
+        {
+          "path": "src/test/java/de/neuland/jade4j/util/JadeEscapeTest.java",
+          "git_blob": "bb4e5746ee5a735b406c1273cba222bd33a83951",
+          "sha256": "f3072251765017c0c45e93827f4dc134a84933f9b33cdc241bdea46c52df0d69"
+        }
+      ],
+      "diff_name_status": [
+        "M\tHistory.md",
+        "M\tREADME.md",
+        "M\tpom.xml",
+        "M\tsrc/main/java/de/neuland/jade4j/JadeConfiguration.java",
+        "M\tsrc/test/java/de/neuland/jade4j/compiler/OriginalJade20150927Test.java"
+      ]
+    }
+  ],
+  "candidate_classes": [
+    "de.neuland.jade4j.compiler.CompilerIndentationErrorTest",
+    "de.neuland.jade4j.compiler.CompilerTagErrorTest",
+    "de.neuland.jade4j.compiler.CompilerTest",
+    "de.neuland.jade4j.exceptions.JadeExceptionTest",
+    "de.neuland.jade4j.model.JadeModelTest",
+    "de.neuland.jade4j.parser.AssignmentParserTest",
+    "de.neuland.jade4j.parser.ComplexIndentOutdentParserTest",
+    "de.neuland.jade4j.parser.DoctypeParserTest",
+    "de.neuland.jade4j.parser.FileNameBuilderTest",
+    "de.neuland.jade4j.parser.IncludeParserTest",
+    "de.neuland.jade4j.parser.JadeParserTest",
+    "de.neuland.jade4j.parser.LargeBodyTextParserTest",
+    "de.neuland.jade4j.parser.PathHelperTest",
+    "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+    "de.neuland.jade4j.parser.node.TagNodeTest",
+    "de.neuland.jade4j.template.JadeConfigurationTest",
+    "de.neuland.jade4j.template.JadeRunFullTemplateTest",
+    "de.neuland.jade4j.template.ReaderTemplateLoaderTest",
+    "de.neuland.jade4j.util.ArgumentSplitterTest",
+    "de.neuland.jade4j.util.CharacterParserTest",
+    "de.neuland.jade4j.util.JadeEscapeTest"
+  ],
+  "planned_class_observations": 105,
+  "source_test_annotations_per_version_indicative": 122,
+  "source_ignored_methods_per_version_indicative": 2,
+  "source_selection": "21 non-parameterized classes present at all five commits; no post-run selection",
+  "source_review_sha256": "cfc84c18d8e855a92ee862e37aad66d4b2dbd20a439c48eb9f552a9902b12aac",
+  "source_review_md_sha256": "d5a77f5f3bb187cec9e31b045ba6b385334097999458208f2e91e59b49ef2042",
+  "java_home": "data/processed/tools/temurin8/jdk8u504-b01",
+  "java_max_heap_mb_requested": 512,
+  "maven": "mvn",
+  "process_timeout_seconds": 600,
+  "quiet_seconds_between_runs": 5,
+  "surefire_fork_count": 0,
+  "full_test_stacktraces": false,
+  "phase_agent": null,
+  "surefire_run_order": null,
+  "record_decision": true,
+  "comparison_seed": 20261101,
+  "expected_prior_history_per_class_if_complete": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "execution_workspace_policy": {
+    "new_clone_exclusive": true,
+    "source_objects_copied_without_hardlinks": true,
+    "path_without_spaces": "Avoid undecoded resource URL %20 path handling without editing project source.",
+    "clone_only_core_autocrlf": false,
+    "line_endings": "Keep bytes stored in Git; no source/POM/test edits.",
+    "target_archives": "Archive entire target under the output folder before the next commit."
+  },
+  "continue_policy": "Continue after collected + finished_with_reports with exact unique candidate class population and at least one non-skipped method per class, including Maven exit1 test failures. Preserve all statuses, methods and durations.",
+  "stop_policy": "Stop on missing/extra/repeated/all-skipped class population, no reports, capture failure, timeout or interruption. Preserve evidence and record unattempted IDs; any retry needs a new ID and preregistered amendment.",
+  "limits": [
+    "Five local captures of historical source, not old Travis executions or recovered CI finish dates.",
+    "Three versions overlap earlier captures; grouping project/commit must keep clones/repeats together.",
+    "New repository scope deliberately starts history at zero; no older clone or diagnostic history imported.",
+    "Annotation counts are indicative: final method counts and ignored cases come from XML, never forced.",
+    "Two ignored methods are declared upstream and remain ignored, not successful executed bodies.",
+    "Shared Maven/OS caches and uncontrolled machine load; no speed comparison with the previous lot.",
+    "No fault injection, no removal of failing tests, no model training or training partition validation."
+  ]
+}

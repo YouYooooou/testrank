@@ -1,0 +1,60 @@
+{
+  "verified_at_utc": "2026-11-04T18:14:15.618077+00:00",
+  "guide_sha256": "e21389069f4692767c9bbdc1854be16656f925cc4356e0448498c07d80568f5d",
+  "word_count": 7186,
+  "local_links_checked": 16,
+  "main_counts": {
+    "runs": 11,
+    "reports": 32,
+    "class_observations": 32,
+    "method_executions": 97,
+    "decisions": 8
+  },
+  "diagnostics_counts_separate_from_main": {
+    "2026-11-02": {
+      "runs": 5,
+      "reports": 25,
+      "class_observations": 25,
+      "method_executions": 75,
+      "decisions": 5
+    },
+    "2026-11-04": {
+      "runs": 8,
+      "reports": 40,
+      "class_observations": 40,
+      "method_executions": 120,
+      "decisions": 0
+    }
+  },
+  "qualification_counts": {
+    "runs": 11,
+    "class_rows": 35,
+    "projects": 2,
+    "project_commit_groups": 9,
+    "eligible_class_rows": 24,
+    "eligible_commit_groups": 6,
+    "observed_failure_groups": 3
+  },
+  "latest_code_suite_result": {
+    "command": ".\\.venv\\Scripts\\python.exe -m unittest discover -s ml/tests -v",
+    "count": 378,
+    "seconds": 341.646,
+    "result": "OK",
+    "log": "data/processed/expansion/2026-11-04-retry/tests.log",
+    "log_sha256": "43f7027328525da45c392d9cad45b17000ade0219bf785b08aa16cb5bd6a16d6"
+  },
+  "latest_code_suite_rerun_for_documentation": false,
+  "figures_sha256": {
+    "couverture-jobs-builds.png": "47071f3e8f7a461937bb546486e357a42457def3b6e597449d3d3d973c89bbcc",
+    "couverture-jobs-builds.svg": "d93f766bdddbd935a32976377cffb4b34d09c7958e8b61ff69afe3fc52125417",
+    "qualification-locale.png": "1946ea5437f69935d6db1e4c93fc5481298d0b46e98d7965baa93143d20c0b0e",
+    "qualification-locale.svg": "c923d47d45c9fd763f03aeabd12248cf1fb384af974a877185ec5b06974ff4b7",
+    "roles-projets.png": "d8445715fc26e0d05126e731bbcdbbd7d50f0d99f49767c929a17128663299fe",
+    "roles-projets.svg": "caf8bb4782e4f53348fd49fec72184a3b694b0b87dbecad49ea7fe0aba40ba38",
+    "chaine-testrank.png": "0e1a6db0dbd14078814b4098e38a99102e97afd1d4acc5da7504e8b3176971fa",
+    "chaine-testrank.svg": "e97934d2f7afccc3f89cef1d44d9f3d1589cec7965f4ab3fbd929b86b5345669"
+  },
+  "previous_snapshots_unchanged": true,
+  "new_maven_runs": 0,
+  "model_trained": false
+}

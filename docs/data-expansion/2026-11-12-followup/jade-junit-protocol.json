@@ -1,0 +1,34 @@
+{
+  "recorded_at_utc": "2026-11-12T15:32:16.723780+00:00",
+  "kind": "standalone_junit_diagnostic",
+  "reason": "Maven compiled jade4j but Surefire 2.19 ran no selected tests.",
+  "heads": [
+    "24eb359abfbd9c5bd1281f225583e326d28e6afb",
+    "20f39c575255aa1a02b7397cabbbab1ebd7c5700"
+  ],
+  "classes": [
+    "de.neuland.jade4j.parser.PathHelperTest",
+    "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+    "de.neuland.jade4j.util.CharacterParserTest"
+  ],
+  "changed_source": [
+    "src/test/java/de/neuland/jade4j/parser/PathHelperTest.java"
+  ],
+  "compiled_base": "data/processed/expansion/2026-11-12-followup/jade-retry/jade4j-followup-20261112-04-20f39c5-retry-target",
+  "java_home": "data/processed/tools/temurin8/jdk8u504-b01",
+  "compiled_pathhelper_sha256": "ac3b00a5a1ddd61e25e2fba99bc92fa604dc469f3342aada819053e97109433e",
+  "dependencies_sha256": {
+    "~/.m2/repository/org/apache/commons/commons-jexl/2.1.1/commons-jexl-2.1.1.jar": "03c9a9fae5da78ce52c0bf24467cc37355b7e23196dff4839e2c0ff018a01306",
+    "~/.m2/repository/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar": "eeeae917917144a68a741d4c0dff66aa5c5c5fd85593ff217bced3fc8ca783b8",
+    "~/.m2/repository/commons-io/commons-io/2.4/commons-io-2.4.jar": "cc6a41dc3eaacc9e440a6bd0d2890b20d36b4ee408fe2d67122f328bb6e01581",
+    "~/.m2/repository/org/apache/commons/commons-lang3/3.4/commons-lang3-3.4.jar": "734c8356420cc8e30c795d64fd1fcd5d44ea9d90342a2cc3262c5158fbc6d98b",
+    "~/.m2/repository/com/googlecode/concurrentlinkedhashmap/concurrentlinkedhashmap-lru/1.4.2/concurrentlinkedhashmap-lru-1.4.2.jar": "56a95fb5b54c661a7efde073b8792f63a8c317e389102673d8d976c7c8f36945",
+    "~/.m2/repository/org/hamcrest/hamcrest-all/1.3/hamcrest-all-1.3.jar": "4877670629ab96f34f5f90ab283125fcd9acb7e683e66319a68be6eb2cca60de",
+    "~/.m2/repository/org/assertj/assertj-core/1.7.1/assertj-core-1.7.1.jar": "577357960c48d52332a41e0c39c4ad3a40cfb11ae4ecc8b3e643c3eac5c40adf",
+    "~/.m2/repository/com/google/code/gson/gson/2.5/gson-2.5.jar": "e2a149efcfee7685f3a35a7505cf9aee18ffe22ee3273eb8a2e72a7bf951dd19",
+    "~/.m2/repository/junit/junit/4.12/junit-4.12.jar": "59721f0805e223d84b90677887d9ff567dc534d7c502ca903c0c2b17f05c116a",
+    "~/.m2/repository/org/pegdown/pegdown/1.6.0/pegdown-1.6.0.jar": "c15245231c3276cb7518cbfccbac3087c9a0a8203c6d4e83a4ebc2a41764241f"
+  },
+  "registry_used": false,
+  "ranking_measured": false
+}

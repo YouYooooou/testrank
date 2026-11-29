@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "kind": "fixed_commit_timeout_diagnostic",
+  "preregistered_at_utc": "2026-11-02T11:32:13.678297+00:00",
+  "project": "adamfisk@LittleProxy",
+  "head_sha": "43ee962b0bb8f107409943670d49def683c2c082",
+  "change_base": "2371cd74fb6452d532d0d7dba78482c7d7557eee",
+  "candidate_classes": [
+    "org.littleshoot.proxy.impl.ProxyUtilsTest",
+    "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+    "org.littleshoot.proxy.StopProxyTest",
+    "org.littleshoot.proxy.DirectRequestTest",
+    "org.littleshoot.proxy.ProxyHeadersTest"
+  ],
+  "runs": [
+    {
+      "run_id": "lp-diag-20261102-01-baseline",
+      "mode": "baseline",
+      "full_test_stacktraces": false,
+      "surefire_run_order": null
+    },
+    {
+      "run_id": "lp-diag-20261102-02-baseline",
+      "mode": "baseline",
+      "full_test_stacktraces": false,
+      "surefire_run_order": null
+    },
+    {
+      "run_id": "lp-diag-20261102-03-baseline",
+      "mode": "baseline",
+      "full_test_stacktraces": false,
+      "surefire_run_order": null
+    },
+    {
+      "run_id": "lp-diag-20261102-04-fullstack",
+      "mode": "full_stacktrace",
+      "full_test_stacktraces": true,
+      "surefire_run_order": null
+    },
+    {
+      "run_id": "lp-diag-20261102-05-reverse",
+      "mode": "order_control",
+      "full_test_stacktraces": true,
+      "surefire_run_order": "reversealphabetical"
+    }
+  ],
+  "repository": "data/processed/workspaces/2026-11-02-diagnostics/LittleProxy",
+  "registry": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite",
+  "java_home": "data/processed/tools/temurin8/jdk8u504-b01",
+  "java_version": "8.0.504+1",
+  "maven": "mvn",
+  "method_timeout_ms": 5000,
+  "process_timeout_seconds": 300,
+  "java_max_heap_mb_requested": 512,
+  "heap_caveat": "POM Surefire -Xmx1g remains explicit; environment 512 does not certify fork heap cap.",
+  "baseline_count": 3,
+  "diagnostic_count": 2,
+  "planned_class_observations": 25,
+  "planned_method_executions_indicative": 75,
+  "target_between_runs": "Move whole target to verified archive path after each finished capture, except the last; no deletion.",
+  "quiet_seconds_between_runs": 5,
+  "source_or_pom_changes": false,
+  "main_registry_modified": false,
+  "machine_load_controlled": false,
+  "memory_snapshot": "GlobalMemoryStatusEx before/after each run; no background stress test.",
+  "surefire_defaults_source": "Local plugin descriptor 2.19.1: trimStackTrace=true, runOrder=filesystem, forkCount=1, reuseForks=true.",
+  "actual_order_evidence": "Read Running <classname> lines; verify the order_control actually ends with DirectRequestTest.",
+  "baseline_analysis": "Only complete baseline runs enter per-method observed-status/timeout variability; keep missing methods explicit.",
+  "diagnostic_analysis": "Full stack trace and reverse order runs remain separate, never pooled into baseline variability.",
+  "limits": [
+    "Three repeats do not establish a reliable error rate or prove stability.",
+    "Status changes at fixed code indicate observed outcome variability in this environment; root cause is not established by that alone.",
+    "Reverse order also changes shared warmup/state and timing; no general causal proof or TestRank speedup.",
+    "Cold target is not a cold Maven dependency/OS/JIT cache; new JVM forks still start each run.",
+    "Diagnostic registry is separate and is not a training/evaluation dataset or an addition to the frozen comparison cohort."
+  ],
+  "amendments": "Never rewrite this preregistration after the first diagnostic Maven; record deviations separately."
+}

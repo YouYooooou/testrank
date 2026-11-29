@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "database": "data/processed/prospective.sqlite",
+  "created_at": "2026-10-26T17:42:17.363599+00:00",
+  "policy_version": "manual-local-surefire-v1",
+  "counts": {
+    "runs": 0,
+    "run_reports": 0,
+    "observations": 0
+  },
+  "integrity_check": "ok",
+  "foreign_key_check": [],
+  "active_run_unique_index_present": true,
+  "manual_completion_only": true,
+  "certified_ci_finishes": 0,
+  "real_maven_runs_collected": 0,
+  "future_predictions_collected": 0,
+  "training_enabled": false,
+  "note": "Mutable registry with immutable finalized evidence; no static whole-file hash used as permanent identity for future appended runs. Synthetic test fixtures are separate."
+}

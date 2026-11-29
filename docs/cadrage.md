@@ -47,7 +47,7 @@ Les valeurs entre étoiles sont remplies uniquement avec des mesures réelles. A
 - Source principale : RTPTorrent, 3 à 5 projets choisis parmi les 20 après exploration (critère : assez d'échecs réels).
 - Source complémentaire : 2 dépôts Maven choisis pour tester le plugin de bout en bout (exécution de commits successifs dans Docker, lecture des rapports Surefire).
 - Option : fautes injectées avec PIT, toujours rapportées séparément des échecs réels.
-- Découpage temporel uniquement (entraînement sur le passé, test sur le futur). Aucune feature n'utilise de données postérieures au commit.
+- Découpage temporel uniquement (entraînement sur le passé, test sur le futur). Les résultats utilisés dans les features doivent être disponibles strictement avant la décision ; une date de commit ne prouve pas cette disponibilité. Les répétitions d'un même projet/commit restent dans une seule partition et les labels d'entraînement doivent être reçus avant les décisions évaluées.
 
 ## Livrables
 

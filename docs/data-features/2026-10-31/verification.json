@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "verified_at": "2026-10-31T19:11:34.123248+00:00",
+  "kind": "first_real_pre_execution_feature_journal",
+  "policy_version": "prospective-class-history-v1",
+  "run_id": "lp-20261031-04-history-heap512",
+  "head_sha": "70edbe1c502d79449fb5ceb9d00cca6a0759d56f",
+  "decision_recorded_at": "2026-10-31T19:05:42.186552+00:00",
+  "cutoff": "2026-10-31T19:05:42.151905+00:00",
+  "process_started_at": "2026-10-31T19:05:42.211452+00:00",
+  "process_ended_at": "2026-10-31T19:06:57.100596+00:00",
+  "observed_available_at": "2026-10-31T19:06:59.370426+00:00",
+  "decision_sha256": "5b37061a04ace7029eac3057735fc6fa24817ce4e4ec7e59b381e94963485da9",
+  "history_sha256": "b6b1a695fd6e31bd3fd175557985e56faca7fc4f5fd8784155edd50f546036a5",
+  "independent_features": [
+    {
+      "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+      "history_count": 3,
+      "failed_history_count": 0,
+      "mean_duration_seconds": 0.333
+    },
+    {
+      "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+      "history_count": 3,
+      "failed_history_count": 0,
+      "mean_duration_seconds": 2.65
+    }
+  ],
+  "new_capture": {
+    "reports": 2,
+    "class_observations": 2,
+    "method_executions": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "registry_totals": {
+    "class_observations": 8,
+    "method_executions": 32,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "runs": 4
+  },
+  "pre_execution_decisions": 1,
+  "old_snapshot": {
+    "path": "data/processed/prospective-snapshot-2026-10-31.sqlite",
+    "sha256": "33ce185a8f7f99eb402bf5d6abe0484426ed3b6c734288c9fe1f8f555bf54ec9",
+    "old_rows_unchanged": true
+  },
+  "new_snapshot": {
+    "path": "data/processed/prospective-snapshot-features-2026-10-31.sqlite",
+    "sha256": "4517f7c80fd90710ab29f61de01dc91dadcf79a00ae9e650e3207601cfafa088"
+  },
+  "tests": {
+    "count": 244,
+    "seconds": 226.45,
+    "status": "OK"
+  },
+  "model_used": false,
+  "ordering_applied": false,
+  "training_or_evaluation": false
+}

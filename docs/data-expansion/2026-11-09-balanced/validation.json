@@ -1,0 +1,146 @@
+{
+  "verified_at_utc": "2026-11-09T09:43:35.596523+00:00",
+  "result": "passed",
+  "snapshot_sha256": "e67b0f8ca33a4daf7393395eb97f19d9a35458db11d9ab75aad967ca47d156cc",
+  "targeted_tests": {
+    "count": 79,
+    "seconds": 26.78,
+    "result": "OK",
+    "date": "2026-11-09",
+    "command": ".\\.venv\\Scripts\\python.exe -m unittest ml.tests.test_qualify_prospective ml.tests.test_evaluate_comparisons ml.tests.test_fork_count ml.tests.test_temporal_split -v",
+    "log": "data/processed/expansion/2026-11-09-balanced/preflight-tests-20261109.log",
+    "sha256": "a9698e5c08bee9f273e3fd175162e4cfdda8f44e9304d38a52c062dd3b2e0603"
+  },
+  "previous_full_suite": {
+    "count": 410,
+    "date": "2026-11-08",
+    "seconds": 328.44,
+    "result": "OK",
+    "rerun_for_this_data_collection": false,
+    "sha256": "c34a3d38c611e2616efdb4cd0e211996dcbe292d47e8a24930c80de6cb55e771"
+  },
+  "core_pipeline_code_unchanged": true,
+  "preexecution_pins_unchanged": true,
+  "old_main_rows_preserved": {
+    "runs": 16,
+    "run_reports": 137,
+    "observations": 137,
+    "provenance": 64,
+    "decisions": 13
+  },
+  "all_snapshot_rows_preserved_in_main": {
+    "runs": 26,
+    "run_reports": 262,
+    "observations": 262,
+    "provenance": 104,
+    "decisions": 23
+  },
+  "previous_snapshots_and_split_unchanged": {
+    "data/processed/prospective-snapshot-2026-10-31.sqlite": "33ce185a8f7f99eb402bf5d6abe0484426ed3b6c734288c9fe1f8f555bf54ec9",
+    "data/processed/prospective-snapshot-features-2026-10-31.sqlite": "4517f7c80fd90710ab29f61de01dc91dadcf79a00ae9e650e3207601cfafa088",
+    "data/processed/prospective-snapshot-comparisons-2026-11-01.sqlite": "28beb1f4bd01e626d346388b8107e1a33520f3dd5e471f7906680ec1d449c665",
+    "data/processed/timeout-diagnostics/2026-11-02/registry-snapshot.sqlite": "4e29dd284eaf3cfdf11a4a23700d945f00d839fda638d6256569f769eb8948b1",
+    "data/processed/phase-diagnostics/2026-11-04/registry-snapshot.sqlite": "71b5f66603b4aaa74ab475fbdf498252dc1263217d993efeb8c505a0aa532ae3",
+    "data/processed/expansion/2026-11-04-retry/prospective-snapshot-expansion-2026-11-04.sqlite": "a719f48aa42536846ef6d3a0bba1f20000db54316ba9e0662190261948938c1d",
+    "data\\processed\\expansion\\2026-11-08\\prospective-snapshot-expanded-2026-11-08.sqlite": "b7ed922f35c33829e863a899ba9a2632ab8fc03efb5f041b946eb281a3db1c44",
+    "data/processed/temporal-splits/2026-11-08/split.json": "019a2f1e8b86d1707a41e01d1d8368d79ae1f9f9b7c1f21a4aeebb36d2797c40"
+  },
+  "all_prior_qualification_records_unchanged": true,
+  "all_prior_comparison_evaluations_unchanged": true,
+  "qualification_replay_identical_except_generated_at": true,
+  "comparison_evaluations_replay_identical": true,
+  "split_replay_identical_except_generated_at": true,
+  "observed_labels_and_decisions_preserved": true,
+  "annotations_not_model_features": true,
+  "old_holdout_not_preserved_in_new_training": true,
+  "new_maven_runs": 10,
+  "batch_counts": {
+    "report_count": 125,
+    "class_observations": 125,
+    "method_executions": 655,
+    "failures": 2,
+    "errors": 2,
+    "skipped": 10,
+    "runs": 10,
+    "reported_non_skipped_cases": 645
+  },
+  "main_counts": {
+    "class_observations": 262,
+    "reported_method_cases": 1362,
+    "failures": 3,
+    "errors": 7,
+    "skipped": 20,
+    "runs": 26,
+    "reports": 262,
+    "decisions": 23,
+    "projects": 2
+  },
+  "split_support": {
+    "train": {
+      "rows": 179,
+      "groups": 12,
+      "runs": 15,
+      "components": 8,
+      "positive_rows": 7,
+      "negative_rows": 172,
+      "positive_groups": 7,
+      "projects": [
+        "adamfisk@LittleProxy",
+        "neuland@jade4j"
+      ]
+    },
+    "validation": {
+      "rows": 25,
+      "groups": 2,
+      "runs": 2,
+      "components": 2,
+      "positive_rows": 0,
+      "negative_rows": 25,
+      "positive_groups": 0,
+      "projects": [
+        "adamfisk@LittleProxy",
+        "neuland@jade4j"
+      ]
+    },
+    "test": {
+      "rows": 50,
+      "groups": 4,
+      "runs": 4,
+      "components": 4,
+      "positive_rows": 0,
+      "negative_rows": 50,
+      "positive_groups": 0,
+      "projects": [
+        "adamfisk@LittleProxy",
+        "neuland@jade4j"
+      ]
+    }
+  },
+  "figure_visually_verified": true,
+  "syntax_python_files": 58,
+  "json_files_checked_before_this_receipt": 33,
+  "local_markdown_links_checked": 178,
+  "artifact_sha256": {
+    "docs\\data-expansion\\2026-11-09-balanced\\jade-outcome-analysis.md": "a0a70ae77d8b3877355bf44e2785f38e7ba7ac541ca171097c27dfaa2f9391e5",
+    "docs\\data-expansion\\2026-11-09-balanced\\littleproxy-outcome-analysis.md": "2d4d5c834feb9c22578893d25704135639c11e88f34360b9b555e4fc6e26bece",
+    "docs\\data-expansion\\2026-11-09-balanced\\protocol.md": "4cdcb735505339152fee5f95a196b5958f09558485a988d45c2a1a29364bce78",
+    "docs\\data-expansion\\2026-11-09-balanced\\report.md": "7c61caebf7fab179572483941a56e019f886aa14f0770e864d5ac0b3bc74ea6a",
+    "docs\\data-expansion\\2026-11-09-balanced\\outcome-annotations.json": "c28391c69dfe64be65951bdc91ff056c2add8f28892a62586162fe1754b4dd87",
+    "docs\\data-expansion\\2026-11-09-balanced\\protocol.json": "82320167165d2d27e35ebbce509a5d778da0b087758fa7349a897d4fcd45e8a0",
+    "docs\\data-expansion\\2026-11-09-balanced\\recorded-baselines.json": "18923ec66ca69d43934b0a18c31431998875c0523d91662b4babb52ece7eea50",
+    "docs\\data-expansion\\2026-11-09-balanced\\verification.json": "8e84640bbd438ce261e7c593f1a622ebc3446f900b2d8850430be160bc2bc827",
+    "docs\\data-splits\\2026-11-09-balanced\\protocol.md": "3f47f41eb5847c6d269fa235c99201aba21f0f3e009b144984c3232b3b697e6b",
+    "docs\\data-splits\\2026-11-09-balanced\\protocol.json": "3e9b386d5c6ecf07448ad6d7f0e60df6fe4371d2b515ec2b386492d5edb2f321",
+    "docs\\data-expansion\\2026-11-09-balanced\\figures\\repartition-projets.png": "bfaa4d6cb0647e7fedfeac5a33988766cf081d08d58996558c1d3ddcdadc703e",
+    "docs\\data-expansion\\2026-11-09-balanced\\figures\\repartition-projets.svg": "0d816e635396c0c6c69187b63b136cefb942588584efc4c7c7dfcd1c79a55454",
+    "data\\processed\\temporal-splits\\2026-11-09-balanced\\split.json": "657564601f6dff1f5ca6966142cd9493fdf64628b17faee2761bfe4072030f7b",
+    "README.md": "843f7789cfff2b34e0efcd4448adf8443b08a9fd840daa610257f46beaede59e",
+    "docs\\journal.md": "4df6201f349fc4345a35fa08c2b8c5d2ccf58b8ac54fb73614235985d878f3d5",
+    "docs\\data-expansion\\README.md": "b5a56ca55d8f7c9c32786f20ae51f445b8bbb89189de30200f4e889216cde048",
+    "docs\\data-splits\\README.md": "9bf07c61b5d191f28188bf8c86384094638117ec98dfa4a1ae7be0714b966632"
+  },
+  "git_diff_check": "passed",
+  "training_ready": false,
+  "model_trained": false,
+  "ci_speedup_measured": false
+}

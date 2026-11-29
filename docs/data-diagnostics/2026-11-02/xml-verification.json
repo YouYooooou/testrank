@@ -1,0 +1,2699 @@
+{
+  "schema_version": 1,
+  "kind": "independent_fixed_commit_diagnostic_xml_verification",
+  "started_at_utc": "2026-11-02T11:44:46.218633+00:00",
+  "verified_at_utc": "2026-11-02T11:44:46.336313+00:00",
+  "source": {
+    "database": "data/processed/timeout-diagnostics/2026-11-02/registry-snapshot.sqlite",
+    "sha256": "4e29dd284eaf3cfdf11a4a23700d945f00d839fda638d6256569f769eb8948b1",
+    "expected_sha256": "4e29dd284eaf3cfdf11a4a23700d945f00d839fda638d6256569f769eb8948b1",
+    "bytes": 188416,
+    "archive_directory": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports",
+    "archive_paths_relative_to": "data/processed/timeout-diagnostics/2026-11-02",
+    "read_only_transaction": true,
+    "database_unchanged": true,
+    "protocol": "docs/data-diagnostics/2026-11-02/protocol.json",
+    "protocol_sha256": "37967198dcce6f6d5c23317ef36d2b23b63f6504af8ba9291a159ec0b3be95e1"
+  },
+  "method": "Independent stdlib ElementTree reconstruction from exact archived XML bytes; no production collector or audit parser imported.",
+  "checks": [
+    "SQLite integrity and foreign keys",
+    "All 25 archived XML paths, byte counts and SHA-256 values",
+    "Every direct testcase name/status/duration compared with SQLite testcases_json",
+    "Suite counters and per-class observation counters/durations independently reconstructed",
+    "Run report/observation counts and exact archive inventory",
+    "Runner/result JSON equality and collector/process fields against snapshot SQL",
+    "Maven log bytes/SHA-256 and reconstructed class/global counters",
+    "Observed Running lines and actual final class for reverse-order control",
+    "Protocol control flags compared with stored executor fields and command arguments"
+  ],
+  "duration_comparison": {
+    "relative_tolerance": 1e-12,
+    "absolute_tolerance_seconds": 1e-09,
+    "meaning": "Reported XML testcase times; preparation/cleanup may be included; not Maven wall time or certified fixture-free cost."
+  },
+  "sqlite_integrity": [
+    "ok"
+  ],
+  "foreign_key_violations": [],
+  "all_checks_passed": true,
+  "issues": [],
+  "totals": {
+    "global": {
+      "runs": 5,
+      "reports": 25,
+      "class_observations": 25,
+      "method_executions": 75,
+      "failures": 0,
+      "errors": 1,
+      "skipped": 0,
+      "failed_class_observations": 1,
+      "known_testcase_durations": 75,
+      "missing_testcase_durations": 0,
+      "sum_known_reported_testcase_duration_seconds": 64.45100000000001
+    },
+    "baseline_only": {
+      "runs": 3,
+      "reports": 15,
+      "class_observations": 15,
+      "method_executions": 45,
+      "failures": 0,
+      "errors": 1,
+      "skipped": 0,
+      "failed_class_observations": 1,
+      "known_testcase_durations": 45,
+      "missing_testcase_durations": 0,
+      "sum_known_reported_testcase_duration_seconds": 39.97
+    },
+    "full_stacktrace_control": {
+      "runs": 1,
+      "reports": 5,
+      "class_observations": 5,
+      "method_executions": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "failed_class_observations": 0,
+      "known_testcase_durations": 15,
+      "missing_testcase_durations": 0,
+      "sum_known_reported_testcase_duration_seconds": 11.735
+    },
+    "reverse_order_control": {
+      "runs": 1,
+      "reports": 5,
+      "class_observations": 5,
+      "method_executions": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "failed_class_observations": 0,
+      "known_testcase_durations": 15,
+      "missing_testcase_durations": 0,
+      "sum_known_reported_testcase_duration_seconds": 12.746
+    }
+  },
+  "runs": [
+    {
+      "run_id": "lp-diag-20261102-01-baseline",
+      "mode": "baseline",
+      "head_sha": "43ee962b0bb8f107409943670d49def683c2c082",
+      "state": "finished_with_reports",
+      "exit_code": 1,
+      "begun_at": "2026-11-02T11:33:05.145823+00:00",
+      "observed_available_at": "2026-11-02T11:34:47.265021+00:00",
+      "reports": [
+        {
+          "report_id": 1,
+          "ordinal": 0,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.DirectRequestTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-01-baseline/0000-83617d11c3917208b10eca024af2f533d2e312b940369e60be70d8df8e33e5b7.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-01-baseline/0000-83617d11c3917208b10eca024af2f533d2e312b940369e60be70d8df8e33e5b7.xml",
+          "sha256": "83617d11c3917208b10eca024af2f533d2e312b940369e60be70d8df8e33e5b7",
+          "bytes": 10646,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.DirectRequestTest",
+              "declared_counters": {
+                "tests": "4",
+                "failures": "0",
+                "errors": "1",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 4,
+                "failures": 0,
+                "errors": 1,
+                "skipped": 0
+              },
+              "suite_time_reported": "8.434",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.DirectRequestTest",
+              "observation_id": 1,
+              "testcase_count": 4,
+              "failures": 0,
+              "errors": 1,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 8.304,
+              "duration_seconds_database": 8.304,
+              "testcases": [
+                {
+                  "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+                  "status": "error",
+                  "duration_seconds": 5.109
+                },
+                {
+                  "name": "testAnswerFromFilterShouldBeServed",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 1.758
+                },
+                {
+                  "name": "testHttpsShouldCancelConnection",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 1.221
+                },
+                {
+                  "name": "testAllowRequestToOriginServerWithOverride",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.216
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        },
+        {
+          "report_id": 2,
+          "ordinal": 1,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-01-baseline/0001-50c265c9597fb565c8248580f468e201818d0d42abfc55ccea9e9a14b385ca0d.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-01-baseline/0001-50c265c9597fb565c8248580f468e201818d0d42abfc55ccea9e9a14b385ca0d.xml",
+          "sha256": "50c265c9597fb565c8248580f468e201818d0d42abfc55ccea9e9a14b385ca0d",
+          "bytes": 8764,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+              "declared_counters": {
+                "tests": "1",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 1,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "2.242",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+              "observation_id": 2,
+              "testcase_count": 1,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 2.24,
+              "duration_seconds_database": 2.24,
+              "testcases": [
+                {
+                  "name": "testParseAddresses",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 2.24
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        },
+        {
+          "report_id": 3,
+          "ordinal": 2,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.impl.ProxyUtilsTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-01-baseline/0002-2857d90b37b09e5a44192d55b5f11d3d50a003c802a8df1d5e8d3e7f94d4a849.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-01-baseline/0002-2857d90b37b09e5a44192d55b5f11d3d50a003c802a8df1d5e8d3e7f94d4a849.xml",
+          "sha256": "2857d90b37b09e5a44192d55b5f11d3d50a003c802a8df1d5e8d3e7f94d4a849",
+          "bytes": 9436,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+              "declared_counters": {
+                "tests": "7",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 7,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "0.069",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+              "observation_id": 3,
+              "testcase_count": 7,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 0.062,
+              "duration_seconds_database": 0.062000000000000006,
+              "testcases": [
+                {
+                  "name": "testSplitCommaSeparatedHeaderValues",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.052
+                },
+                {
+                  "name": "testIsResponseSelfTerminating",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.0
+                },
+                {
+                  "name": "testAddNewViaHeaderToExistingViaHeader",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.002
+                },
+                {
+                  "name": "testParseHostAndPort",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.002
+                },
+                {
+                  "name": "testRemoveSdchEncoding",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.003
+                },
+                {
+                  "name": "testAddNewViaHeader",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.0
+                },
+                {
+                  "name": "testCommaSeparatedHeaderValues",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.003
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        },
+        {
+          "report_id": 4,
+          "ordinal": 3,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.ProxyHeadersTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-01-baseline/0003-f68377b0f134dc92584034c85c801cd8439b68c187735c26ea7dab468a79b283.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-01-baseline/0003-f68377b0f134dc92584034c85c801cd8439b68c187735c26ea7dab468a79b283.xml",
+          "sha256": "f68377b0f134dc92584034c85c801cd8439b68c187735c26ea7dab468a79b283",
+          "bytes": 8748,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.ProxyHeadersTest",
+              "declared_counters": {
+                "tests": "1",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 1,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "2.815",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+              "observation_id": 4,
+              "testcase_count": 1,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 2.812,
+              "duration_seconds_database": 2.812,
+              "testcases": [
+                {
+                  "name": "testProxyRemovesConnectionHeadersFromServer",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 2.812
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        },
+        {
+          "report_id": 5,
+          "ordinal": 4,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.StopProxyTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-01-baseline/0004-5481b05d5131a1825f8d90ac906fb0da27814f25b9a148c71874d4f9adf38b3c.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-01-baseline/0004-5481b05d5131a1825f8d90ac906fb0da27814f25b9a148c71874d4f9adf38b3c.xml",
+          "sha256": "5481b05d5131a1825f8d90ac906fb0da27814f25b9a148c71874d4f9adf38b3c",
+          "bytes": 8800,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.StopProxyTest",
+              "declared_counters": {
+                "tests": "2",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 2,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "2.384",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.StopProxyTest",
+              "observation_id": 5,
+              "testcase_count": 2,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 2.384,
+              "duration_seconds_database": 2.384,
+              "testcases": [
+                {
+                  "name": "testAbort",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.068
+                },
+                {
+                  "name": "testStop",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 2.316
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        }
+      ],
+      "xml_totals": {
+        "runs": 1,
+        "reports": 5,
+        "class_observations": 5,
+        "method_executions": 15,
+        "failures": 0,
+        "errors": 1,
+        "skipped": 0,
+        "failed_class_observations": 1,
+        "known_testcase_durations": 15,
+        "missing_testcase_durations": 0,
+        "sum_known_reported_testcase_duration_seconds": 15.802
+      },
+      "runner_metadata": {
+        "path": "data/processed/timeout-diagnostics/2026-11-02/maven-runs/lp-diag-20261102-01-baseline.json",
+        "sha256": "4315bc9a735425f872c579524b2df9752630dcb6c6384323a482e36e83162008",
+        "result_copy_path": "data/processed/timeout-diagnostics/2026-11-02/lp-diag-20261102-01-baseline.result.json",
+        "result_copy_sha256": "4315bc9a735425f872c579524b2df9752630dcb6c6384323a482e36e83162008",
+        "parsed_json_equal": true,
+        "full_test_stacktraces": false,
+        "surefire_run_order": null,
+        "process_started_at": "2026-11-02T11:33:08.013326+00:00",
+        "process_ended_at": "2026-11-02T11:34:45.158824+00:00",
+        "process_exit_code": 1
+      },
+      "maven_log": {
+        "path": "data/processed/timeout-diagnostics/2026-11-02/maven-runs/lp-diag-20261102-01-baseline.maven.log",
+        "sha256": "28e16668c4740d023492231be4a8bb3d26687184d41a14e7301bcbd1becab591",
+        "bytes": 15810,
+        "running_lines": [
+          {
+            "line_number": 37,
+            "classname": "org.littleshoot.proxy.DirectRequestTest",
+            "text": "Running org.littleshoot.proxy.DirectRequestTest"
+          },
+          {
+            "line_number": 71,
+            "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+            "text": "Running org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest"
+          },
+          {
+            "line_number": 73,
+            "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+            "text": "Running org.littleshoot.proxy.impl.ProxyUtilsTest"
+          },
+          {
+            "line_number": 75,
+            "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+            "text": "Running org.littleshoot.proxy.ProxyHeadersTest"
+          },
+          {
+            "line_number": 186,
+            "classname": "org.littleshoot.proxy.StopProxyTest",
+            "text": "Running org.littleshoot.proxy.StopProxyTest"
+          }
+        ],
+        "observed_order": [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "org.littleshoot.proxy.ProxyHeadersTest",
+          "org.littleshoot.proxy.StopProxyTest"
+        ],
+        "direct_request_last": false,
+        "class_summaries": {
+          "org.littleshoot.proxy.DirectRequestTest": {
+            "tests": 4,
+            "failures": 0,
+            "errors": 1,
+            "skipped": 0
+          },
+          "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest": {
+            "tests": 1,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "org.littleshoot.proxy.impl.ProxyUtilsTest": {
+            "tests": 7,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "org.littleshoot.proxy.ProxyHeadersTest": {
+            "tests": 1,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "org.littleshoot.proxy.StopProxyTest": {
+            "tests": 2,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          }
+        },
+        "global_summary": {
+          "tests": 15,
+          "failures": 0,
+          "errors": 1,
+          "skipped": 0
+        }
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "lp-diag-20261102-02-baseline",
+      "mode": "baseline",
+      "head_sha": "43ee962b0bb8f107409943670d49def683c2c082",
+      "state": "finished_with_reports",
+      "exit_code": 0,
+      "begun_at": "2026-11-02T11:34:58.262644+00:00",
+      "observed_available_at": "2026-11-02T11:35:41.350683+00:00",
+      "reports": [
+        {
+          "report_id": 6,
+          "ordinal": 0,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.DirectRequestTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-02-baseline/0000-7e4174170ca727769341fcaad06381e1c28a6b5f3a45fd42a2e7c043452b11e9.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-02-baseline/0000-7e4174170ca727769341fcaad06381e1c28a6b5f3a45fd42a2e7c043452b11e9.xml",
+          "sha256": "7e4174170ca727769341fcaad06381e1c28a6b5f3a45fd42a2e7c043452b11e9",
+          "bytes": 9118,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.DirectRequestTest",
+              "declared_counters": {
+                "tests": "4",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 4,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "5.466",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.DirectRequestTest",
+              "observation_id": 6,
+              "testcase_count": 4,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 5.33,
+              "duration_seconds_database": 5.329999999999999,
+              "testcases": [
+                {
+                  "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 4.805
+                },
+                {
+                  "name": "testAnswerFromFilterShouldBeServed",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.101
+                },
+                {
+                  "name": "testHttpsShouldCancelConnection",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.316
+                },
+                {
+                  "name": "testAllowRequestToOriginServerWithOverride",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.108
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        },
+        {
+          "report_id": 7,
+          "ordinal": 1,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-02-baseline/0001-73f9cd5b8df9ec5cd9492486cab6128852ccb1f0b7e21976ae428414f943df51.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-02-baseline/0001-73f9cd5b8df9ec5cd9492486cab6128852ccb1f0b7e21976ae428414f943df51.xml",
+          "sha256": "73f9cd5b8df9ec5cd9492486cab6128852ccb1f0b7e21976ae428414f943df51",
+          "bytes": 8765,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+              "declared_counters": {
+                "tests": "1",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 1,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "1.956",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+              "observation_id": 7,
+              "testcase_count": 1,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 1.956,
+              "duration_seconds_database": 1.956,
+              "testcases": [
+                {
+                  "name": "testParseAddresses",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 1.956
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        },
+        {
+          "report_id": 8,
+          "ordinal": 2,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.impl.ProxyUtilsTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-02-baseline/0002-fe5bd07f62b6be0dd48f429ba5f43ba5f9bd6ddbec4004ce108acf2da63aca6d.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-02-baseline/0002-fe5bd07f62b6be0dd48f429ba5f43ba5f9bd6ddbec4004ce108acf2da63aca6d.xml",
+          "sha256": "fe5bd07f62b6be0dd48f429ba5f43ba5f9bd6ddbec4004ce108acf2da63aca6d",
+          "bytes": 9444,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+              "declared_counters": {
+                "tests": "7",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 7,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "0.029",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+              "observation_id": 8,
+              "testcase_count": 7,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 0.029,
+              "duration_seconds_database": 0.029,
+              "testcases": [
+                {
+                  "name": "testSplitCommaSeparatedHeaderValues",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.014
+                },
+                {
+                  "name": "testIsResponseSelfTerminating",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.002
+                },
+                {
+                  "name": "testAddNewViaHeaderToExistingViaHeader",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.004
+                },
+                {
+                  "name": "testParseHostAndPort",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.002
+                },
+                {
+                  "name": "testRemoveSdchEncoding",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.005
+                },
+                {
+                  "name": "testAddNewViaHeader",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.001
+                },
+                {
+                  "name": "testCommaSeparatedHeaderValues",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.001
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        },
+        {
+          "report_id": 9,
+          "ordinal": 3,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.ProxyHeadersTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-02-baseline/0003-e0be375c018dd70fdc99463cc5cb9f4a5deb4eb4e01cbb7d541448f31aa3b0c2.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-02-baseline/0003-e0be375c018dd70fdc99463cc5cb9f4a5deb4eb4e01cbb7d541448f31aa3b0c2.xml",
+          "sha256": "e0be375c018dd70fdc99463cc5cb9f4a5deb4eb4e01cbb7d541448f31aa3b0c2",
+          "bytes": 8747,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.ProxyHeadersTest",
+              "declared_counters": {
+                "tests": "1",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 1,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "2.296",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+              "observation_id": 9,
+              "testcase_count": 1,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 2.29,
+              "duration_seconds_database": 2.29,
+              "testcases": [
+                {
+                  "name": "testProxyRemovesConnectionHeadersFromServer",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 2.29
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        },
+        {
+          "report_id": 10,
+          "ordinal": 4,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.StopProxyTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-02-baseline/0004-b70a91b42b9328555f509761f3733802decf464acfae87909161cdd13a43985c.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-02-baseline/0004-b70a91b42b9328555f509761f3733802decf464acfae87909161cdd13a43985c.xml",
+          "sha256": "b70a91b42b9328555f509761f3733802decf464acfae87909161cdd13a43985c",
+          "bytes": 8800,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.StopProxyTest",
+              "declared_counters": {
+                "tests": "2",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 2,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "2.456",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.StopProxyTest",
+              "observation_id": 10,
+              "testcase_count": 2,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 2.456,
+              "duration_seconds_database": 2.456,
+              "testcases": [
+                {
+                  "name": "testAbort",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.159
+                },
+                {
+                  "name": "testStop",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 2.297
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        }
+      ],
+      "xml_totals": {
+        "runs": 1,
+        "reports": 5,
+        "class_observations": 5,
+        "method_executions": 15,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_class_observations": 0,
+        "known_testcase_durations": 15,
+        "missing_testcase_durations": 0,
+        "sum_known_reported_testcase_duration_seconds": 12.061
+      },
+      "runner_metadata": {
+        "path": "data/processed/timeout-diagnostics/2026-11-02/maven-runs/lp-diag-20261102-02-baseline.json",
+        "sha256": "452b6b1d0fc901a2037ec4cf38debb761ba4be2c733b93ec122c2ff1f1ca77b9",
+        "result_copy_path": "data/processed/timeout-diagnostics/2026-11-02/lp-diag-20261102-02-baseline.result.json",
+        "result_copy_sha256": "452b6b1d0fc901a2037ec4cf38debb761ba4be2c733b93ec122c2ff1f1ca77b9",
+        "parsed_json_equal": true,
+        "full_test_stacktraces": false,
+        "surefire_run_order": null,
+        "process_started_at": "2026-11-02T11:35:01.418373+00:00",
+        "process_ended_at": "2026-11-02T11:35:39.171308+00:00",
+        "process_exit_code": 0
+      },
+      "maven_log": {
+        "path": "data/processed/timeout-diagnostics/2026-11-02/maven-runs/lp-diag-20261102-02-baseline.maven.log",
+        "sha256": "9df2be745abf81bc434c331c31de2988e72ec40df3b761f286899624b3c86973",
+        "bytes": 14632,
+        "running_lines": [
+          {
+            "line_number": 37,
+            "classname": "org.littleshoot.proxy.DirectRequestTest",
+            "text": "Running org.littleshoot.proxy.DirectRequestTest"
+          },
+          {
+            "line_number": 67,
+            "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+            "text": "Running org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest"
+          },
+          {
+            "line_number": 69,
+            "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+            "text": "Running org.littleshoot.proxy.impl.ProxyUtilsTest"
+          },
+          {
+            "line_number": 71,
+            "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+            "text": "Running org.littleshoot.proxy.ProxyHeadersTest"
+          },
+          {
+            "line_number": 182,
+            "classname": "org.littleshoot.proxy.StopProxyTest",
+            "text": "Running org.littleshoot.proxy.StopProxyTest"
+          }
+        ],
+        "observed_order": [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "org.littleshoot.proxy.ProxyHeadersTest",
+          "org.littleshoot.proxy.StopProxyTest"
+        ],
+        "direct_request_last": false,
+        "class_summaries": {
+          "org.littleshoot.proxy.DirectRequestTest": {
+            "tests": 4,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest": {
+            "tests": 1,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "org.littleshoot.proxy.impl.ProxyUtilsTest": {
+            "tests": 7,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "org.littleshoot.proxy.ProxyHeadersTest": {
+            "tests": 1,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "org.littleshoot.proxy.StopProxyTest": {
+            "tests": 2,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          }
+        },
+        "global_summary": {
+          "tests": 15,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "lp-diag-20261102-03-baseline",
+      "mode": "baseline",
+      "head_sha": "43ee962b0bb8f107409943670d49def683c2c082",
+      "state": "finished_with_reports",
+      "exit_code": 0,
+      "begun_at": "2026-11-02T11:35:49.919713+00:00",
+      "observed_available_at": "2026-11-02T11:36:32.846572+00:00",
+      "reports": [
+        {
+          "report_id": 11,
+          "ordinal": 0,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.DirectRequestTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-03-baseline/0000-62afa2a26cc4557b7ea0ba2dfc0533229d024225ef8d1c0a4442eecb4571741b.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-03-baseline/0000-62afa2a26cc4557b7ea0ba2dfc0533229d024225ef8d1c0a4442eecb4571741b.xml",
+          "sha256": "62afa2a26cc4557b7ea0ba2dfc0533229d024225ef8d1c0a4442eecb4571741b",
+          "bytes": 9118,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.DirectRequestTest",
+              "declared_counters": {
+                "tests": "4",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 4,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "5.564",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.DirectRequestTest",
+              "observation_id": 11,
+              "testcase_count": 4,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 5.430000000000001,
+              "duration_seconds_database": 5.43,
+              "testcases": [
+                {
+                  "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 4.828
+                },
+                {
+                  "name": "testAnswerFromFilterShouldBeServed",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.127
+                },
+                {
+                  "name": "testHttpsShouldCancelConnection",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.366
+                },
+                {
+                  "name": "testAllowRequestToOriginServerWithOverride",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.109
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        },
+        {
+          "report_id": 12,
+          "ordinal": 1,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-03-baseline/0001-32f418609e3fb5a742a0aab43488e487dd5e319cc7a38eb0546cc92f78418bad.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-03-baseline/0001-32f418609e3fb5a742a0aab43488e487dd5e319cc7a38eb0546cc92f78418bad.xml",
+          "sha256": "32f418609e3fb5a742a0aab43488e487dd5e319cc7a38eb0546cc92f78418bad",
+          "bytes": 8765,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+              "declared_counters": {
+                "tests": "1",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 1,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "2.082",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+              "observation_id": 12,
+              "testcase_count": 1,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 2.079,
+              "duration_seconds_database": 2.079,
+              "testcases": [
+                {
+                  "name": "testParseAddresses",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 2.079
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        },
+        {
+          "report_id": 13,
+          "ordinal": 2,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.impl.ProxyUtilsTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-03-baseline/0002-e33e306f5e141c9655aa0440a4d2033f6c36886ad97da7bd15d8324e464c0ee0.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-03-baseline/0002-e33e306f5e141c9655aa0440a4d2033f6c36886ad97da7bd15d8324e464c0ee0.xml",
+          "sha256": "e33e306f5e141c9655aa0440a4d2033f6c36886ad97da7bd15d8324e464c0ee0",
+          "bytes": 9432,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+              "declared_counters": {
+                "tests": "7",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 7,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "0.026",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+              "observation_id": 13,
+              "testcase_count": 7,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 0.026000000000000002,
+              "duration_seconds_database": 0.026000000000000002,
+              "testcases": [
+                {
+                  "name": "testSplitCommaSeparatedHeaderValues",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.016
+                },
+                {
+                  "name": "testIsResponseSelfTerminating",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.001
+                },
+                {
+                  "name": "testAddNewViaHeaderToExistingViaHeader",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.005
+                },
+                {
+                  "name": "testParseHostAndPort",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.0
+                },
+                {
+                  "name": "testRemoveSdchEncoding",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.004
+                },
+                {
+                  "name": "testAddNewViaHeader",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.0
+                },
+                {
+                  "name": "testCommaSeparatedHeaderValues",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.0
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        },
+        {
+          "report_id": 14,
+          "ordinal": 3,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.ProxyHeadersTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-03-baseline/0003-2a96a10f3faaf6b89390a2d65d4726464bbf4def2ab11921f4944306f8cc04fe.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-03-baseline/0003-2a96a10f3faaf6b89390a2d65d4726464bbf4def2ab11921f4944306f8cc04fe.xml",
+          "sha256": "2a96a10f3faaf6b89390a2d65d4726464bbf4def2ab11921f4944306f8cc04fe",
+          "bytes": 8748,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.ProxyHeadersTest",
+              "declared_counters": {
+                "tests": "1",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 1,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "2.226",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+              "observation_id": 14,
+              "testcase_count": 1,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 2.221,
+              "duration_seconds_database": 2.221,
+              "testcases": [
+                {
+                  "name": "testProxyRemovesConnectionHeadersFromServer",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 2.221
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        },
+        {
+          "report_id": 15,
+          "ordinal": 4,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.StopProxyTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-03-baseline/0004-ee5d2a96e2e38de0776e494e57bc8711d1dddec83e5d8ed25bc36512bde7d98e.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-03-baseline/0004-ee5d2a96e2e38de0776e494e57bc8711d1dddec83e5d8ed25bc36512bde7d98e.xml",
+          "sha256": "ee5d2a96e2e38de0776e494e57bc8711d1dddec83e5d8ed25bc36512bde7d98e",
+          "bytes": 8800,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.StopProxyTest",
+              "declared_counters": {
+                "tests": "2",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 2,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "2.351",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.StopProxyTest",
+              "observation_id": 15,
+              "testcase_count": 2,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 2.351,
+              "duration_seconds_database": 2.351,
+              "testcases": [
+                {
+                  "name": "testAbort",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.058
+                },
+                {
+                  "name": "testStop",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 2.293
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        }
+      ],
+      "xml_totals": {
+        "runs": 1,
+        "reports": 5,
+        "class_observations": 5,
+        "method_executions": 15,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_class_observations": 0,
+        "known_testcase_durations": 15,
+        "missing_testcase_durations": 0,
+        "sum_known_reported_testcase_duration_seconds": 12.107000000000001
+      },
+      "runner_metadata": {
+        "path": "data/processed/timeout-diagnostics/2026-11-02/maven-runs/lp-diag-20261102-03-baseline.json",
+        "sha256": "736a44846e923b7d5f0f7f2d347fedc14f1d943a430ad8ca67e6390bf39529e3",
+        "result_copy_path": "data/processed/timeout-diagnostics/2026-11-02/lp-diag-20261102-03-baseline.result.json",
+        "result_copy_sha256": "736a44846e923b7d5f0f7f2d347fedc14f1d943a430ad8ca67e6390bf39529e3",
+        "parsed_json_equal": true,
+        "full_test_stacktraces": false,
+        "surefire_run_order": null,
+        "process_started_at": "2026-11-02T11:35:52.891662+00:00",
+        "process_ended_at": "2026-11-02T11:36:30.745510+00:00",
+        "process_exit_code": 0
+      },
+      "maven_log": {
+        "path": "data/processed/timeout-diagnostics/2026-11-02/maven-runs/lp-diag-20261102-03-baseline.maven.log",
+        "sha256": "59635ae0fb6cb20636468009a381a7c1834ca9bc62094fcf05243a79f0fe6810",
+        "bytes": 14632,
+        "running_lines": [
+          {
+            "line_number": 37,
+            "classname": "org.littleshoot.proxy.DirectRequestTest",
+            "text": "Running org.littleshoot.proxy.DirectRequestTest"
+          },
+          {
+            "line_number": 67,
+            "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+            "text": "Running org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest"
+          },
+          {
+            "line_number": 69,
+            "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+            "text": "Running org.littleshoot.proxy.impl.ProxyUtilsTest"
+          },
+          {
+            "line_number": 71,
+            "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+            "text": "Running org.littleshoot.proxy.ProxyHeadersTest"
+          },
+          {
+            "line_number": 182,
+            "classname": "org.littleshoot.proxy.StopProxyTest",
+            "text": "Running org.littleshoot.proxy.StopProxyTest"
+          }
+        ],
+        "observed_order": [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "org.littleshoot.proxy.ProxyHeadersTest",
+          "org.littleshoot.proxy.StopProxyTest"
+        ],
+        "direct_request_last": false,
+        "class_summaries": {
+          "org.littleshoot.proxy.DirectRequestTest": {
+            "tests": 4,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest": {
+            "tests": 1,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "org.littleshoot.proxy.impl.ProxyUtilsTest": {
+            "tests": 7,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "org.littleshoot.proxy.ProxyHeadersTest": {
+            "tests": 1,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "org.littleshoot.proxy.StopProxyTest": {
+            "tests": 2,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          }
+        },
+        "global_summary": {
+          "tests": 15,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "lp-diag-20261102-04-fullstack",
+      "mode": "full_stacktrace",
+      "head_sha": "43ee962b0bb8f107409943670d49def683c2c082",
+      "state": "finished_with_reports",
+      "exit_code": 0,
+      "begun_at": "2026-11-02T11:36:41.433055+00:00",
+      "observed_available_at": "2026-11-02T11:37:23.492038+00:00",
+      "reports": [
+        {
+          "report_id": 16,
+          "ordinal": 0,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.DirectRequestTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-04-fullstack/0000-afa24cedea6fbe0e14ed038396192034841b7e6a0a07392763398b0745f91531.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-04-fullstack/0000-afa24cedea6fbe0e14ed038396192034841b7e6a0a07392763398b0745f91531.xml",
+          "sha256": "afa24cedea6fbe0e14ed038396192034841b7e6a0a07392763398b0745f91531",
+          "bytes": 9194,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.DirectRequestTest",
+              "declared_counters": {
+                "tests": "4",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 4,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "5.482",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.DirectRequestTest",
+              "observation_id": 16,
+              "testcase_count": 4,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 5.311,
+              "duration_seconds_database": 5.311,
+              "testcases": [
+                {
+                  "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 4.759
+                },
+                {
+                  "name": "testAnswerFromFilterShouldBeServed",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.109
+                },
+                {
+                  "name": "testHttpsShouldCancelConnection",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.335
+                },
+                {
+                  "name": "testAllowRequestToOriginServerWithOverride",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.108
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        },
+        {
+          "report_id": 17,
+          "ordinal": 1,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-04-fullstack/0001-8cd679e2aaa9bc5050576f7260f4929e5ac899ceb5c5971138447bdcf9b5f438.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-04-fullstack/0001-8cd679e2aaa9bc5050576f7260f4929e5ac899ceb5c5971138447bdcf9b5f438.xml",
+          "sha256": "8cd679e2aaa9bc5050576f7260f4929e5ac899ceb5c5971138447bdcf9b5f438",
+          "bytes": 8841,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+              "declared_counters": {
+                "tests": "1",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 1,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "1.742",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+              "observation_id": 17,
+              "testcase_count": 1,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 1.742,
+              "duration_seconds_database": 1.742,
+              "testcases": [
+                {
+                  "name": "testParseAddresses",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 1.742
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        },
+        {
+          "report_id": 18,
+          "ordinal": 2,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.impl.ProxyUtilsTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-04-fullstack/0002-bfbb01d8eff32c12bf60434c3d625f403ab245f1d1d047e0a2f1d59828ce9161.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-04-fullstack/0002-bfbb01d8eff32c12bf60434c3d625f403ab245f1d1d047e0a2f1d59828ce9161.xml",
+          "sha256": "bfbb01d8eff32c12bf60434c3d625f403ab245f1d1d047e0a2f1d59828ce9161",
+          "bytes": 9511,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+              "declared_counters": {
+                "tests": "7",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 7,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "0.026",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+              "observation_id": 18,
+              "testcase_count": 7,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 0.026000000000000002,
+              "duration_seconds_database": 0.026000000000000002,
+              "testcases": [
+                {
+                  "name": "testSplitCommaSeparatedHeaderValues",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.01
+                },
+                {
+                  "name": "testIsResponseSelfTerminating",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.004
+                },
+                {
+                  "name": "testAddNewViaHeaderToExistingViaHeader",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.004
+                },
+                {
+                  "name": "testParseHostAndPort",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.0
+                },
+                {
+                  "name": "testRemoveSdchEncoding",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.005
+                },
+                {
+                  "name": "testAddNewViaHeader",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.0
+                },
+                {
+                  "name": "testCommaSeparatedHeaderValues",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.003
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        },
+        {
+          "report_id": 19,
+          "ordinal": 3,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.ProxyHeadersTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-04-fullstack/0003-5931c98426647fd9557d0a17c28e7624c4dae12ced77068664c6e5c250c5f828.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-04-fullstack/0003-5931c98426647fd9557d0a17c28e7624c4dae12ced77068664c6e5c250c5f828.xml",
+          "sha256": "5931c98426647fd9557d0a17c28e7624c4dae12ced77068664c6e5c250c5f828",
+          "bytes": 8824,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.ProxyHeadersTest",
+              "declared_counters": {
+                "tests": "1",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 1,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "2.297",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+              "observation_id": 19,
+              "testcase_count": 1,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 2.287,
+              "duration_seconds_database": 2.287,
+              "testcases": [
+                {
+                  "name": "testProxyRemovesConnectionHeadersFromServer",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 2.287
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        },
+        {
+          "report_id": 20,
+          "ordinal": 4,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.StopProxyTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-04-fullstack/0004-5362fa325c235fddf159c3c504a6a027f9fdca58445fcd90b3f81270f13e4f19.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-04-fullstack/0004-5362fa325c235fddf159c3c504a6a027f9fdca58445fcd90b3f81270f13e4f19.xml",
+          "sha256": "5362fa325c235fddf159c3c504a6a027f9fdca58445fcd90b3f81270f13e4f19",
+          "bytes": 8876,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.StopProxyTest",
+              "declared_counters": {
+                "tests": "2",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 2,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "2.369",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.StopProxyTest",
+              "observation_id": 20,
+              "testcase_count": 2,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 2.3689999999999998,
+              "duration_seconds_database": 2.3689999999999998,
+              "testcases": [
+                {
+                  "name": "testAbort",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.066
+                },
+                {
+                  "name": "testStop",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 2.303
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        }
+      ],
+      "xml_totals": {
+        "runs": 1,
+        "reports": 5,
+        "class_observations": 5,
+        "method_executions": 15,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_class_observations": 0,
+        "known_testcase_durations": 15,
+        "missing_testcase_durations": 0,
+        "sum_known_reported_testcase_duration_seconds": 11.735
+      },
+      "runner_metadata": {
+        "path": "data/processed/timeout-diagnostics/2026-11-02/maven-runs/lp-diag-20261102-04-fullstack.json",
+        "sha256": "2b94b2392fd251710f7f4af1b26baae5ce8ed4e714659eb501b4f31fa17e798e",
+        "result_copy_path": "data/processed/timeout-diagnostics/2026-11-02/lp-diag-20261102-04-fullstack.result.json",
+        "result_copy_sha256": "2b94b2392fd251710f7f4af1b26baae5ce8ed4e714659eb501b4f31fa17e798e",
+        "parsed_json_equal": true,
+        "full_test_stacktraces": true,
+        "surefire_run_order": null,
+        "process_started_at": "2026-11-02T11:36:44.484022+00:00",
+        "process_ended_at": "2026-11-02T11:37:21.287252+00:00",
+        "process_exit_code": 0
+      },
+      "maven_log": {
+        "path": "data/processed/timeout-diagnostics/2026-11-02/maven-runs/lp-diag-20261102-04-fullstack.maven.log",
+        "sha256": "5da82242f9243479d68ffdfc8244983c741965bae7c6367b3268a7822f259a53",
+        "bytes": 14632,
+        "running_lines": [
+          {
+            "line_number": 37,
+            "classname": "org.littleshoot.proxy.DirectRequestTest",
+            "text": "Running org.littleshoot.proxy.DirectRequestTest"
+          },
+          {
+            "line_number": 67,
+            "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+            "text": "Running org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest"
+          },
+          {
+            "line_number": 69,
+            "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+            "text": "Running org.littleshoot.proxy.impl.ProxyUtilsTest"
+          },
+          {
+            "line_number": 71,
+            "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+            "text": "Running org.littleshoot.proxy.ProxyHeadersTest"
+          },
+          {
+            "line_number": 182,
+            "classname": "org.littleshoot.proxy.StopProxyTest",
+            "text": "Running org.littleshoot.proxy.StopProxyTest"
+          }
+        ],
+        "observed_order": [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "org.littleshoot.proxy.ProxyHeadersTest",
+          "org.littleshoot.proxy.StopProxyTest"
+        ],
+        "direct_request_last": false,
+        "class_summaries": {
+          "org.littleshoot.proxy.DirectRequestTest": {
+            "tests": 4,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest": {
+            "tests": 1,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "org.littleshoot.proxy.impl.ProxyUtilsTest": {
+            "tests": 7,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "org.littleshoot.proxy.ProxyHeadersTest": {
+            "tests": 1,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "org.littleshoot.proxy.StopProxyTest": {
+            "tests": 2,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          }
+        },
+        "global_summary": {
+          "tests": 15,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "lp-diag-20261102-05-reverse",
+      "mode": "order_control",
+      "head_sha": "43ee962b0bb8f107409943670d49def683c2c082",
+      "state": "finished_with_reports",
+      "exit_code": 0,
+      "begun_at": "2026-11-02T11:37:32.235980+00:00",
+      "observed_available_at": "2026-11-02T11:38:17.594247+00:00",
+      "reports": [
+        {
+          "report_id": 21,
+          "ordinal": 0,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.DirectRequestTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-05-reverse/0000-98112a9467580b61f8cea0567487c7d8e94f0678a16afdac9820e96d3200bb8f.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-05-reverse/0000-98112a9467580b61f8cea0567487c7d8e94f0678a16afdac9820e96d3200bb8f.xml",
+          "sha256": "98112a9467580b61f8cea0567487c7d8e94f0678a16afdac9820e96d3200bb8f",
+          "bytes": 9302,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.DirectRequestTest",
+              "declared_counters": {
+                "tests": "4",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 4,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "0.979",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.DirectRequestTest",
+              "observation_id": 21,
+              "testcase_count": 4,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 0.9790000000000001,
+              "duration_seconds_database": 0.979,
+              "testcases": [
+                {
+                  "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.396
+                },
+                {
+                  "name": "testAnswerFromFilterShouldBeServed",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.123
+                },
+                {
+                  "name": "testHttpsShouldCancelConnection",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.33
+                },
+                {
+                  "name": "testAllowRequestToOriginServerWithOverride",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.13
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        },
+        {
+          "report_id": 22,
+          "ordinal": 1,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-05-reverse/0001-34fea43cf57f0213262f60096a32f7e445a87058183528f08a17fcf1c58a0af5.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-05-reverse/0001-34fea43cf57f0213262f60096a32f7e445a87058183528f08a17fcf1c58a0af5.xml",
+          "sha256": "34fea43cf57f0213262f60096a32f7e445a87058183528f08a17fcf1c58a0af5",
+          "bytes": 8951,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+              "declared_counters": {
+                "tests": "1",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 1,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "1.673",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+              "observation_id": 22,
+              "testcase_count": 1,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 1.673,
+              "duration_seconds_database": 1.673,
+              "testcases": [
+                {
+                  "name": "testParseAddresses",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 1.673
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        },
+        {
+          "report_id": 23,
+          "ordinal": 2,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.impl.ProxyUtilsTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-05-reverse/0002-d444ff8cd0dd5249782a8ee33a44d96d31746160d07e9461f4eb6bb8e748c3a8.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-05-reverse/0002-d444ff8cd0dd5249782a8ee33a44d96d31746160d07e9461f4eb6bb8e748c3a8.xml",
+          "sha256": "d444ff8cd0dd5249782a8ee33a44d96d31746160d07e9461f4eb6bb8e748c3a8",
+          "bytes": 9625,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+              "declared_counters": {
+                "tests": "7",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 7,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "1.129",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+              "observation_id": 23,
+              "testcase_count": 7,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 0.992,
+              "duration_seconds_database": 0.9920000000000001,
+              "testcases": [
+                {
+                  "name": "testSplitCommaSeparatedHeaderValues",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.849
+                },
+                {
+                  "name": "testIsResponseSelfTerminating",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.07
+                },
+                {
+                  "name": "testAddNewViaHeaderToExistingViaHeader",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.064
+                },
+                {
+                  "name": "testParseHostAndPort",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.003
+                },
+                {
+                  "name": "testRemoveSdchEncoding",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.005
+                },
+                {
+                  "name": "testAddNewViaHeader",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.0
+                },
+                {
+                  "name": "testCommaSeparatedHeaderValues",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 0.001
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        },
+        {
+          "report_id": 24,
+          "ordinal": 3,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.ProxyHeadersTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-05-reverse/0003-b37c2ea40b1f7372050ba9d8c26ee54fa92db77398f94a5d394263c0875252ca.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-05-reverse/0003-b37c2ea40b1f7372050ba9d8c26ee54fa92db77398f94a5d394263c0875252ca.xml",
+          "sha256": "b37c2ea40b1f7372050ba9d8c26ee54fa92db77398f94a5d394263c0875252ca",
+          "bytes": 8934,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.ProxyHeadersTest",
+              "declared_counters": {
+                "tests": "1",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 1,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "4.043",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+              "observation_id": 24,
+              "testcase_count": 1,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 4.029,
+              "duration_seconds_database": 4.029,
+              "testcases": [
+                {
+                  "name": "testProxyRemovesConnectionHeadersFromServer",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 4.029
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        },
+        {
+          "report_id": 25,
+          "ordinal": 4,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.StopProxyTest.xml",
+          "archive_relative_path_stored": "registry.sqlite.reports/lp-diag-20261102-05-reverse/0004-ba97d051657dc367e9f656707ff1ff884266a533d325df69d8fd2e05930e1393.xml",
+          "archive_path_basis": "snapshot_parent_including_registry.sqlite.reports_prefix",
+          "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-05-reverse/0004-ba97d051657dc367e9f656707ff1ff884266a533d325df69d8fd2e05930e1393.xml",
+          "sha256": "ba97d051657dc367e9f656707ff1ff884266a533d325df69d8fd2e05930e1393",
+          "bytes": 8986,
+          "suites": [
+            {
+              "suite_index": 0,
+              "name": "org.littleshoot.proxy.StopProxyTest",
+              "declared_counters": {
+                "tests": "2",
+                "failures": "0",
+                "errors": "0",
+                "skipped": "0"
+              },
+              "reconstructed_counts": {
+                "tests": 2,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0
+              },
+              "suite_time_reported": "5.073",
+              "suite_time_not_required_to_equal_testcase_sum": true
+            }
+          ],
+          "observations": [
+            {
+              "suite_index": 0,
+              "classname": "org.littleshoot.proxy.StopProxyTest",
+              "observation_id": 25,
+              "testcase_count": 2,
+              "failures": 0,
+              "errors": 0,
+              "skipped": 0,
+              "duration_seconds_reconstructed": 5.073,
+              "duration_seconds_database": 5.073,
+              "testcases": [
+                {
+                  "name": "testAbort",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 2.771
+                },
+                {
+                  "name": "testStop",
+                  "status": "no_failure_reported",
+                  "duration_seconds": 2.302
+                }
+              ]
+            }
+          ],
+          "all_checks_passed": true
+        }
+      ],
+      "xml_totals": {
+        "runs": 1,
+        "reports": 5,
+        "class_observations": 5,
+        "method_executions": 15,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_class_observations": 0,
+        "known_testcase_durations": 15,
+        "missing_testcase_durations": 0,
+        "sum_known_reported_testcase_duration_seconds": 12.746
+      },
+      "runner_metadata": {
+        "path": "data/processed/timeout-diagnostics/2026-11-02/maven-runs/lp-diag-20261102-05-reverse.json",
+        "sha256": "cb6f1579d446e697f50ccd6a7b9c58707f25eb8447bf87a89ac229dfcf8b4892",
+        "result_copy_path": "data/processed/timeout-diagnostics/2026-11-02/lp-diag-20261102-05-reverse.result.json",
+        "result_copy_sha256": "cb6f1579d446e697f50ccd6a7b9c58707f25eb8447bf87a89ac229dfcf8b4892",
+        "parsed_json_equal": true,
+        "full_test_stacktraces": true,
+        "surefire_run_order": "reversealphabetical",
+        "process_started_at": "2026-11-02T11:37:35.161054+00:00",
+        "process_ended_at": "2026-11-02T11:38:15.364473+00:00",
+        "process_exit_code": 0
+      },
+      "maven_log": {
+        "path": "data/processed/timeout-diagnostics/2026-11-02/maven-runs/lp-diag-20261102-05-reverse.maven.log",
+        "sha256": "a7085044774dcbc1bb6df6f5d0eb4a8a38273293fd9dcae3df98a6caa1c202ab",
+        "bytes": 14632,
+        "running_lines": [
+          {
+            "line_number": 37,
+            "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+            "text": "Running org.littleshoot.proxy.impl.ProxyUtilsTest"
+          },
+          {
+            "line_number": 39,
+            "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+            "text": "Running org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest"
+          },
+          {
+            "line_number": 41,
+            "classname": "org.littleshoot.proxy.StopProxyTest",
+            "text": "Running org.littleshoot.proxy.StopProxyTest"
+          },
+          {
+            "line_number": 57,
+            "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+            "text": "Running org.littleshoot.proxy.ProxyHeadersTest"
+          },
+          {
+            "line_number": 168,
+            "classname": "org.littleshoot.proxy.DirectRequestTest",
+            "text": "Running org.littleshoot.proxy.DirectRequestTest"
+          }
+        ],
+        "observed_order": [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "org.littleshoot.proxy.StopProxyTest",
+          "org.littleshoot.proxy.ProxyHeadersTest",
+          "org.littleshoot.proxy.DirectRequestTest"
+        ],
+        "direct_request_last": true,
+        "class_summaries": {
+          "org.littleshoot.proxy.impl.ProxyUtilsTest": {
+            "tests": 7,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest": {
+            "tests": 1,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "org.littleshoot.proxy.StopProxyTest": {
+            "tests": 2,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "org.littleshoot.proxy.ProxyHeadersTest": {
+            "tests": 1,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "org.littleshoot.proxy.DirectRequestTest": {
+            "tests": 4,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          }
+        },
+        "global_summary": {
+          "tests": 15,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      "all_checks_passed": true
+    }
+  ],
+  "error_details": [
+    {
+      "run_id": "lp-diag-20261102-01-baseline",
+      "report_id": 1,
+      "suite_index": 0,
+      "classname": "org.littleshoot.proxy.DirectRequestTest",
+      "method": "testAnswerBadRequestInsteadOfEndlessLoop",
+      "kind": "error",
+      "type": "org.junit.runners.model.TestTimedOutException",
+      "message": "test timed out after 5000 milliseconds",
+      "stack_trace": "org.junit.runners.model.TestTimedOutException: test timed out after 5000 milliseconds\n\tat org.littleshoot.proxy.DirectRequestTest.testAnswerBadRequestInsteadOfEndlessLoop(DirectRequestTest.java:50)\n",
+      "stack_trace_sha256": "5d6fd9446113e9bf04445283da29a8287cc3667aa30aec3bb6d1255c0dab684a",
+      "stack_frame_count": 1,
+      "timeout_type_observed": true,
+      "xml_sha256": "83617d11c3917208b10eca024af2f533d2e312b940369e60be70d8df8e33e5b7",
+      "archive_relative_path": "registry.sqlite.reports/lp-diag-20261102-01-baseline/0000-83617d11c3917208b10eca024af2f533d2e312b940369e60be70d8df8e33e5b7.xml"
+    }
+  ],
+  "baseline_method_comparisons": [
+    {
+      "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+      "method": "testAddNewViaHeader",
+      "complete": true,
+      "status_variation": false,
+      "observations": [
+        {
+          "run_id": "lp-diag-20261102-01-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "run_id": "lp-diag-20261102-02-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.001
+        },
+        {
+          "run_id": "lp-diag-20261102-03-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+      "method": "testAddNewViaHeaderToExistingViaHeader",
+      "complete": true,
+      "status_variation": false,
+      "observations": [
+        {
+          "run_id": "lp-diag-20261102-01-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "run_id": "lp-diag-20261102-02-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.004
+        },
+        {
+          "run_id": "lp-diag-20261102-03-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.005
+        }
+      ]
+    },
+    {
+      "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+      "method": "testCommaSeparatedHeaderValues",
+      "complete": true,
+      "status_variation": false,
+      "observations": [
+        {
+          "run_id": "lp-diag-20261102-01-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.003
+        },
+        {
+          "run_id": "lp-diag-20261102-02-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.001
+        },
+        {
+          "run_id": "lp-diag-20261102-03-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+      "method": "testIsResponseSelfTerminating",
+      "complete": true,
+      "status_variation": false,
+      "observations": [
+        {
+          "run_id": "lp-diag-20261102-01-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "run_id": "lp-diag-20261102-02-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "run_id": "lp-diag-20261102-03-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.001
+        }
+      ]
+    },
+    {
+      "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+      "method": "testParseHostAndPort",
+      "complete": true,
+      "status_variation": false,
+      "observations": [
+        {
+          "run_id": "lp-diag-20261102-01-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "run_id": "lp-diag-20261102-02-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "run_id": "lp-diag-20261102-03-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+      "method": "testRemoveSdchEncoding",
+      "complete": true,
+      "status_variation": false,
+      "observations": [
+        {
+          "run_id": "lp-diag-20261102-01-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.003
+        },
+        {
+          "run_id": "lp-diag-20261102-02-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.005
+        },
+        {
+          "run_id": "lp-diag-20261102-03-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.004
+        }
+      ]
+    },
+    {
+      "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+      "method": "testSplitCommaSeparatedHeaderValues",
+      "complete": true,
+      "status_variation": false,
+      "observations": [
+        {
+          "run_id": "lp-diag-20261102-01-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.052
+        },
+        {
+          "run_id": "lp-diag-20261102-02-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.014
+        },
+        {
+          "run_id": "lp-diag-20261102-03-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        }
+      ]
+    },
+    {
+      "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+      "method": "testParseAddresses",
+      "complete": true,
+      "status_variation": false,
+      "observations": [
+        {
+          "run_id": "lp-diag-20261102-01-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 2.24
+        },
+        {
+          "run_id": "lp-diag-20261102-02-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 1.956
+        },
+        {
+          "run_id": "lp-diag-20261102-03-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 2.079
+        }
+      ]
+    },
+    {
+      "classname": "org.littleshoot.proxy.StopProxyTest",
+      "method": "testAbort",
+      "complete": true,
+      "status_variation": false,
+      "observations": [
+        {
+          "run_id": "lp-diag-20261102-01-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.068
+        },
+        {
+          "run_id": "lp-diag-20261102-02-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.159
+        },
+        {
+          "run_id": "lp-diag-20261102-03-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.058
+        }
+      ]
+    },
+    {
+      "classname": "org.littleshoot.proxy.StopProxyTest",
+      "method": "testStop",
+      "complete": true,
+      "status_variation": false,
+      "observations": [
+        {
+          "run_id": "lp-diag-20261102-01-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 2.316
+        },
+        {
+          "run_id": "lp-diag-20261102-02-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 2.297
+        },
+        {
+          "run_id": "lp-diag-20261102-03-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 2.293
+        }
+      ]
+    },
+    {
+      "classname": "org.littleshoot.proxy.DirectRequestTest",
+      "method": "testAllowRequestToOriginServerWithOverride",
+      "complete": true,
+      "status_variation": false,
+      "observations": [
+        {
+          "run_id": "lp-diag-20261102-01-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.216
+        },
+        {
+          "run_id": "lp-diag-20261102-02-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.108
+        },
+        {
+          "run_id": "lp-diag-20261102-03-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.109
+        }
+      ]
+    },
+    {
+      "classname": "org.littleshoot.proxy.DirectRequestTest",
+      "method": "testAnswerBadRequestInsteadOfEndlessLoop",
+      "complete": true,
+      "status_variation": true,
+      "observations": [
+        {
+          "run_id": "lp-diag-20261102-01-baseline",
+          "occurrences": 1,
+          "status": "error",
+          "duration_seconds": 5.109
+        },
+        {
+          "run_id": "lp-diag-20261102-02-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 4.805
+        },
+        {
+          "run_id": "lp-diag-20261102-03-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 4.828
+        }
+      ]
+    },
+    {
+      "classname": "org.littleshoot.proxy.DirectRequestTest",
+      "method": "testAnswerFromFilterShouldBeServed",
+      "complete": true,
+      "status_variation": false,
+      "observations": [
+        {
+          "run_id": "lp-diag-20261102-01-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 1.758
+        },
+        {
+          "run_id": "lp-diag-20261102-02-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.101
+        },
+        {
+          "run_id": "lp-diag-20261102-03-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.127
+        }
+      ]
+    },
+    {
+      "classname": "org.littleshoot.proxy.DirectRequestTest",
+      "method": "testHttpsShouldCancelConnection",
+      "complete": true,
+      "status_variation": false,
+      "observations": [
+        {
+          "run_id": "lp-diag-20261102-01-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 1.221
+        },
+        {
+          "run_id": "lp-diag-20261102-02-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.316
+        },
+        {
+          "run_id": "lp-diag-20261102-03-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 0.366
+        }
+      ]
+    },
+    {
+      "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+      "method": "testProxyRemovesConnectionHeadersFromServer",
+      "complete": true,
+      "status_variation": false,
+      "observations": [
+        {
+          "run_id": "lp-diag-20261102-01-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 2.812
+        },
+        {
+          "run_id": "lp-diag-20261102-02-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 2.29
+        },
+        {
+          "run_id": "lp-diag-20261102-03-baseline",
+          "occurrences": 1,
+          "status": "no_failure_reported",
+          "duration_seconds": 2.221
+        }
+      ]
+    }
+  ],
+  "startup_log_evidence": {
+    "meaning": "Selected local wall-clock/relative log lines associated with testcase output; not timed phase instrumentation or a certified CI clock.",
+    "prior_verification": "docs/data-comparisons/2026-11-01/xml-verification.json",
+    "prior_verification_sha256": "70ff9cd672d4ed1f2084db501b0e07cc6e018ecced51193b47cead5a03742a9c",
+    "xml_sources": [
+      {
+        "run_id": "lp-diag-20261102-01-baseline",
+        "archive_path": "data/processed/timeout-diagnostics/2026-11-02/registry.sqlite.reports/lp-diag-20261102-01-baseline/0000-83617d11c3917208b10eca024af2f533d2e312b940369e60be70d8df8e33e5b7.xml",
+        "xml_sha256": "83617d11c3917208b10eca024af2f533d2e312b940369e60be70d8df8e33e5b7",
+        "events": [
+          {
+            "testcase": "testAnswerBadRequestInsteadOfEndlessLoop",
+            "stream": "system-out",
+            "line": "0      2026-11-02 12:34:29,658 INFO  [Time-limited test] impl.DefaultHttpProxyServer (DefaultHttpProxyServer.java:495).start() - Starting proxy at address: /127.0.0.1:0"
+          },
+          {
+            "testcase": "testAnswerBadRequestInsteadOfEndlessLoop",
+            "stream": "system-out",
+            "line": "1367   2026-11-02 12:34:31,025 INFO  [Time-limited test] impl.DefaultHttpProxyServer (DefaultHttpProxyServer.java:524).doStart() - Proxy listening with TCP transport"
+          },
+          {
+            "testcase": "testAnswerBadRequestInsteadOfEndlessLoop",
+            "stream": "system-out",
+            "line": "2629   2026-11-02 12:34:32,287 INFO  [Time-limited test] impl.DefaultHttpProxyServer (DefaultHttpProxyServer.java:559).doStart() - Proxy started at address: /127.0.0.1:58166"
+          },
+          {
+            "testcase": "testAnswerBadRequestInsteadOfEndlessLoop",
+            "stream": "system-out",
+            "line": "3755   2026-11-02 12:34:33,413 INFO  [main] impl.DefaultHttpProxyServer (DefaultHttpProxyServer.java:436).doStop() - Shutting down proxy server immediately (non-graceful)"
+          },
+          {
+            "testcase": "testAnswerBadRequestInsteadOfEndlessLoop",
+            "stream": "system-out",
+            "line": "3822   2026-11-02 12:34:33,480 INFO  [main] impl.DefaultHttpProxyServer (DefaultHttpProxyServer.java:450).doStop() - Done shutting down proxy server"
+          }
+        ]
+      },
+      {
+        "run_id": "lp-20261101-03-43ee962",
+        "archive_path": "data/processed/prospective.sqlite.reports/lp-20261101-03-43ee962/0000-c04ca9da15860070826a55834a62ab2ece22fc885c59762a797dd20179c41abd.xml",
+        "xml_sha256": "c04ca9da15860070826a55834a62ab2ece22fc885c59762a797dd20179c41abd",
+        "events": [
+          {
+            "testcase": "testAnswerBadRequestInsteadOfEndlessLoop",
+            "stream": "system-out",
+            "line": "0      2026-11-01 13:32:33,612 INFO  [Time-limited test] impl.DefaultHttpProxyServer (DefaultHttpProxyServer.java:495).start() - Starting proxy at address: /127.0.0.1:0"
+          },
+          {
+            "testcase": "testAnswerFromFilterShouldBeServed",
+            "stream": "system-out",
+            "line": "3204   2026-11-01 13:32:36,816 INFO  [Time-limited test] impl.DefaultHttpProxyServer (DefaultHttpProxyServer.java:495).start() - Starting proxy at address: /127.0.0.1:0"
+          },
+          {
+            "testcase": "testAnswerFromFilterShouldBeServed",
+            "stream": "system-out",
+            "line": "3314   2026-11-01 13:32:36,926 INFO  [Time-limited test] impl.DefaultHttpProxyServer (DefaultHttpProxyServer.java:524).doStart() - Proxy listening with TCP transport"
+          },
+          {
+            "testcase": "testAnswerFromFilterShouldBeServed",
+            "stream": "system-out",
+            "line": "3686   2026-11-01 13:32:37,298 INFO  [Time-limited test] impl.DefaultHttpProxyServer (DefaultHttpProxyServer.java:524).doStart() - Proxy listening with TCP transport"
+          },
+          {
+            "testcase": "testAnswerFromFilterShouldBeServed",
+            "stream": "system-out",
+            "line": "6857   2026-11-01 13:32:40,469 INFO  [Time-limited test] impl.DefaultHttpProxyServer (DefaultHttpProxyServer.java:559).doStart() - Proxy started at address: /127.0.0.1:50947"
+          },
+          {
+            "testcase": "testAnswerFromFilterShouldBeServed",
+            "stream": "system-out",
+            "line": "6857   2026-11-01 13:32:40,469 INFO  [Time-limited test] impl.DefaultHttpProxyServer (DefaultHttpProxyServer.java:559).doStart() - Proxy started at address: /127.0.0.1:50946"
+          },
+          {
+            "testcase": "testAnswerFromFilterShouldBeServed",
+            "stream": "system-out",
+            "line": "8183   2026-11-01 13:32:41,795 INFO  [main] impl.DefaultHttpProxyServer (DefaultHttpProxyServer.java:436).doStop() - Shutting down proxy server immediately (non-graceful)"
+          },
+          {
+            "testcase": "testAnswerFromFilterShouldBeServed",
+            "stream": "system-out",
+            "line": "8454   2026-11-01 13:32:42,066 INFO  [main] impl.DefaultHttpProxyServer (DefaultHttpProxyServer.java:450).doStop() - Done shutting down proxy server"
+          }
+        ]
+      }
+    ],
+    "interpretation_limits": [
+      "The single current baseline timeout has a trimmed stack that only shows the DirectRequestTest caller; it does not identify DNS, Netty, or another internal cause.",
+      "The full-stacktrace control produced no error, so there is no failing untrimmed stack in this batch.",
+      "Startup timestamps and earlier overlapping starts may motivate hypotheses; they do not establish the cause of a 5000 ms timeout.",
+      "Baseline outcome variability is descriptive for three local repetitions. The separate reverse-order and full-stacktrace controls are not pooled into it."
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "verified_at_utc": "2026-11-01T12:40:15.854996+00:00",
+  "method": "Independent SQL, hashlib, Git and arithmetic; no feature/order/evaluator function imports",
+  "snapshot": {
+    "path": "data/processed/prospective-snapshot-comparisons-2026-11-01.sqlite",
+    "sha256": "28beb1f4bd01e626d346388b8107e1a33520f3dd5e471f7906680ec1d449c665"
+  },
+  "protocol_sha256": "787b353371e28068a5b531d2bb6f3ae74635e3b77e91ca8da5f36c084ed04eef",
+  "old_rows_preserved": {
+    "runs": 4,
+    "run_reports": 8,
+    "observations": 8,
+    "provenance": 16,
+    "decisions": 1
+  },
+  "original_workspace_unchanged": true,
+  "new_workspace_clean": true,
+  "preexecution_code_pins": {
+    "collect_prospective.py": {
+      "before_batch": "1989ef33645b36c7fd41b28cbee2d0d369792f36dd2755d71459048bc69f1b25",
+      "after_batch": "1989ef33645b36c7fd41b28cbee2d0d369792f36dd2755d71459048bc69f1b25",
+      "unchanged": true
+    },
+    "prospective_features.py": {
+      "before_batch": "93bc120aa8bb8f2745cac46edb31957ede15ff2b472c9df6c3b299b04ebeab71",
+      "after_batch": "93bc120aa8bb8f2745cac46edb31957ede15ff2b472c9df6c3b299b04ebeab71",
+      "unchanged": true
+    },
+    "comparison_plan.py": {
+      "before_batch": "8717e6c64e0c7e3ef1144d1304f4ff6b08b2cfa2ab5e803ad69e72c4b426d6e3",
+      "after_batch": "8717e6c64e0c7e3ef1144d1304f4ff6b08b2cfa2ab5e803ad69e72c4b426d6e3",
+      "unchanged": true
+    },
+    "run_maven_capture.py": {
+      "before_batch": "99d7aa820ce818e119ccc4c9a1bf68e8a911e0dcbeee37216f794ee2d0d8a112",
+      "after_batch": "99d7aa820ce818e119ccc4c9a1bf68e8a911e0dcbeee37216f794ee2d0d8a112",
+      "unchanged": true
+    },
+    "evaluate_comparisons.py": {
+      "before_batch": "ba3171b64b820af8a24eab2a89e00c349f6d4f734fa34bffe93dbdd3440ad00b",
+      "after_batch": "27cca85ec5e679330e53351aa28f67bca7bf1b44e49351a01c826b015cc0450e",
+      "unchanged": false
+    }
+  },
+  "evaluator_caption_revision_only": true,
+  "global_counts": {
+    "class_observations": 23,
+    "method_executions": 76,
+    "failures": 0,
+    "errors": 5,
+    "skipped": 0,
+    "runs": 7,
+    "reports": 23,
+    "decisions": 4
+  },
+  "new_runs": [
+    {
+      "run_id": "lp-20261101-01-dfdb375",
+      "head_sha": "dfdb37536891062c4d0364f590fd7af878461961",
+      "prior_observations_per_class": 0,
+      "counts": {
+        "testcase_count": 14,
+        "failures": 0,
+        "errors": 2,
+        "skipped": 0
+      },
+      "failed_classes": [
+        "org.littleshoot.proxy.DirectRequestTest"
+      ],
+      "first_failure_simulated_ranks": {
+        "selector_declared": 4,
+        "random_seeded": 1,
+        "history_failure_first": 4,
+        "short_history_duration_first": 4,
+        "changed_name_proximity_first": 5
+      },
+      "timing_utc": {
+        "begin": "2026-11-01T12:25:00.731890+00:00",
+        "decision": "2026-11-01T12:25:04.618826+00:00",
+        "process_start": "2026-11-01T12:25:04.680153+00:00",
+        "process_end": "2026-11-01T12:27:09.818030+00:00",
+        "receipt": "2026-11-01T12:27:12.235217+00:00"
+      },
+      "metadata_sha256": "552335566405891b6c1bd606b651d604b8a9eaefb226eb8226932164be8b0cb6",
+      "decision_sha256": "ae0df84e234b6005232129924d8ae1293691ea31c5791f352f1cbc3f686e5bed",
+      "process_exit_code": 1
+    },
+    {
+      "run_id": "lp-20261101-02-2371cd7",
+      "head_sha": "2371cd74fb6452d532d0d7dba78482c7d7557eee",
+      "prior_observations_per_class": 1,
+      "counts": {
+        "testcase_count": 15,
+        "failures": 0,
+        "errors": 1,
+        "skipped": 0
+      },
+      "failed_classes": [
+        "org.littleshoot.proxy.DirectRequestTest"
+      ],
+      "first_failure_simulated_ranks": {
+        "selector_declared": 4,
+        "random_seeded": 1,
+        "history_failure_first": 1,
+        "short_history_duration_first": 5,
+        "changed_name_proximity_first": 1
+      },
+      "timing_utc": {
+        "begin": "2026-11-01T12:29:37.091655+00:00",
+        "decision": "2026-11-01T12:29:42.339495+00:00",
+        "process_start": "2026-11-01T12:29:42.402393+00:00",
+        "process_end": "2026-11-01T12:30:20.485352+00:00",
+        "receipt": "2026-11-01T12:30:22.208398+00:00"
+      },
+      "metadata_sha256": "64a441db3f5852df1c9e819df563573ea7801e2695f8900bedf82e2b172ecc8c",
+      "decision_sha256": "1f4db8463c18b39d2b7eb0cac8d37ddee0dea1176529c975ba400d594a044f36",
+      "process_exit_code": 1
+    },
+    {
+      "run_id": "lp-20261101-03-43ee962",
+      "head_sha": "43ee962b0bb8f107409943670d49def683c2c082",
+      "prior_observations_per_class": 2,
+      "counts": {
+        "testcase_count": 15,
+        "failures": 0,
+        "errors": 2,
+        "skipped": 0
+      },
+      "failed_classes": [
+        "org.littleshoot.proxy.DirectRequestTest"
+      ],
+      "first_failure_simulated_ranks": {
+        "selector_declared": 4,
+        "random_seeded": 1,
+        "history_failure_first": 1,
+        "short_history_duration_first": 5,
+        "changed_name_proximity_first": 5
+      },
+      "timing_utc": {
+        "begin": "2026-11-01T12:31:55.264647+00:00",
+        "decision": "2026-11-01T12:31:59.035497+00:00",
+        "process_start": "2026-11-01T12:31:59.101578+00:00",
+        "process_end": "2026-11-01T12:32:53.093206+00:00",
+        "receipt": "2026-11-01T12:32:55.716425+00:00"
+      },
+      "metadata_sha256": "8b4d3f3da222f40c733c4334e41e830fcf1d66acec10c17fcac7c64e817d9ed6",
+      "decision_sha256": "12d481da70a0efd932a166995811d26d69bd54785eaf928853b8c0ad07b7f199",
+      "process_exit_code": 1
+    }
+  ],
+  "evaluation_sha256": "893ca9ae8b3123c9594eb56e92cbb0fd0f8a2e71af8cab27c0d35f66a82b9afd",
+  "no_active_run": true,
+  "integrity_check": "ok",
+  "foreign_key_check": [],
+  "actual_order_changed": false,
+  "model_trained": false,
+  "interpretation": "Class-level sequential simulation, reused outcomes and durations assumed order-invariant without verification; no wall-clock speedup or distinct bugs established."
+}

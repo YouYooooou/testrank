@@ -1,0 +1,2415 @@
+{
+  "schema_version": 1,
+  "kind": "static_source_review_not_collection_protocol",
+  "reviewed_at_utc": "2026-11-08T17:56:11.540222+00:00",
+  "client_date": "2026-11-08",
+  "project": "adamfisk@LittleProxy",
+  "source_repository": "data/processed/workspaces/2026-10-31/LittleProxy",
+  "source_head_before": "70edbe1c502d79449fb5ceb9d00cca6a0759d56f",
+  "source_head_after": "70edbe1c502d79449fb5ceb9d00cca6a0759d56f",
+  "source_clean_before_and_after": true,
+  "planned_execution_repository": "C:/testrank-workspaces/2026-11-08-balanced/LittleProxy",
+  "selection_method": "The five immediate first-parent ancestors before the already captured dfdb375, in ascending first-parent order; no outcome-based selection.",
+  "registry_baseline": {
+    "path": "data/processed/prospective.sqlite",
+    "sha256": "3f492e047220e465dd72131cbb5fb21837ade82141ee9eb9d248b9c93879500f",
+    "run_count": 16,
+    "known_project_heads": [
+      "2371cd74fb6452d532d0d7dba78482c7d7557eee",
+      "43ee962b0bb8f107409943670d49def683c2c082",
+      "47bee7b5e44b9ec514cd55be919aa3512abb74dc",
+      "70edbe1c502d79449fb5ceb9d00cca6a0759d56f",
+      "ac8a466f6ca9db64efecbc72972502cfe6ec19d5",
+      "dfdb37536891062c4d0364f590fd7af878461961"
+    ],
+    "selected_heads_absent": true
+  },
+  "candidate_classes": [
+    "org.littleshoot.proxy.impl.ProxyUtilsTest",
+    "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+    "org.littleshoot.proxy.DirectRequestTest",
+    "org.littleshoot.proxy.ProxyHeadersTest",
+    "org.littleshoot.proxy.StopProxyTest"
+  ],
+  "commits": [
+    {
+      "head_sha": "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd",
+      "parents": [
+        "ee7c934145af5f0164128890c15cd28e4d20a1ba",
+        "3382c6e92e87762d7fd522e76430e252c0e4b8db"
+      ],
+      "change_base": "ee7c934145af5f0164128890c15cd28e4d20a1ba",
+      "subject": "Merge pull request #331 from jekh/remove-ossrh-parent-pom",
+      "commit_hash_verified": true,
+      "root_tree": "153cf686013ec52ce580cea9d26dbeaef158e0ed",
+      "root_tree_hash_verified": true,
+      "pom": {
+        "version": "1.1.1-SNAPSHOT",
+        "sha256": "d9cb5e1400600aa119c75dc5a56f4645bdb61db85ea10dd346a95010c27ce75f",
+        "parent_present": false,
+        "properties": {
+          "project.build.sourceEncoding": "UTF-8",
+          "project.reporting.outputEncoding": "UTF-8",
+          "github.global.server": "github",
+          "netty.version": "4.0.42.Final",
+          "slf4j.version": "1.7.21",
+          "java.version": "1.7"
+        },
+        "build_plugins": [
+          {
+            "artifactId": "maven-surefire-plugin",
+            "version": "2.19.1",
+            "configuration": {
+              "argLine": "-Xmx1g -XX:MaxPermSize=256m"
+            }
+          },
+          {
+            "artifactId": "maven-compiler-plugin",
+            "version": "3.6.0",
+            "configuration": {
+              "source": "${java.version}",
+              "target": "${java.version}",
+              "encoding": "UTF-8"
+            }
+          },
+          {
+            "artifactId": "maven-javadoc-plugin",
+            "version": "2.10.4",
+            "configuration": {
+              "show": "private",
+              "source": "${java.version}",
+              "links": "\n                        ",
+              "additionalparam": "${javadoc.opts}"
+            }
+          },
+          {
+            "artifactId": "maven-shade-plugin",
+            "version": "2.4.3",
+            "configuration": {}
+          }
+        ],
+        "direct_dependencies": [
+          {
+            "groupId": "com.google.guava",
+            "artifactId": "guava",
+            "version": "18.0",
+            "scope": "compile"
+          },
+          {
+            "groupId": "commons-cli",
+            "artifactId": "commons-cli",
+            "version": "1.3.1",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.apache.commons",
+            "artifactId": "commons-lang3",
+            "version": "3.4",
+            "scope": "compile"
+          },
+          {
+            "groupId": "junit",
+            "artifactId": "junit",
+            "version": "4.12",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.hamcrest",
+            "artifactId": "hamcrest-core",
+            "version": "1.3",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.hamcrest",
+            "artifactId": "hamcrest-library",
+            "version": "1.3",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.eclipse.jetty",
+            "artifactId": "jetty-server",
+            "version": "8.1.17.v20150415",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.mockito",
+            "artifactId": "mockito-core",
+            "version": "2.3.0",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.mock-server",
+            "artifactId": "mockserver-netty",
+            "version": "3.10.4",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.seleniumhq.selenium",
+            "artifactId": "selenium-java",
+            "version": "2.53.1",
+            "scope": "test"
+          },
+          {
+            "groupId": "log4j",
+            "artifactId": "log4j",
+            "version": "1.2.17",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.apache.httpcomponents",
+            "artifactId": "httpclient",
+            "version": "4.5.2",
+            "scope": "test"
+          },
+          {
+            "groupId": "io.netty",
+            "artifactId": "netty-all",
+            "version": null,
+            "scope": "compile"
+          },
+          {
+            "groupId": "com.barchart.udt",
+            "artifactId": "barchart-udt-bundle",
+            "version": "2.3.0",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.littleshoot",
+            "artifactId": "dnssec4j",
+            "version": "0.1.6",
+            "scope": "compile"
+          },
+          {
+            "groupId": "dnsjava",
+            "artifactId": "dnsjava",
+            "version": "2.1.7",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.slf4j",
+            "artifactId": "slf4j-log4j12",
+            "version": "${slf4j.version}",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.slf4j",
+            "artifactId": "slf4j-api",
+            "version": "${slf4j.version}",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.apache.commons",
+            "artifactId": "commons-exec",
+            "version": "1.3",
+            "scope": "test"
+          }
+        ]
+      },
+      "diff_name_status": [
+        "M\tpom.xml"
+      ],
+      "diff_stat": [
+        " pom.xml | 160 ++++++++++++++++++++++++++++++++++++++++++++--------------------",
+        " 1 file changed, 110 insertions(+), 50 deletions(-)"
+      ],
+      "inputs": [
+        {
+          "path": "pom.xml",
+          "git_blob": "afd7e02208a93bfaaf8aafd2312ca8337eacbdee",
+          "sha256": "d9cb5e1400600aa119c75dc5a56f4645bdb61db85ea10dd346a95010c27ce75f",
+          "bytes": 27347,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/impl/ProxyUtilsTest.java",
+          "git_blob": "621a5d2c08d7bd6bdbf479be28ae787623e7d77f",
+          "sha256": "1a25182ba8da586f6dd6a050a8e4dce0d3da62c0f746790f4d78bd59f5152cd7",
+          "bytes": 14796,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "declaration": "ProxyUtilsTest",
+          "test_annotations": 6,
+          "ignored_annotations": 0,
+          "methods": [
+            "testParseHostAndPort",
+            "testAddNewViaHeader",
+            "testCommaSeparatedHeaderValues",
+            "testIsResponseSelfTerminating",
+            "testAddNewViaHeaderToExistingViaHeader",
+            "testSplitCommaSeparatedHeaderValues"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/impl/ProxyToServerConnectionUtilsTest.java",
+          "git_blob": "f9187fdb008fff294afa7e393999a276f8b04642",
+          "sha256": "06a315a0ac8475c1a58ccf8ba42e2d3bc36e23ed15983d912de0b62a03f64ce5",
+          "bytes": 1936,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "declaration": "ProxyToServerConnectionUtilsTest",
+          "test_annotations": 1,
+          "ignored_annotations": 0,
+          "methods": [
+            "testParseAddresses"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/DirectRequestTest.java",
+          "git_blob": "c5324e37c68190eb5942ab2dfd19e8b50f2c64cc",
+          "sha256": "30766b9240cd89488192831fa789b19782e0c85c71ea5c9b6435c31c6f05a2c5",
+          "bytes": 3694,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "declaration": "DirectRequestTest",
+          "test_annotations": 3,
+          "ignored_annotations": 0,
+          "methods": [
+            "testAnswerBadRequestInsteadOfEndlessLoop",
+            "testAnswerFromFilterShouldBeServed",
+            "testHttpsShouldCancelConnection"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/ProxyHeadersTest.java",
+          "git_blob": "7783f2c66cadcdac37fd10d8b1e145dfef33a379",
+          "sha256": "5324e00bccb8ceed914329c256a33f3f0931cfa8012c3fff48e2c0d2173b86a5",
+          "bytes": 3778,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+          "declaration": "ProxyHeadersTest",
+          "test_annotations": 1,
+          "ignored_annotations": 0,
+          "methods": [
+            "testProxyRemovesConnectionHeadersFromServer"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/StopProxyTest.java",
+          "git_blob": "1a37081b5eae7c96750832aaef5b6d0a68154941",
+          "sha256": "ec3d307ee43acfa3b711562b64dc382da10c11fae413adc0d93c0a3a871ee868",
+          "bytes": 552,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.StopProxyTest",
+          "declaration": "StopProxyTest",
+          "test_annotations": 2,
+          "ignored_annotations": 0,
+          "methods": [
+            "testStop",
+            "testAbort"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/test/HttpClientUtil.java",
+          "git_blob": "6970100c814d8486e7602eb9163009b75f886866",
+          "sha256": "97b547909d6a4ce6198817fe3e7a73b168cc62cd1955781dde2284b4746a2302",
+          "bytes": 3936,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/TestUtils.java",
+          "git_blob": "61cd3fce2deb5cd3c5073f7586f8a60f21dec7c8",
+          "sha256": "493101a0037d08148f994de8f90baa664fc884a0e798b3030b868dfd8582f7cc",
+          "bytes": 16604,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/main/java/org/littleshoot/proxy/impl/ClientToProxyConnection.java",
+          "git_blob": "9992bad0edca85bdd3e7520f31bc830423c6b1bd",
+          "sha256": "0ee63466c410ae63eea7bb5cdd95e404d84d3935cfd7d60906d4a04b7e97b2d2",
+          "bytes": 59357,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/main/java/org/littleshoot/proxy/impl/DefaultHttpProxyServer.java",
+          "git_blob": "95f66cdd395f6f3bcd910e6431db4cfc71486eaf",
+          "sha256": "46f11fb294ca3a3c05b7e3dbb87330ad3e6752479be34487a569bed939aa0ca0",
+          "bytes": 34551,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/main/java/org/littleshoot/proxy/impl/ProxyUtils.java",
+          "git_blob": "f03a903cfc5f4f99d9fdd03968c5a7bae28b608d",
+          "sha256": "5f66d0003108c57e640a77f77bb39bb70ce811487f2f100dbad027f49df43c76",
+          "bytes": 28390,
+          "git_object_hash_verified": true
+        }
+      ],
+      "indicative_test_annotations": 13,
+      "indicative_ignored_annotations": 0,
+      "test_resource_paths": [
+        "src/test/resources/log4j.xml",
+        "src/test/resources/www.mwaysolutions.com.jmx"
+      ]
+    },
+    {
+      "head_sha": "098e16a3b1f65e4f9843a2fcef3cf083666c210c",
+      "parents": [
+        "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd"
+      ],
+      "change_base": "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd",
+      "subject": "[maven-release-plugin] prepare release littleproxy-1.1.1",
+      "commit_hash_verified": true,
+      "root_tree": "524b90c42c89cc0b562093a158a2a723ebfced32",
+      "root_tree_hash_verified": true,
+      "pom": {
+        "version": "1.1.1",
+        "sha256": "fcf2659367ae7ae5cbc1a424c33d0883c526f68a1805619a2d1bdb8c2d884205",
+        "parent_present": false,
+        "properties": {
+          "project.build.sourceEncoding": "UTF-8",
+          "project.reporting.outputEncoding": "UTF-8",
+          "github.global.server": "github",
+          "netty.version": "4.0.42.Final",
+          "slf4j.version": "1.7.21",
+          "java.version": "1.7"
+        },
+        "build_plugins": [
+          {
+            "artifactId": "maven-surefire-plugin",
+            "version": "2.19.1",
+            "configuration": {
+              "argLine": "-Xmx1g -XX:MaxPermSize=256m"
+            }
+          },
+          {
+            "artifactId": "maven-compiler-plugin",
+            "version": "3.6.0",
+            "configuration": {
+              "source": "${java.version}",
+              "target": "${java.version}",
+              "encoding": "UTF-8"
+            }
+          },
+          {
+            "artifactId": "maven-javadoc-plugin",
+            "version": "2.10.4",
+            "configuration": {
+              "show": "private",
+              "source": "${java.version}",
+              "links": "\n                        ",
+              "additionalparam": "${javadoc.opts}"
+            }
+          },
+          {
+            "artifactId": "maven-shade-plugin",
+            "version": "2.4.3",
+            "configuration": {}
+          }
+        ],
+        "direct_dependencies": [
+          {
+            "groupId": "com.google.guava",
+            "artifactId": "guava",
+            "version": "18.0",
+            "scope": "compile"
+          },
+          {
+            "groupId": "commons-cli",
+            "artifactId": "commons-cli",
+            "version": "1.3.1",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.apache.commons",
+            "artifactId": "commons-lang3",
+            "version": "3.4",
+            "scope": "compile"
+          },
+          {
+            "groupId": "junit",
+            "artifactId": "junit",
+            "version": "4.12",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.hamcrest",
+            "artifactId": "hamcrest-core",
+            "version": "1.3",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.hamcrest",
+            "artifactId": "hamcrest-library",
+            "version": "1.3",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.eclipse.jetty",
+            "artifactId": "jetty-server",
+            "version": "8.1.17.v20150415",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.mockito",
+            "artifactId": "mockito-core",
+            "version": "2.3.0",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.mock-server",
+            "artifactId": "mockserver-netty",
+            "version": "3.10.4",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.seleniumhq.selenium",
+            "artifactId": "selenium-java",
+            "version": "2.53.1",
+            "scope": "test"
+          },
+          {
+            "groupId": "log4j",
+            "artifactId": "log4j",
+            "version": "1.2.17",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.apache.httpcomponents",
+            "artifactId": "httpclient",
+            "version": "4.5.2",
+            "scope": "test"
+          },
+          {
+            "groupId": "io.netty",
+            "artifactId": "netty-all",
+            "version": null,
+            "scope": "compile"
+          },
+          {
+            "groupId": "com.barchart.udt",
+            "artifactId": "barchart-udt-bundle",
+            "version": "2.3.0",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.littleshoot",
+            "artifactId": "dnssec4j",
+            "version": "0.1.6",
+            "scope": "compile"
+          },
+          {
+            "groupId": "dnsjava",
+            "artifactId": "dnsjava",
+            "version": "2.1.7",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.slf4j",
+            "artifactId": "slf4j-log4j12",
+            "version": "${slf4j.version}",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.slf4j",
+            "artifactId": "slf4j-api",
+            "version": "${slf4j.version}",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.apache.commons",
+            "artifactId": "commons-exec",
+            "version": "1.3",
+            "scope": "test"
+          }
+        ]
+      },
+      "diff_name_status": [
+        "M\tpom.xml"
+      ],
+      "diff_stat": [
+        " pom.xml | 4 ++--",
+        " 1 file changed, 2 insertions(+), 2 deletions(-)"
+      ],
+      "inputs": [
+        {
+          "path": "pom.xml",
+          "git_blob": "233092a2ce7099ed37beefdf09eddbebafba4e89",
+          "sha256": "fcf2659367ae7ae5cbc1a424c33d0883c526f68a1805619a2d1bdb8c2d884205",
+          "bytes": 27351,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/impl/ProxyUtilsTest.java",
+          "git_blob": "621a5d2c08d7bd6bdbf479be28ae787623e7d77f",
+          "sha256": "1a25182ba8da586f6dd6a050a8e4dce0d3da62c0f746790f4d78bd59f5152cd7",
+          "bytes": 14796,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "declaration": "ProxyUtilsTest",
+          "test_annotations": 6,
+          "ignored_annotations": 0,
+          "methods": [
+            "testParseHostAndPort",
+            "testAddNewViaHeader",
+            "testCommaSeparatedHeaderValues",
+            "testIsResponseSelfTerminating",
+            "testAddNewViaHeaderToExistingViaHeader",
+            "testSplitCommaSeparatedHeaderValues"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/impl/ProxyToServerConnectionUtilsTest.java",
+          "git_blob": "f9187fdb008fff294afa7e393999a276f8b04642",
+          "sha256": "06a315a0ac8475c1a58ccf8ba42e2d3bc36e23ed15983d912de0b62a03f64ce5",
+          "bytes": 1936,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "declaration": "ProxyToServerConnectionUtilsTest",
+          "test_annotations": 1,
+          "ignored_annotations": 0,
+          "methods": [
+            "testParseAddresses"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/DirectRequestTest.java",
+          "git_blob": "c5324e37c68190eb5942ab2dfd19e8b50f2c64cc",
+          "sha256": "30766b9240cd89488192831fa789b19782e0c85c71ea5c9b6435c31c6f05a2c5",
+          "bytes": 3694,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "declaration": "DirectRequestTest",
+          "test_annotations": 3,
+          "ignored_annotations": 0,
+          "methods": [
+            "testAnswerBadRequestInsteadOfEndlessLoop",
+            "testAnswerFromFilterShouldBeServed",
+            "testHttpsShouldCancelConnection"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/ProxyHeadersTest.java",
+          "git_blob": "7783f2c66cadcdac37fd10d8b1e145dfef33a379",
+          "sha256": "5324e00bccb8ceed914329c256a33f3f0931cfa8012c3fff48e2c0d2173b86a5",
+          "bytes": 3778,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+          "declaration": "ProxyHeadersTest",
+          "test_annotations": 1,
+          "ignored_annotations": 0,
+          "methods": [
+            "testProxyRemovesConnectionHeadersFromServer"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/StopProxyTest.java",
+          "git_blob": "1a37081b5eae7c96750832aaef5b6d0a68154941",
+          "sha256": "ec3d307ee43acfa3b711562b64dc382da10c11fae413adc0d93c0a3a871ee868",
+          "bytes": 552,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.StopProxyTest",
+          "declaration": "StopProxyTest",
+          "test_annotations": 2,
+          "ignored_annotations": 0,
+          "methods": [
+            "testStop",
+            "testAbort"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/test/HttpClientUtil.java",
+          "git_blob": "6970100c814d8486e7602eb9163009b75f886866",
+          "sha256": "97b547909d6a4ce6198817fe3e7a73b168cc62cd1955781dde2284b4746a2302",
+          "bytes": 3936,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/TestUtils.java",
+          "git_blob": "61cd3fce2deb5cd3c5073f7586f8a60f21dec7c8",
+          "sha256": "493101a0037d08148f994de8f90baa664fc884a0e798b3030b868dfd8582f7cc",
+          "bytes": 16604,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/main/java/org/littleshoot/proxy/impl/ClientToProxyConnection.java",
+          "git_blob": "9992bad0edca85bdd3e7520f31bc830423c6b1bd",
+          "sha256": "0ee63466c410ae63eea7bb5cdd95e404d84d3935cfd7d60906d4a04b7e97b2d2",
+          "bytes": 59357,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/main/java/org/littleshoot/proxy/impl/DefaultHttpProxyServer.java",
+          "git_blob": "95f66cdd395f6f3bcd910e6431db4cfc71486eaf",
+          "sha256": "46f11fb294ca3a3c05b7e3dbb87330ad3e6752479be34487a569bed939aa0ca0",
+          "bytes": 34551,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/main/java/org/littleshoot/proxy/impl/ProxyUtils.java",
+          "git_blob": "f03a903cfc5f4f99d9fdd03968c5a7bae28b608d",
+          "sha256": "5f66d0003108c57e640a77f77bb39bb70ce811487f2f100dbad027f49df43c76",
+          "bytes": 28390,
+          "git_object_hash_verified": true
+        }
+      ],
+      "indicative_test_annotations": 13,
+      "indicative_ignored_annotations": 0,
+      "test_resource_paths": [
+        "src/test/resources/log4j.xml",
+        "src/test/resources/www.mwaysolutions.com.jmx"
+      ]
+    },
+    {
+      "head_sha": "904aea3f7a9841b9c35f335cee6495686b7e2689",
+      "parents": [
+        "098e16a3b1f65e4f9843a2fcef3cf083666c210c"
+      ],
+      "change_base": "098e16a3b1f65e4f9843a2fcef3cf083666c210c",
+      "subject": "[maven-release-plugin] prepare for next development iteration",
+      "commit_hash_verified": true,
+      "root_tree": "f5ea58cc5b9fceff18a4020ff6b278819fdde027",
+      "root_tree_hash_verified": true,
+      "pom": {
+        "version": "1.1.2-SNAPSHOT",
+        "sha256": "1b6468ae68987c05aa562ce9b2ec95805d3dd508e6703c8e6e093fa7dea3dff5",
+        "parent_present": false,
+        "properties": {
+          "project.build.sourceEncoding": "UTF-8",
+          "project.reporting.outputEncoding": "UTF-8",
+          "github.global.server": "github",
+          "netty.version": "4.0.42.Final",
+          "slf4j.version": "1.7.21",
+          "java.version": "1.7"
+        },
+        "build_plugins": [
+          {
+            "artifactId": "maven-surefire-plugin",
+            "version": "2.19.1",
+            "configuration": {
+              "argLine": "-Xmx1g -XX:MaxPermSize=256m"
+            }
+          },
+          {
+            "artifactId": "maven-compiler-plugin",
+            "version": "3.6.0",
+            "configuration": {
+              "source": "${java.version}",
+              "target": "${java.version}",
+              "encoding": "UTF-8"
+            }
+          },
+          {
+            "artifactId": "maven-javadoc-plugin",
+            "version": "2.10.4",
+            "configuration": {
+              "show": "private",
+              "source": "${java.version}",
+              "links": "\n                        ",
+              "additionalparam": "${javadoc.opts}"
+            }
+          },
+          {
+            "artifactId": "maven-shade-plugin",
+            "version": "2.4.3",
+            "configuration": {}
+          }
+        ],
+        "direct_dependencies": [
+          {
+            "groupId": "com.google.guava",
+            "artifactId": "guava",
+            "version": "18.0",
+            "scope": "compile"
+          },
+          {
+            "groupId": "commons-cli",
+            "artifactId": "commons-cli",
+            "version": "1.3.1",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.apache.commons",
+            "artifactId": "commons-lang3",
+            "version": "3.4",
+            "scope": "compile"
+          },
+          {
+            "groupId": "junit",
+            "artifactId": "junit",
+            "version": "4.12",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.hamcrest",
+            "artifactId": "hamcrest-core",
+            "version": "1.3",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.hamcrest",
+            "artifactId": "hamcrest-library",
+            "version": "1.3",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.eclipse.jetty",
+            "artifactId": "jetty-server",
+            "version": "8.1.17.v20150415",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.mockito",
+            "artifactId": "mockito-core",
+            "version": "2.3.0",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.mock-server",
+            "artifactId": "mockserver-netty",
+            "version": "3.10.4",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.seleniumhq.selenium",
+            "artifactId": "selenium-java",
+            "version": "2.53.1",
+            "scope": "test"
+          },
+          {
+            "groupId": "log4j",
+            "artifactId": "log4j",
+            "version": "1.2.17",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.apache.httpcomponents",
+            "artifactId": "httpclient",
+            "version": "4.5.2",
+            "scope": "test"
+          },
+          {
+            "groupId": "io.netty",
+            "artifactId": "netty-all",
+            "version": null,
+            "scope": "compile"
+          },
+          {
+            "groupId": "com.barchart.udt",
+            "artifactId": "barchart-udt-bundle",
+            "version": "2.3.0",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.littleshoot",
+            "artifactId": "dnssec4j",
+            "version": "0.1.6",
+            "scope": "compile"
+          },
+          {
+            "groupId": "dnsjava",
+            "artifactId": "dnsjava",
+            "version": "2.1.7",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.slf4j",
+            "artifactId": "slf4j-log4j12",
+            "version": "${slf4j.version}",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.slf4j",
+            "artifactId": "slf4j-api",
+            "version": "${slf4j.version}",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.apache.commons",
+            "artifactId": "commons-exec",
+            "version": "1.3",
+            "scope": "test"
+          }
+        ]
+      },
+      "diff_name_status": [
+        "M\tpom.xml"
+      ],
+      "diff_stat": [
+        " pom.xml | 4 ++--",
+        " 1 file changed, 2 insertions(+), 2 deletions(-)"
+      ],
+      "inputs": [
+        {
+          "path": "pom.xml",
+          "git_blob": "98e0c0c69383ea428b06984fcfc5469da5ac1f45",
+          "sha256": "1b6468ae68987c05aa562ce9b2ec95805d3dd508e6703c8e6e093fa7dea3dff5",
+          "bytes": 27347,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/impl/ProxyUtilsTest.java",
+          "git_blob": "621a5d2c08d7bd6bdbf479be28ae787623e7d77f",
+          "sha256": "1a25182ba8da586f6dd6a050a8e4dce0d3da62c0f746790f4d78bd59f5152cd7",
+          "bytes": 14796,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "declaration": "ProxyUtilsTest",
+          "test_annotations": 6,
+          "ignored_annotations": 0,
+          "methods": [
+            "testParseHostAndPort",
+            "testAddNewViaHeader",
+            "testCommaSeparatedHeaderValues",
+            "testIsResponseSelfTerminating",
+            "testAddNewViaHeaderToExistingViaHeader",
+            "testSplitCommaSeparatedHeaderValues"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/impl/ProxyToServerConnectionUtilsTest.java",
+          "git_blob": "f9187fdb008fff294afa7e393999a276f8b04642",
+          "sha256": "06a315a0ac8475c1a58ccf8ba42e2d3bc36e23ed15983d912de0b62a03f64ce5",
+          "bytes": 1936,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "declaration": "ProxyToServerConnectionUtilsTest",
+          "test_annotations": 1,
+          "ignored_annotations": 0,
+          "methods": [
+            "testParseAddresses"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/DirectRequestTest.java",
+          "git_blob": "c5324e37c68190eb5942ab2dfd19e8b50f2c64cc",
+          "sha256": "30766b9240cd89488192831fa789b19782e0c85c71ea5c9b6435c31c6f05a2c5",
+          "bytes": 3694,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "declaration": "DirectRequestTest",
+          "test_annotations": 3,
+          "ignored_annotations": 0,
+          "methods": [
+            "testAnswerBadRequestInsteadOfEndlessLoop",
+            "testAnswerFromFilterShouldBeServed",
+            "testHttpsShouldCancelConnection"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/ProxyHeadersTest.java",
+          "git_blob": "7783f2c66cadcdac37fd10d8b1e145dfef33a379",
+          "sha256": "5324e00bccb8ceed914329c256a33f3f0931cfa8012c3fff48e2c0d2173b86a5",
+          "bytes": 3778,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+          "declaration": "ProxyHeadersTest",
+          "test_annotations": 1,
+          "ignored_annotations": 0,
+          "methods": [
+            "testProxyRemovesConnectionHeadersFromServer"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/StopProxyTest.java",
+          "git_blob": "1a37081b5eae7c96750832aaef5b6d0a68154941",
+          "sha256": "ec3d307ee43acfa3b711562b64dc382da10c11fae413adc0d93c0a3a871ee868",
+          "bytes": 552,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.StopProxyTest",
+          "declaration": "StopProxyTest",
+          "test_annotations": 2,
+          "ignored_annotations": 0,
+          "methods": [
+            "testStop",
+            "testAbort"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/test/HttpClientUtil.java",
+          "git_blob": "6970100c814d8486e7602eb9163009b75f886866",
+          "sha256": "97b547909d6a4ce6198817fe3e7a73b168cc62cd1955781dde2284b4746a2302",
+          "bytes": 3936,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/TestUtils.java",
+          "git_blob": "61cd3fce2deb5cd3c5073f7586f8a60f21dec7c8",
+          "sha256": "493101a0037d08148f994de8f90baa664fc884a0e798b3030b868dfd8582f7cc",
+          "bytes": 16604,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/main/java/org/littleshoot/proxy/impl/ClientToProxyConnection.java",
+          "git_blob": "9992bad0edca85bdd3e7520f31bc830423c6b1bd",
+          "sha256": "0ee63466c410ae63eea7bb5cdd95e404d84d3935cfd7d60906d4a04b7e97b2d2",
+          "bytes": 59357,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/main/java/org/littleshoot/proxy/impl/DefaultHttpProxyServer.java",
+          "git_blob": "95f66cdd395f6f3bcd910e6431db4cfc71486eaf",
+          "sha256": "46f11fb294ca3a3c05b7e3dbb87330ad3e6752479be34487a569bed939aa0ca0",
+          "bytes": 34551,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/main/java/org/littleshoot/proxy/impl/ProxyUtils.java",
+          "git_blob": "f03a903cfc5f4f99d9fdd03968c5a7bae28b608d",
+          "sha256": "5f66d0003108c57e640a77f77bb39bb70ce811487f2f100dbad027f49df43c76",
+          "bytes": 28390,
+          "git_object_hash_verified": true
+        }
+      ],
+      "indicative_test_annotations": 13,
+      "indicative_ignored_annotations": 0,
+      "test_resource_paths": [
+        "src/test/resources/log4j.xml",
+        "src/test/resources/www.mwaysolutions.com.jmx"
+      ]
+    },
+    {
+      "head_sha": "27dc4f448a5afa53656f8445edc7efe1f71e9e14",
+      "parents": [
+        "904aea3f7a9841b9c35f335cee6495686b7e2689",
+        "86e75d74e51470ff65aee0b713c4e494a2d80a09"
+      ],
+      "change_base": "904aea3f7a9841b9c35f335cee6495686b7e2689",
+      "subject": "Merge pull request #333 from jekh/update-docs",
+      "commit_hash_verified": true,
+      "root_tree": "9a8c6c60e3eebce8686014886d82469ef8387c5b",
+      "root_tree_hash_verified": true,
+      "pom": {
+        "version": "1.1.2-SNAPSHOT",
+        "sha256": "1b6468ae68987c05aa562ce9b2ec95805d3dd508e6703c8e6e093fa7dea3dff5",
+        "parent_present": false,
+        "properties": {
+          "project.build.sourceEncoding": "UTF-8",
+          "project.reporting.outputEncoding": "UTF-8",
+          "github.global.server": "github",
+          "netty.version": "4.0.42.Final",
+          "slf4j.version": "1.7.21",
+          "java.version": "1.7"
+        },
+        "build_plugins": [
+          {
+            "artifactId": "maven-surefire-plugin",
+            "version": "2.19.1",
+            "configuration": {
+              "argLine": "-Xmx1g -XX:MaxPermSize=256m"
+            }
+          },
+          {
+            "artifactId": "maven-compiler-plugin",
+            "version": "3.6.0",
+            "configuration": {
+              "source": "${java.version}",
+              "target": "${java.version}",
+              "encoding": "UTF-8"
+            }
+          },
+          {
+            "artifactId": "maven-javadoc-plugin",
+            "version": "2.10.4",
+            "configuration": {
+              "show": "private",
+              "source": "${java.version}",
+              "links": "\n                        ",
+              "additionalparam": "${javadoc.opts}"
+            }
+          },
+          {
+            "artifactId": "maven-shade-plugin",
+            "version": "2.4.3",
+            "configuration": {}
+          }
+        ],
+        "direct_dependencies": [
+          {
+            "groupId": "com.google.guava",
+            "artifactId": "guava",
+            "version": "18.0",
+            "scope": "compile"
+          },
+          {
+            "groupId": "commons-cli",
+            "artifactId": "commons-cli",
+            "version": "1.3.1",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.apache.commons",
+            "artifactId": "commons-lang3",
+            "version": "3.4",
+            "scope": "compile"
+          },
+          {
+            "groupId": "junit",
+            "artifactId": "junit",
+            "version": "4.12",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.hamcrest",
+            "artifactId": "hamcrest-core",
+            "version": "1.3",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.hamcrest",
+            "artifactId": "hamcrest-library",
+            "version": "1.3",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.eclipse.jetty",
+            "artifactId": "jetty-server",
+            "version": "8.1.17.v20150415",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.mockito",
+            "artifactId": "mockito-core",
+            "version": "2.3.0",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.mock-server",
+            "artifactId": "mockserver-netty",
+            "version": "3.10.4",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.seleniumhq.selenium",
+            "artifactId": "selenium-java",
+            "version": "2.53.1",
+            "scope": "test"
+          },
+          {
+            "groupId": "log4j",
+            "artifactId": "log4j",
+            "version": "1.2.17",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.apache.httpcomponents",
+            "artifactId": "httpclient",
+            "version": "4.5.2",
+            "scope": "test"
+          },
+          {
+            "groupId": "io.netty",
+            "artifactId": "netty-all",
+            "version": null,
+            "scope": "compile"
+          },
+          {
+            "groupId": "com.barchart.udt",
+            "artifactId": "barchart-udt-bundle",
+            "version": "2.3.0",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.littleshoot",
+            "artifactId": "dnssec4j",
+            "version": "0.1.6",
+            "scope": "compile"
+          },
+          {
+            "groupId": "dnsjava",
+            "artifactId": "dnsjava",
+            "version": "2.1.7",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.slf4j",
+            "artifactId": "slf4j-log4j12",
+            "version": "${slf4j.version}",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.slf4j",
+            "artifactId": "slf4j-api",
+            "version": "${slf4j.version}",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.apache.commons",
+            "artifactId": "commons-exec",
+            "version": "1.3",
+            "scope": "test"
+          }
+        ]
+      },
+      "diff_name_status": [
+        "M\tREADME.md"
+      ],
+      "diff_stat": [
+        " README.md | 2 +-",
+        " 1 file changed, 1 insertion(+), 1 deletion(-)"
+      ],
+      "inputs": [
+        {
+          "path": "pom.xml",
+          "git_blob": "98e0c0c69383ea428b06984fcfc5469da5ac1f45",
+          "sha256": "1b6468ae68987c05aa562ce9b2ec95805d3dd508e6703c8e6e093fa7dea3dff5",
+          "bytes": 27347,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/impl/ProxyUtilsTest.java",
+          "git_blob": "621a5d2c08d7bd6bdbf479be28ae787623e7d77f",
+          "sha256": "1a25182ba8da586f6dd6a050a8e4dce0d3da62c0f746790f4d78bd59f5152cd7",
+          "bytes": 14796,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "declaration": "ProxyUtilsTest",
+          "test_annotations": 6,
+          "ignored_annotations": 0,
+          "methods": [
+            "testParseHostAndPort",
+            "testAddNewViaHeader",
+            "testCommaSeparatedHeaderValues",
+            "testIsResponseSelfTerminating",
+            "testAddNewViaHeaderToExistingViaHeader",
+            "testSplitCommaSeparatedHeaderValues"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/impl/ProxyToServerConnectionUtilsTest.java",
+          "git_blob": "f9187fdb008fff294afa7e393999a276f8b04642",
+          "sha256": "06a315a0ac8475c1a58ccf8ba42e2d3bc36e23ed15983d912de0b62a03f64ce5",
+          "bytes": 1936,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "declaration": "ProxyToServerConnectionUtilsTest",
+          "test_annotations": 1,
+          "ignored_annotations": 0,
+          "methods": [
+            "testParseAddresses"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/DirectRequestTest.java",
+          "git_blob": "c5324e37c68190eb5942ab2dfd19e8b50f2c64cc",
+          "sha256": "30766b9240cd89488192831fa789b19782e0c85c71ea5c9b6435c31c6f05a2c5",
+          "bytes": 3694,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "declaration": "DirectRequestTest",
+          "test_annotations": 3,
+          "ignored_annotations": 0,
+          "methods": [
+            "testAnswerBadRequestInsteadOfEndlessLoop",
+            "testAnswerFromFilterShouldBeServed",
+            "testHttpsShouldCancelConnection"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/ProxyHeadersTest.java",
+          "git_blob": "7783f2c66cadcdac37fd10d8b1e145dfef33a379",
+          "sha256": "5324e00bccb8ceed914329c256a33f3f0931cfa8012c3fff48e2c0d2173b86a5",
+          "bytes": 3778,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+          "declaration": "ProxyHeadersTest",
+          "test_annotations": 1,
+          "ignored_annotations": 0,
+          "methods": [
+            "testProxyRemovesConnectionHeadersFromServer"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/StopProxyTest.java",
+          "git_blob": "1a37081b5eae7c96750832aaef5b6d0a68154941",
+          "sha256": "ec3d307ee43acfa3b711562b64dc382da10c11fae413adc0d93c0a3a871ee868",
+          "bytes": 552,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.StopProxyTest",
+          "declaration": "StopProxyTest",
+          "test_annotations": 2,
+          "ignored_annotations": 0,
+          "methods": [
+            "testStop",
+            "testAbort"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/test/HttpClientUtil.java",
+          "git_blob": "6970100c814d8486e7602eb9163009b75f886866",
+          "sha256": "97b547909d6a4ce6198817fe3e7a73b168cc62cd1955781dde2284b4746a2302",
+          "bytes": 3936,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/TestUtils.java",
+          "git_blob": "61cd3fce2deb5cd3c5073f7586f8a60f21dec7c8",
+          "sha256": "493101a0037d08148f994de8f90baa664fc884a0e798b3030b868dfd8582f7cc",
+          "bytes": 16604,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/main/java/org/littleshoot/proxy/impl/ClientToProxyConnection.java",
+          "git_blob": "9992bad0edca85bdd3e7520f31bc830423c6b1bd",
+          "sha256": "0ee63466c410ae63eea7bb5cdd95e404d84d3935cfd7d60906d4a04b7e97b2d2",
+          "bytes": 59357,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/main/java/org/littleshoot/proxy/impl/DefaultHttpProxyServer.java",
+          "git_blob": "95f66cdd395f6f3bcd910e6431db4cfc71486eaf",
+          "sha256": "46f11fb294ca3a3c05b7e3dbb87330ad3e6752479be34487a569bed939aa0ca0",
+          "bytes": 34551,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/main/java/org/littleshoot/proxy/impl/ProxyUtils.java",
+          "git_blob": "f03a903cfc5f4f99d9fdd03968c5a7bae28b608d",
+          "sha256": "5f66d0003108c57e640a77f77bb39bb70ce811487f2f100dbad027f49df43c76",
+          "bytes": 28390,
+          "git_object_hash_verified": true
+        }
+      ],
+      "indicative_test_annotations": 13,
+      "indicative_ignored_annotations": 0,
+      "test_resource_paths": [
+        "src/test/resources/log4j.xml",
+        "src/test/resources/www.mwaysolutions.com.jmx"
+      ]
+    },
+    {
+      "head_sha": "b92ed54a99cc18125cf074d803aac511ba9216c9",
+      "parents": [
+        "27dc4f448a5afa53656f8445edc7efe1f71e9e14",
+        "b0792aedd414b81f74d7895cb257643963157ca0"
+      ],
+      "change_base": "27dc4f448a5afa53656f8445edc7efe1f71e9e14",
+      "subject": "Merge pull request #334 from jekh/fix-invalid-client-request",
+      "commit_hash_verified": true,
+      "root_tree": "04632b3c52ec8159d6b7649a3f609e7abe3ab581",
+      "root_tree_hash_verified": true,
+      "pom": {
+        "version": "1.1.2-SNAPSHOT",
+        "sha256": "1b6468ae68987c05aa562ce9b2ec95805d3dd508e6703c8e6e093fa7dea3dff5",
+        "parent_present": false,
+        "properties": {
+          "project.build.sourceEncoding": "UTF-8",
+          "project.reporting.outputEncoding": "UTF-8",
+          "github.global.server": "github",
+          "netty.version": "4.0.42.Final",
+          "slf4j.version": "1.7.21",
+          "java.version": "1.7"
+        },
+        "build_plugins": [
+          {
+            "artifactId": "maven-surefire-plugin",
+            "version": "2.19.1",
+            "configuration": {
+              "argLine": "-Xmx1g -XX:MaxPermSize=256m"
+            }
+          },
+          {
+            "artifactId": "maven-compiler-plugin",
+            "version": "3.6.0",
+            "configuration": {
+              "source": "${java.version}",
+              "target": "${java.version}",
+              "encoding": "UTF-8"
+            }
+          },
+          {
+            "artifactId": "maven-javadoc-plugin",
+            "version": "2.10.4",
+            "configuration": {
+              "show": "private",
+              "source": "${java.version}",
+              "links": "\n                        ",
+              "additionalparam": "${javadoc.opts}"
+            }
+          },
+          {
+            "artifactId": "maven-shade-plugin",
+            "version": "2.4.3",
+            "configuration": {}
+          }
+        ],
+        "direct_dependencies": [
+          {
+            "groupId": "com.google.guava",
+            "artifactId": "guava",
+            "version": "18.0",
+            "scope": "compile"
+          },
+          {
+            "groupId": "commons-cli",
+            "artifactId": "commons-cli",
+            "version": "1.3.1",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.apache.commons",
+            "artifactId": "commons-lang3",
+            "version": "3.4",
+            "scope": "compile"
+          },
+          {
+            "groupId": "junit",
+            "artifactId": "junit",
+            "version": "4.12",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.hamcrest",
+            "artifactId": "hamcrest-core",
+            "version": "1.3",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.hamcrest",
+            "artifactId": "hamcrest-library",
+            "version": "1.3",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.eclipse.jetty",
+            "artifactId": "jetty-server",
+            "version": "8.1.17.v20150415",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.mockito",
+            "artifactId": "mockito-core",
+            "version": "2.3.0",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.mock-server",
+            "artifactId": "mockserver-netty",
+            "version": "3.10.4",
+            "scope": "test"
+          },
+          {
+            "groupId": "org.seleniumhq.selenium",
+            "artifactId": "selenium-java",
+            "version": "2.53.1",
+            "scope": "test"
+          },
+          {
+            "groupId": "log4j",
+            "artifactId": "log4j",
+            "version": "1.2.17",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.apache.httpcomponents",
+            "artifactId": "httpclient",
+            "version": "4.5.2",
+            "scope": "test"
+          },
+          {
+            "groupId": "io.netty",
+            "artifactId": "netty-all",
+            "version": null,
+            "scope": "compile"
+          },
+          {
+            "groupId": "com.barchart.udt",
+            "artifactId": "barchart-udt-bundle",
+            "version": "2.3.0",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.littleshoot",
+            "artifactId": "dnssec4j",
+            "version": "0.1.6",
+            "scope": "compile"
+          },
+          {
+            "groupId": "dnsjava",
+            "artifactId": "dnsjava",
+            "version": "2.1.7",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.slf4j",
+            "artifactId": "slf4j-log4j12",
+            "version": "${slf4j.version}",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.slf4j",
+            "artifactId": "slf4j-api",
+            "version": "${slf4j.version}",
+            "scope": "compile"
+          },
+          {
+            "groupId": "org.apache.commons",
+            "artifactId": "commons-exec",
+            "version": "1.3",
+            "scope": "test"
+          }
+        ]
+      },
+      "diff_name_status": [
+        "M\tsrc/main/java/org/littleshoot/proxy/impl/ClientToProxyConnection.java"
+      ],
+      "diff_stat": [
+        " .../littleshoot/proxy/impl/ClientToProxyConnection.java | 17 ++++++++++++++++-",
+        " 1 file changed, 16 insertions(+), 1 deletion(-)"
+      ],
+      "inputs": [
+        {
+          "path": "pom.xml",
+          "git_blob": "98e0c0c69383ea428b06984fcfc5469da5ac1f45",
+          "sha256": "1b6468ae68987c05aa562ce9b2ec95805d3dd508e6703c8e6e093fa7dea3dff5",
+          "bytes": 27347,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/impl/ProxyUtilsTest.java",
+          "git_blob": "621a5d2c08d7bd6bdbf479be28ae787623e7d77f",
+          "sha256": "1a25182ba8da586f6dd6a050a8e4dce0d3da62c0f746790f4d78bd59f5152cd7",
+          "bytes": 14796,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "declaration": "ProxyUtilsTest",
+          "test_annotations": 6,
+          "ignored_annotations": 0,
+          "methods": [
+            "testParseHostAndPort",
+            "testAddNewViaHeader",
+            "testCommaSeparatedHeaderValues",
+            "testIsResponseSelfTerminating",
+            "testAddNewViaHeaderToExistingViaHeader",
+            "testSplitCommaSeparatedHeaderValues"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/impl/ProxyToServerConnectionUtilsTest.java",
+          "git_blob": "f9187fdb008fff294afa7e393999a276f8b04642",
+          "sha256": "06a315a0ac8475c1a58ccf8ba42e2d3bc36e23ed15983d912de0b62a03f64ce5",
+          "bytes": 1936,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "declaration": "ProxyToServerConnectionUtilsTest",
+          "test_annotations": 1,
+          "ignored_annotations": 0,
+          "methods": [
+            "testParseAddresses"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/DirectRequestTest.java",
+          "git_blob": "c5324e37c68190eb5942ab2dfd19e8b50f2c64cc",
+          "sha256": "30766b9240cd89488192831fa789b19782e0c85c71ea5c9b6435c31c6f05a2c5",
+          "bytes": 3694,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "declaration": "DirectRequestTest",
+          "test_annotations": 3,
+          "ignored_annotations": 0,
+          "methods": [
+            "testAnswerBadRequestInsteadOfEndlessLoop",
+            "testAnswerFromFilterShouldBeServed",
+            "testHttpsShouldCancelConnection"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/ProxyHeadersTest.java",
+          "git_blob": "7783f2c66cadcdac37fd10d8b1e145dfef33a379",
+          "sha256": "5324e00bccb8ceed914329c256a33f3f0931cfa8012c3fff48e2c0d2173b86a5",
+          "bytes": 3778,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+          "declaration": "ProxyHeadersTest",
+          "test_annotations": 1,
+          "ignored_annotations": 0,
+          "methods": [
+            "testProxyRemovesConnectionHeadersFromServer"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/StopProxyTest.java",
+          "git_blob": "1a37081b5eae7c96750832aaef5b6d0a68154941",
+          "sha256": "ec3d307ee43acfa3b711562b64dc382da10c11fae413adc0d93c0a3a871ee868",
+          "bytes": 552,
+          "git_object_hash_verified": true,
+          "classname": "org.littleshoot.proxy.StopProxyTest",
+          "declaration": "StopProxyTest",
+          "test_annotations": 2,
+          "ignored_annotations": 0,
+          "methods": [
+            "testStop",
+            "testAbort"
+          ],
+          "inherits_test_methods": false,
+          "parameterized": false
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/test/HttpClientUtil.java",
+          "git_blob": "6970100c814d8486e7602eb9163009b75f886866",
+          "sha256": "97b547909d6a4ce6198817fe3e7a73b168cc62cd1955781dde2284b4746a2302",
+          "bytes": 3936,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/test/java/org/littleshoot/proxy/TestUtils.java",
+          "git_blob": "61cd3fce2deb5cd3c5073f7586f8a60f21dec7c8",
+          "sha256": "493101a0037d08148f994de8f90baa664fc884a0e798b3030b868dfd8582f7cc",
+          "bytes": 16604,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/main/java/org/littleshoot/proxy/impl/ClientToProxyConnection.java",
+          "git_blob": "f9a4851ad80f9f159dfb44f4c98737be8c7bb181",
+          "sha256": "a74040da20b42a9ab608df8689efbcb08b07833b9bc7391169ce5d5514cdb972",
+          "bytes": 60091,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/main/java/org/littleshoot/proxy/impl/DefaultHttpProxyServer.java",
+          "git_blob": "95f66cdd395f6f3bcd910e6431db4cfc71486eaf",
+          "sha256": "46f11fb294ca3a3c05b7e3dbb87330ad3e6752479be34487a569bed939aa0ca0",
+          "bytes": 34551,
+          "git_object_hash_verified": true
+        },
+        {
+          "path": "src/main/java/org/littleshoot/proxy/impl/ProxyUtils.java",
+          "git_blob": "f03a903cfc5f4f99d9fdd03968c5a7bae28b608d",
+          "sha256": "5f66d0003108c57e640a77f77bb39bb70ce811487f2f100dbad027f49df43c76",
+          "bytes": 28390,
+          "git_object_hash_verified": true
+        }
+      ],
+      "indicative_test_annotations": 13,
+      "indicative_ignored_annotations": 0,
+      "test_resource_paths": [
+        "src/test/resources/log4j.xml",
+        "src/test/resources/www.mwaysolutions.com.jmx"
+      ]
+    }
+  ],
+  "selected_test_contents_identical_across_five_commits": true,
+  "indicative_counts": {
+    "classes_per_run": 5,
+    "test_annotations_per_run": 13,
+    "ignored_annotations_per_run": 0,
+    "planned_class_observations": 25,
+    "planned_reported_cases_if_all_selected_methods_reported": 65,
+    "counts_not_execution_results": true
+  },
+  "planned_context": {
+    "java_home": "data/processed/tools/temurin8/jdk8u504-b01",
+    "java_max_heap_mb_requested": 512,
+    "maven": "mvn",
+    "clone_only_core_autocrlf": false,
+    "surefire_fork_count_cli": null,
+    "surefire_plugin_forkCount_metadata": {
+      "default": "1",
+      "user_property": "${forkCount}"
+    },
+    "pom_argLine": "-Xmx1g -XX:MaxPermSize=256m",
+    "full_test_stacktraces": false,
+    "surefire_run_order": null,
+    "phase_agent": null
+  },
+  "cache_review": [
+    {
+      "path": "~/.m2/repository/org/apache/maven/plugins/maven-surefire-plugin/2.19.1/maven-surefire-plugin-2.19.1.jar",
+      "present": true,
+      "sha256": "53ffe2e14bd401ddf32dded7fba2f10a673b87c96be70b2954c36c2d47939fc8"
+    },
+    {
+      "path": "~/.m2/repository/org/apache/maven/plugins/maven-compiler-plugin/3.6.0/maven-compiler-plugin-3.6.0.jar",
+      "present": true,
+      "sha256": "22146b77fe2481f9d1ede234435b3c6e7e902f72644e7b20b16d3c3ed0d3ed65"
+    },
+    {
+      "path": "~/.m2/repository/io/netty/netty-all/4.0.42.Final/netty-all-4.0.42.Final.jar",
+      "present": true,
+      "sha256": "f35c85046142fe3a69e0d0cb38a18989d04ac5b98d5c3c597bd4f0a3830331b3"
+    },
+    {
+      "path": "~/.m2/repository/com/google/guava/guava/18.0/guava-18.0.jar",
+      "present": true,
+      "sha256": "d664fbfc03d2e5ce9cab2a44fb01f1d0bf9dfebeccc1a473b1f9ea31f79f6f99"
+    },
+    {
+      "path": "~/.m2/repository/org/mockito/mockito-core/2.3.0/mockito-core-2.3.0.jar",
+      "present": true,
+      "sha256": "a9016c0723fc8cad9567ba8f8e2408b90ccd413868b1fa01ae090283c9736910"
+    },
+    {
+      "path": "~/.m2/repository/org/mock-server/mockserver-netty/3.10.4/mockserver-netty-3.10.4.jar",
+      "present": true,
+      "sha256": "21ec55060a770316892f51f4fe335b016dd2d68a78077d6f28c52485f730d787"
+    },
+    {
+      "path": "~/.m2/repository/org/apache/commons/commons-lang3/3.4/commons-lang3-3.4.jar",
+      "present": true,
+      "sha256": "734c8356420cc8e30c795d64fd1fcd5d44ea9d90342a2cc3262c5158fbc6d98b"
+    }
+  ],
+  "source_reading": {
+    "method": "Neutralized local Git reads; commit/root-tree/selected blob Git SHA-1 object headers rehashed, selected blob SHA-256 and path mappings recorded.",
+    "git_version": "git version 2.48.1.windows.1",
+    "base_arguments": [
+      "git",
+      "--no-optional-locks",
+      "--no-replace-objects",
+      "-c",
+      "protocol.allow=never",
+      "-C",
+      "data/processed/workspaces/2026-10-31/LittleProxy"
+    ],
+    "child_environment_overrides": {
+      "GIT_NO_REPLACE_OBJECTS": "1",
+      "GIT_NO_LAZY_FETCH": "1",
+      "GIT_ALLOW_PROTOCOL": "",
+      "GIT_TERMINAL_PROMPT": "0"
+    },
+    "read_commands": [
+      [
+        "rev-parse",
+        "HEAD"
+      ],
+      [
+        "status",
+        "--porcelain=v1"
+      ],
+      [
+        "rev-list",
+        "--first-parent",
+        "--max-count=5",
+        "b92ed54a99cc18125cf074d803aac511ba9216c9"
+      ],
+      [
+        "cat-file",
+        "commit",
+        "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd"
+      ],
+      [
+        "cat-file",
+        "tree",
+        "153cf686013ec52ce580cea9d26dbeaef158e0ed"
+      ],
+      [
+        "ls-tree",
+        "-r",
+        "--name-only",
+        "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd"
+      ],
+      [
+        "rev-parse",
+        "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd:pom.xml"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "afd7e02208a93bfaaf8aafd2312ca8337eacbdee"
+      ],
+      [
+        "rev-parse",
+        "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd:src/test/java/org/littleshoot/proxy/impl/ProxyUtilsTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "621a5d2c08d7bd6bdbf479be28ae787623e7d77f"
+      ],
+      [
+        "rev-parse",
+        "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd:src/test/java/org/littleshoot/proxy/impl/ProxyToServerConnectionUtilsTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "f9187fdb008fff294afa7e393999a276f8b04642"
+      ],
+      [
+        "rev-parse",
+        "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd:src/test/java/org/littleshoot/proxy/DirectRequestTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "c5324e37c68190eb5942ab2dfd19e8b50f2c64cc"
+      ],
+      [
+        "rev-parse",
+        "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd:src/test/java/org/littleshoot/proxy/ProxyHeadersTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "7783f2c66cadcdac37fd10d8b1e145dfef33a379"
+      ],
+      [
+        "rev-parse",
+        "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd:src/test/java/org/littleshoot/proxy/StopProxyTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "1a37081b5eae7c96750832aaef5b6d0a68154941"
+      ],
+      [
+        "rev-parse",
+        "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd:src/test/java/org/littleshoot/proxy/test/HttpClientUtil.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "6970100c814d8486e7602eb9163009b75f886866"
+      ],
+      [
+        "rev-parse",
+        "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd:src/test/java/org/littleshoot/proxy/TestUtils.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "61cd3fce2deb5cd3c5073f7586f8a60f21dec7c8"
+      ],
+      [
+        "rev-parse",
+        "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd:src/main/java/org/littleshoot/proxy/impl/ClientToProxyConnection.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "9992bad0edca85bdd3e7520f31bc830423c6b1bd"
+      ],
+      [
+        "rev-parse",
+        "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd:src/main/java/org/littleshoot/proxy/impl/DefaultHttpProxyServer.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "95f66cdd395f6f3bcd910e6431db4cfc71486eaf"
+      ],
+      [
+        "rev-parse",
+        "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd:src/main/java/org/littleshoot/proxy/impl/ProxyUtils.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "f03a903cfc5f4f99d9fdd03968c5a7bae28b608d"
+      ],
+      [
+        "show",
+        "-s",
+        "--format=%s",
+        "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd"
+      ],
+      [
+        "diff",
+        "--name-status",
+        "ee7c934145af5f0164128890c15cd28e4d20a1ba",
+        "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd"
+      ],
+      [
+        "diff",
+        "--stat",
+        "ee7c934145af5f0164128890c15cd28e4d20a1ba",
+        "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd"
+      ],
+      [
+        "cat-file",
+        "commit",
+        "098e16a3b1f65e4f9843a2fcef3cf083666c210c"
+      ],
+      [
+        "cat-file",
+        "tree",
+        "524b90c42c89cc0b562093a158a2a723ebfced32"
+      ],
+      [
+        "ls-tree",
+        "-r",
+        "--name-only",
+        "098e16a3b1f65e4f9843a2fcef3cf083666c210c"
+      ],
+      [
+        "rev-parse",
+        "098e16a3b1f65e4f9843a2fcef3cf083666c210c:pom.xml"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "233092a2ce7099ed37beefdf09eddbebafba4e89"
+      ],
+      [
+        "rev-parse",
+        "098e16a3b1f65e4f9843a2fcef3cf083666c210c:src/test/java/org/littleshoot/proxy/impl/ProxyUtilsTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "621a5d2c08d7bd6bdbf479be28ae787623e7d77f"
+      ],
+      [
+        "rev-parse",
+        "098e16a3b1f65e4f9843a2fcef3cf083666c210c:src/test/java/org/littleshoot/proxy/impl/ProxyToServerConnectionUtilsTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "f9187fdb008fff294afa7e393999a276f8b04642"
+      ],
+      [
+        "rev-parse",
+        "098e16a3b1f65e4f9843a2fcef3cf083666c210c:src/test/java/org/littleshoot/proxy/DirectRequestTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "c5324e37c68190eb5942ab2dfd19e8b50f2c64cc"
+      ],
+      [
+        "rev-parse",
+        "098e16a3b1f65e4f9843a2fcef3cf083666c210c:src/test/java/org/littleshoot/proxy/ProxyHeadersTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "7783f2c66cadcdac37fd10d8b1e145dfef33a379"
+      ],
+      [
+        "rev-parse",
+        "098e16a3b1f65e4f9843a2fcef3cf083666c210c:src/test/java/org/littleshoot/proxy/StopProxyTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "1a37081b5eae7c96750832aaef5b6d0a68154941"
+      ],
+      [
+        "rev-parse",
+        "098e16a3b1f65e4f9843a2fcef3cf083666c210c:src/test/java/org/littleshoot/proxy/test/HttpClientUtil.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "6970100c814d8486e7602eb9163009b75f886866"
+      ],
+      [
+        "rev-parse",
+        "098e16a3b1f65e4f9843a2fcef3cf083666c210c:src/test/java/org/littleshoot/proxy/TestUtils.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "61cd3fce2deb5cd3c5073f7586f8a60f21dec7c8"
+      ],
+      [
+        "rev-parse",
+        "098e16a3b1f65e4f9843a2fcef3cf083666c210c:src/main/java/org/littleshoot/proxy/impl/ClientToProxyConnection.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "9992bad0edca85bdd3e7520f31bc830423c6b1bd"
+      ],
+      [
+        "rev-parse",
+        "098e16a3b1f65e4f9843a2fcef3cf083666c210c:src/main/java/org/littleshoot/proxy/impl/DefaultHttpProxyServer.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "95f66cdd395f6f3bcd910e6431db4cfc71486eaf"
+      ],
+      [
+        "rev-parse",
+        "098e16a3b1f65e4f9843a2fcef3cf083666c210c:src/main/java/org/littleshoot/proxy/impl/ProxyUtils.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "f03a903cfc5f4f99d9fdd03968c5a7bae28b608d"
+      ],
+      [
+        "show",
+        "-s",
+        "--format=%s",
+        "098e16a3b1f65e4f9843a2fcef3cf083666c210c"
+      ],
+      [
+        "diff",
+        "--name-status",
+        "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd",
+        "098e16a3b1f65e4f9843a2fcef3cf083666c210c"
+      ],
+      [
+        "diff",
+        "--stat",
+        "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd",
+        "098e16a3b1f65e4f9843a2fcef3cf083666c210c"
+      ],
+      [
+        "cat-file",
+        "commit",
+        "904aea3f7a9841b9c35f335cee6495686b7e2689"
+      ],
+      [
+        "cat-file",
+        "tree",
+        "f5ea58cc5b9fceff18a4020ff6b278819fdde027"
+      ],
+      [
+        "ls-tree",
+        "-r",
+        "--name-only",
+        "904aea3f7a9841b9c35f335cee6495686b7e2689"
+      ],
+      [
+        "rev-parse",
+        "904aea3f7a9841b9c35f335cee6495686b7e2689:pom.xml"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "98e0c0c69383ea428b06984fcfc5469da5ac1f45"
+      ],
+      [
+        "rev-parse",
+        "904aea3f7a9841b9c35f335cee6495686b7e2689:src/test/java/org/littleshoot/proxy/impl/ProxyUtilsTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "621a5d2c08d7bd6bdbf479be28ae787623e7d77f"
+      ],
+      [
+        "rev-parse",
+        "904aea3f7a9841b9c35f335cee6495686b7e2689:src/test/java/org/littleshoot/proxy/impl/ProxyToServerConnectionUtilsTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "f9187fdb008fff294afa7e393999a276f8b04642"
+      ],
+      [
+        "rev-parse",
+        "904aea3f7a9841b9c35f335cee6495686b7e2689:src/test/java/org/littleshoot/proxy/DirectRequestTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "c5324e37c68190eb5942ab2dfd19e8b50f2c64cc"
+      ],
+      [
+        "rev-parse",
+        "904aea3f7a9841b9c35f335cee6495686b7e2689:src/test/java/org/littleshoot/proxy/ProxyHeadersTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "7783f2c66cadcdac37fd10d8b1e145dfef33a379"
+      ],
+      [
+        "rev-parse",
+        "904aea3f7a9841b9c35f335cee6495686b7e2689:src/test/java/org/littleshoot/proxy/StopProxyTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "1a37081b5eae7c96750832aaef5b6d0a68154941"
+      ],
+      [
+        "rev-parse",
+        "904aea3f7a9841b9c35f335cee6495686b7e2689:src/test/java/org/littleshoot/proxy/test/HttpClientUtil.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "6970100c814d8486e7602eb9163009b75f886866"
+      ],
+      [
+        "rev-parse",
+        "904aea3f7a9841b9c35f335cee6495686b7e2689:src/test/java/org/littleshoot/proxy/TestUtils.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "61cd3fce2deb5cd3c5073f7586f8a60f21dec7c8"
+      ],
+      [
+        "rev-parse",
+        "904aea3f7a9841b9c35f335cee6495686b7e2689:src/main/java/org/littleshoot/proxy/impl/ClientToProxyConnection.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "9992bad0edca85bdd3e7520f31bc830423c6b1bd"
+      ],
+      [
+        "rev-parse",
+        "904aea3f7a9841b9c35f335cee6495686b7e2689:src/main/java/org/littleshoot/proxy/impl/DefaultHttpProxyServer.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "95f66cdd395f6f3bcd910e6431db4cfc71486eaf"
+      ],
+      [
+        "rev-parse",
+        "904aea3f7a9841b9c35f335cee6495686b7e2689:src/main/java/org/littleshoot/proxy/impl/ProxyUtils.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "f03a903cfc5f4f99d9fdd03968c5a7bae28b608d"
+      ],
+      [
+        "show",
+        "-s",
+        "--format=%s",
+        "904aea3f7a9841b9c35f335cee6495686b7e2689"
+      ],
+      [
+        "diff",
+        "--name-status",
+        "098e16a3b1f65e4f9843a2fcef3cf083666c210c",
+        "904aea3f7a9841b9c35f335cee6495686b7e2689"
+      ],
+      [
+        "diff",
+        "--stat",
+        "098e16a3b1f65e4f9843a2fcef3cf083666c210c",
+        "904aea3f7a9841b9c35f335cee6495686b7e2689"
+      ],
+      [
+        "cat-file",
+        "commit",
+        "27dc4f448a5afa53656f8445edc7efe1f71e9e14"
+      ],
+      [
+        "cat-file",
+        "tree",
+        "9a8c6c60e3eebce8686014886d82469ef8387c5b"
+      ],
+      [
+        "ls-tree",
+        "-r",
+        "--name-only",
+        "27dc4f448a5afa53656f8445edc7efe1f71e9e14"
+      ],
+      [
+        "rev-parse",
+        "27dc4f448a5afa53656f8445edc7efe1f71e9e14:pom.xml"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "98e0c0c69383ea428b06984fcfc5469da5ac1f45"
+      ],
+      [
+        "rev-parse",
+        "27dc4f448a5afa53656f8445edc7efe1f71e9e14:src/test/java/org/littleshoot/proxy/impl/ProxyUtilsTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "621a5d2c08d7bd6bdbf479be28ae787623e7d77f"
+      ],
+      [
+        "rev-parse",
+        "27dc4f448a5afa53656f8445edc7efe1f71e9e14:src/test/java/org/littleshoot/proxy/impl/ProxyToServerConnectionUtilsTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "f9187fdb008fff294afa7e393999a276f8b04642"
+      ],
+      [
+        "rev-parse",
+        "27dc4f448a5afa53656f8445edc7efe1f71e9e14:src/test/java/org/littleshoot/proxy/DirectRequestTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "c5324e37c68190eb5942ab2dfd19e8b50f2c64cc"
+      ],
+      [
+        "rev-parse",
+        "27dc4f448a5afa53656f8445edc7efe1f71e9e14:src/test/java/org/littleshoot/proxy/ProxyHeadersTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "7783f2c66cadcdac37fd10d8b1e145dfef33a379"
+      ],
+      [
+        "rev-parse",
+        "27dc4f448a5afa53656f8445edc7efe1f71e9e14:src/test/java/org/littleshoot/proxy/StopProxyTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "1a37081b5eae7c96750832aaef5b6d0a68154941"
+      ],
+      [
+        "rev-parse",
+        "27dc4f448a5afa53656f8445edc7efe1f71e9e14:src/test/java/org/littleshoot/proxy/test/HttpClientUtil.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "6970100c814d8486e7602eb9163009b75f886866"
+      ],
+      [
+        "rev-parse",
+        "27dc4f448a5afa53656f8445edc7efe1f71e9e14:src/test/java/org/littleshoot/proxy/TestUtils.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "61cd3fce2deb5cd3c5073f7586f8a60f21dec7c8"
+      ],
+      [
+        "rev-parse",
+        "27dc4f448a5afa53656f8445edc7efe1f71e9e14:src/main/java/org/littleshoot/proxy/impl/ClientToProxyConnection.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "9992bad0edca85bdd3e7520f31bc830423c6b1bd"
+      ],
+      [
+        "rev-parse",
+        "27dc4f448a5afa53656f8445edc7efe1f71e9e14:src/main/java/org/littleshoot/proxy/impl/DefaultHttpProxyServer.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "95f66cdd395f6f3bcd910e6431db4cfc71486eaf"
+      ],
+      [
+        "rev-parse",
+        "27dc4f448a5afa53656f8445edc7efe1f71e9e14:src/main/java/org/littleshoot/proxy/impl/ProxyUtils.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "f03a903cfc5f4f99d9fdd03968c5a7bae28b608d"
+      ],
+      [
+        "show",
+        "-s",
+        "--format=%s",
+        "27dc4f448a5afa53656f8445edc7efe1f71e9e14"
+      ],
+      [
+        "diff",
+        "--name-status",
+        "904aea3f7a9841b9c35f335cee6495686b7e2689",
+        "27dc4f448a5afa53656f8445edc7efe1f71e9e14"
+      ],
+      [
+        "diff",
+        "--stat",
+        "904aea3f7a9841b9c35f335cee6495686b7e2689",
+        "27dc4f448a5afa53656f8445edc7efe1f71e9e14"
+      ],
+      [
+        "cat-file",
+        "commit",
+        "b92ed54a99cc18125cf074d803aac511ba9216c9"
+      ],
+      [
+        "cat-file",
+        "tree",
+        "04632b3c52ec8159d6b7649a3f609e7abe3ab581"
+      ],
+      [
+        "ls-tree",
+        "-r",
+        "--name-only",
+        "b92ed54a99cc18125cf074d803aac511ba9216c9"
+      ],
+      [
+        "rev-parse",
+        "b92ed54a99cc18125cf074d803aac511ba9216c9:pom.xml"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "98e0c0c69383ea428b06984fcfc5469da5ac1f45"
+      ],
+      [
+        "rev-parse",
+        "b92ed54a99cc18125cf074d803aac511ba9216c9:src/test/java/org/littleshoot/proxy/impl/ProxyUtilsTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "621a5d2c08d7bd6bdbf479be28ae787623e7d77f"
+      ],
+      [
+        "rev-parse",
+        "b92ed54a99cc18125cf074d803aac511ba9216c9:src/test/java/org/littleshoot/proxy/impl/ProxyToServerConnectionUtilsTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "f9187fdb008fff294afa7e393999a276f8b04642"
+      ],
+      [
+        "rev-parse",
+        "b92ed54a99cc18125cf074d803aac511ba9216c9:src/test/java/org/littleshoot/proxy/DirectRequestTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "c5324e37c68190eb5942ab2dfd19e8b50f2c64cc"
+      ],
+      [
+        "rev-parse",
+        "b92ed54a99cc18125cf074d803aac511ba9216c9:src/test/java/org/littleshoot/proxy/ProxyHeadersTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "7783f2c66cadcdac37fd10d8b1e145dfef33a379"
+      ],
+      [
+        "rev-parse",
+        "b92ed54a99cc18125cf074d803aac511ba9216c9:src/test/java/org/littleshoot/proxy/StopProxyTest.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "1a37081b5eae7c96750832aaef5b6d0a68154941"
+      ],
+      [
+        "rev-parse",
+        "b92ed54a99cc18125cf074d803aac511ba9216c9:src/test/java/org/littleshoot/proxy/test/HttpClientUtil.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "6970100c814d8486e7602eb9163009b75f886866"
+      ],
+      [
+        "rev-parse",
+        "b92ed54a99cc18125cf074d803aac511ba9216c9:src/test/java/org/littleshoot/proxy/TestUtils.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "61cd3fce2deb5cd3c5073f7586f8a60f21dec7c8"
+      ],
+      [
+        "rev-parse",
+        "b92ed54a99cc18125cf074d803aac511ba9216c9:src/main/java/org/littleshoot/proxy/impl/ClientToProxyConnection.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "f9a4851ad80f9f159dfb44f4c98737be8c7bb181"
+      ],
+      [
+        "rev-parse",
+        "b92ed54a99cc18125cf074d803aac511ba9216c9:src/main/java/org/littleshoot/proxy/impl/DefaultHttpProxyServer.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "95f66cdd395f6f3bcd910e6431db4cfc71486eaf"
+      ],
+      [
+        "rev-parse",
+        "b92ed54a99cc18125cf074d803aac511ba9216c9:src/main/java/org/littleshoot/proxy/impl/ProxyUtils.java"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "f03a903cfc5f4f99d9fdd03968c5a7bae28b608d"
+      ],
+      [
+        "show",
+        "-s",
+        "--format=%s",
+        "b92ed54a99cc18125cf074d803aac511ba9216c9"
+      ],
+      [
+        "diff",
+        "--name-status",
+        "27dc4f448a5afa53656f8445edc7efe1f71e9e14",
+        "b92ed54a99cc18125cf074d803aac511ba9216c9"
+      ],
+      [
+        "diff",
+        "--stat",
+        "27dc4f448a5afa53656f8445edc7efe1f71e9e14",
+        "b92ed54a99cc18125cf074d803aac511ba9216c9"
+      ],
+      [
+        "rev-parse",
+        "HEAD"
+      ],
+      [
+        "status",
+        "--porcelain=v1"
+      ],
+      [
+        "--version"
+      ]
+    ]
+  },
+  "risks_and_limits": [
+    "These are five new commit identities, not five independent functional changes: the chain contains release/POM/documentation steps, and all five selected test files are unchanged.",
+    "The final b92ed54 changes ClientToProxyConnection handling of invalid decoded client requests; selected tests do not certify complete coverage of that change.",
+    "DirectRequestTest has three JUnit 5000 ms methods; earlier timing variability remains relevant. Keep the upstream timeouts and all resulting errors.",
+    "The selected request URLs explicitly target 127.0.0.1 or localhost and all selected servers request port 0; startup hostname/DNS resolution, dependencies and Maven may still perform I/O. This is not network confinement.",
+    "ProxyHeadersTest uses a local MockServer on an assigned port; ProxyToServerConnectionUtilsTest uses a Mockito HostResolver. Strings naming public websites in parsing tests are data, not planned HTTP targets.",
+    "HttpClientUtil closes its client only on normal completion; expected HTTPS exceptions may bypass normal close. The HTTPS test does not explicitly fail if no RuntimeException is thrown.",
+    "StopProxyTest invokes stop/abort without proving immediate termination of all threads.",
+    "No fixed test port is required by these five classes; shared machine load, caches, networking and available memory can affect outcomes.",
+    "The POM fork argLine Xmx1g can override the requested child-environment 512 MiB heap cap; do not report the effective fork as limited to 512 MiB.",
+    "The release profile configures skipTests=true, but it has no automatic activation; the planned mvn test should not enable that profile. This static review is not a resolved effective POM or complete user-settings audit.",
+    "Compile all source/test files may fail even when the selected test classes are compatible; cache presence does not certify every transitive artifact or offline readiness.",
+    "No Maven, Java test, fault injection, labels or model fitting occurred in this review."
+  ]
+}

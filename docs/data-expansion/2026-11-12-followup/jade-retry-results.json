@@ -1,0 +1,49 @@
+{
+  "generated_at_utc": "2026-11-12T15:29:54.248359+00:00",
+  "protocol_sha256": "c8a6bd7001e13be9a514a7f51298a9ff14c9638148e3793ff7a0e3942b9d0271",
+  "snapshot_sha256": "f4854aa43e94bb272054f7a7882fa357e00c920ec8eafb3f5b00a61efcea98e0",
+  "previous_rows_preserved": {
+    "runs": 30,
+    "run_reports": 266,
+    "observations": 266,
+    "provenance": 120,
+    "decisions": 27
+  },
+  "qualification_counts": {
+    "runs": 32,
+    "class_rows": 281,
+    "projects": 2,
+    "project_commit_groups": 25,
+    "eligible_class_rows": 258,
+    "eligible_commit_groups": 20,
+    "observed_failure_groups": 8
+  },
+  "runs": [
+    {
+      "run_id": "jade4j-followup-20261112-02-24eb359-retry",
+      "head": "24eb359abfbd9c5bd1281f225583e326d28e6afb",
+      "capture_status": "collected",
+      "maven_exit": 1,
+      "report_count": 0,
+      "status": "not_evaluable",
+      "reason": "run_not_finished_with_reports",
+      "outcomes": null,
+      "recall_budget": 1,
+      "ranks": {},
+      "recall_at_budget": {}
+    },
+    {
+      "run_id": "jade4j-followup-20261112-04-20f39c5-retry",
+      "head": "20f39c575255aa1a02b7397cabbbab1ebd7c5700",
+      "capture_status": "collected",
+      "maven_exit": 1,
+      "report_count": 0,
+      "status": "not_evaluable",
+      "reason": "run_not_finished_with_reports",
+      "outcomes": null,
+      "recall_budget": 1,
+      "ranks": {},
+      "recall_at_budget": {}
+    }
+  ]
+}

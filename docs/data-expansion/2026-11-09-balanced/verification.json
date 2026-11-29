@@ -1,0 +1,4603 @@
+{
+  "verified_at_utc": "2026-11-09T09:31:06.397674+00:00",
+  "method": "Independent Python stdlib SQL/XML/Git/hash/arithmetic; no production module imports or Maven",
+  "snapshot_sha256": "e67b0f8ca33a4daf7393395eb97f19d9a35458db11d9ab75aad967ca47d156cc",
+  "protocol_sha256": "82320167165d2d27e35ebbce509a5d778da0b087758fa7349a897d4fcd45e8a0",
+  "old_rows_preserved": {
+    "runs": 16,
+    "run_reports": 137,
+    "observations": 137,
+    "provenance": 64,
+    "decisions": 13
+  },
+  "all_snapshot_rows_still_present_in_main": {
+    "runs": 26,
+    "run_reports": 262,
+    "observations": 262,
+    "provenance": 104,
+    "decisions": 23
+  },
+  "all_registry_xml_independently_verified": true,
+  "executed_code_archives_match_preexecution_pins": true,
+  "new_source_inputs_match_git_blobs_and_current_checkout": true,
+  "upstream_source_clone_unchanged_and_clean": true,
+  "runs": [
+    {
+      "run_id": "littleproxy-balanced-20261109-01-7bf4483",
+      "head_sha": "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd",
+      "first_parent": "ee7c934145af5f0164128890c15cd28e4d20a1ba",
+      "counts": {
+        "class_observations": 5,
+        "method_executions": 13,
+        "failures": 0,
+        "errors": 1,
+        "skipped": 0
+      },
+      "maven_exit_code": 1,
+      "actual_reported_class_order": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyUtilsTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.StopProxyTest"
+      ],
+      "prior_observations_per_class": 0,
+      "decision_sha256": "aff2bc2647afa686e0c682fb2f2e095ee4f787d08fe66bce8927518a30f0c509",
+      "history_features_recomputed_from_prior_xml": true,
+      "surefire_fork_count": null,
+      "project": "adamfisk@LittleProxy",
+      "target_archive": "data/processed/expansion/2026-11-09-balanced/build-output-archives/littleproxy-balanced-20261109-01-7bf4483-target",
+      "xml_runtime_properties": {
+        "java.vm.name": [
+          "OpenJDK 64-Bit Server VM"
+        ],
+        "os.name": [
+          "Windows 11"
+        ],
+        "file.encoding": [
+          "Cp1252"
+        ],
+        "sun.java.command": [
+          "org.codehaus.plexus.classworlds.launcher.Launcher --batch-mode --no-transfer-progress test -DfailIfNoTests=true -Dsurefire.failIfNoSpecifiedTests=true -Dtest=org.littleshoot.proxy.impl.ProxyUtilsTest,org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest,org.littleshoot.proxy.DirectRequestTest,org.littleshoot.proxy.ProxyHeadersTest,org.littleshoot.proxy.StopProxyTest"
+        ],
+        "java.version": [
+          "1.8.0_504"
+        ]
+      },
+      "methods": [
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+          "status": "error",
+          "duration_seconds": 5.111
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAnswerFromFilterShouldBeServed",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.318
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testHttpsShouldCancelConnection",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.992
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "name": "testParseAddresses",
+          "status": "no_failure_reported",
+          "duration_seconds": 1.195
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testSplitCommaSeparatedHeaderValues",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.022
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testIsResponseSelfTerminating",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testAddNewViaHeaderToExistingViaHeader",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.004
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testParseHostAndPort",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testAddNewViaHeader",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testCommaSeparatedHeaderValues",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+          "name": "testProxyRemovesConnectionHeadersFromServer",
+          "status": "no_failure_reported",
+          "duration_seconds": 1.413
+        },
+        {
+          "classname": "org.littleshoot.proxy.StopProxyTest",
+          "name": "testAbort",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.03
+        },
+        {
+          "classname": "org.littleshoot.proxy.StopProxyTest",
+          "name": "testStop",
+          "status": "no_failure_reported",
+          "duration_seconds": 2.281
+        }
+      ]
+    },
+    {
+      "run_id": "jade-balanced-20261109-01-f2e2d5f",
+      "head_sha": "f2e2d5f56e502bed11c72318446abcc1dbabcb3e",
+      "first_parent": "58c61f75a9aea9821413d505c5b2bca96fe0d7c4",
+      "counts": {
+        "class_observations": 20,
+        "method_executions": 118,
+        "failures": 2,
+        "errors": 0,
+        "skipped": 2
+      },
+      "maven_exit_code": 1,
+      "actual_reported_class_order": [
+        "de.neuland.jade4j.compiler.CompilerIndentationErrorTest",
+        "de.neuland.jade4j.compiler.CompilerTagErrorTest",
+        "de.neuland.jade4j.compiler.CompilerTest",
+        "de.neuland.jade4j.exceptions.JadeExceptionTest",
+        "de.neuland.jade4j.model.JadeModelTest",
+        "de.neuland.jade4j.parser.AssignmentParserTest",
+        "de.neuland.jade4j.parser.ComplexIndentOutdentParserTest",
+        "de.neuland.jade4j.parser.DoctypeParserTest",
+        "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+        "de.neuland.jade4j.parser.FileNameBuilderTest",
+        "de.neuland.jade4j.parser.IncludeParserTest",
+        "de.neuland.jade4j.parser.JadeParserTest",
+        "de.neuland.jade4j.parser.LargeBodyTextParserTest",
+        "de.neuland.jade4j.parser.node.TagNodeTest",
+        "de.neuland.jade4j.parser.PathHelperTest",
+        "de.neuland.jade4j.template.JadeConfigurationTest",
+        "de.neuland.jade4j.template.JadeRunFullTemplateTest",
+        "de.neuland.jade4j.util.ArgumentSplitterTest",
+        "de.neuland.jade4j.util.CharacterParserTest",
+        "de.neuland.jade4j.util.JadeEscapeTest"
+      ],
+      "prior_observations_per_class": 0,
+      "decision_sha256": "877ed6e7fd4a5cd7fcf58dda0ebe687868c3fd054eb12c2af220217949770fc3",
+      "history_features_recomputed_from_prior_xml": true,
+      "surefire_fork_count": 0,
+      "project": "neuland@jade4j",
+      "target_archive": "data/processed/expansion/2026-11-09-balanced/build-output-archives/jade-balanced-20261109-01-f2e2d5f-target",
+      "xml_runtime_properties": {
+        "os.name": [
+          "Windows 11"
+        ],
+        "sun.java.command": [
+          "org.codehaus.plexus.classworlds.launcher.Launcher --batch-mode --no-transfer-progress test -DfailIfNoTests=true -Dsurefire.failIfNoSpecifiedTests=true -Dtest=de.neuland.jade4j.compiler.CompilerTest,de.neuland.jade4j.compiler.CompilerIndentationErrorTest,de.neuland.jade4j.compiler.CompilerTagErrorTest,de.neuland.jade4j.exceptions.JadeExceptionTest,de.neuland.jade4j.model.JadeModelTest,de.neuland.jade4j.parser.AssignmentParserTest,de.neuland.jade4j.parser.ComplexIndentOutdentParserTest,de.neuland.jade4j.parser.DoctypeParserTest,de.neuland.jade4j.parser.FileNameBuilderTest,de.neuland.jade4j.parser.IncludeParserTest,de.neuland.jade4j.parser.JadeParserTest,de.neuland.jade4j.parser.LargeBodyTextParserTest,de.neuland.jade4j.parser.PathHelperTest,de.neuland.jade4j.parser.expression.BooleanUtilTest,de.neuland.jade4j.parser.node.TagNodeTest,de.neuland.jade4j.template.JadeConfigurationTest,de.neuland.jade4j.template.JadeRunFullTemplateTest,de.neuland.jade4j.util.ArgumentSplitterTest,de.neuland.jade4j.util.CharacterParserTest,de.neuland.jade4j.util.JadeEscapeTest -DforkCount=0"
+        ],
+        "file.encoding": [
+          "Cp1252"
+        ],
+        "java.vm.name": [
+          "OpenJDK 64-Bit Server VM"
+        ],
+        "java.version": [
+          "1.8.0_504"
+        ]
+      },
+      "methods": [
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerIndentationErrorTest",
+          "name": "testTagsWithErrors",
+          "status": "no_failure_reported",
+          "duration_seconds": 3.301
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTagErrorTest",
+          "name": "testTagsWithErrors",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.029
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "whileTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.05
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "complexIndentOutdentFile",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.021
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinWithCommaSinglearg",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.036
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "blockExpansionShorthand",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.013
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinWithCommaMorearg",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.017
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "expressionException",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.03
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "blockExpansion",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "expressionWrongMethodCall",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.007
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "extendsLayoutWithInclude",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.033
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinMultipleBlocksCase",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.018
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "escape",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.045
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "variable",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.043
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "eachElse",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.05
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "locals",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.119
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "shouldThrowGoodExceptions",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "reportedIssue90",
+          "status": "failure",
+          "duration_seconds": 0.029
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "beanPropertyCondition",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.086
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "oneTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "filterPlain",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.025
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "nestedTags",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "condition",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.015
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixin_with_conditional",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.031
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinWithComplexParameter",
+          "status": "failure",
+          "duration_seconds": 0.027
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinBlocks",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.026
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "largeBodyTextWithPipes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.007
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinDefaultBlockNested",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.035
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "conditionTypes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.063
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinExtend",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.049
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "scriptTemplate",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinAttrs",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.037
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinMerge",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.019
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "cssClassAndId",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.01
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinNested",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "inlineTextAndContent",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.046
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinDefaultBlock",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.009
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "xml",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.034
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "each",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.02
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "attribute",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.06
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "filterMarkdown",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.244
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinMultipleBlocks",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.013
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "include1",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.017
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "include2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.042
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixin",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.044
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "scope",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.029
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "conditionalComment",
+          "status": "skipped",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinVariableAttribute",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.025
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinMultipleBlocksIf",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.013
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "fuzzyBooleanCondition",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.036
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "scriptTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "whitespace",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.014
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "notTerseDoctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.036
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "indentTabs",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.031
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "caseTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.033
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "interpolation",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.015
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "extendsLayout",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "selfClosingTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.036
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "minusMinusPlusPlusMatching",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.037
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "comment",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.013
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "assignment",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.024
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "prettyPrint",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinExtendInclude",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.042
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "tagWithAttributes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.036
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "blockQuote",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.032
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "expressionLenientVariableEvaluation",
+          "status": "skipped",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "includeNonJade",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.056
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "blockquotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "terseDoctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.018
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "doctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "complexCondition",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.035
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "tagWithText",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.028
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "shouldThrowGoodExceptions2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.006
+        },
+        {
+          "classname": "de.neuland.jade4j.exceptions.JadeExceptionTest",
+          "name": "test",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.271
+        },
+        {
+          "classname": "de.neuland.jade4j.exceptions.JadeExceptionTest",
+          "name": "testMessage",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.model.JadeModelTest",
+          "name": "scope",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.model.JadeModelTest",
+          "name": "defaults",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.AssignmentParserTest",
+          "name": "shouldReturnTagsWithTexts",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.006
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.ComplexIndentOutdentParserTest",
+          "name": "shouldReturnABlockWithTokens2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.025
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.DoctypeParserTest",
+          "name": "shouldReturnDoctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+          "name": "convert",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.FileNameBuilderTest",
+          "name": "testIncludeFileName",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.IncludeParserTest",
+          "name": "testPug",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.IncludeParserTest",
+          "name": "testJade",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.01
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.JadeParserTest",
+          "name": "shouldReturnABlockWithTokens",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.JadeParserTest",
+          "name": "shouldReturnABlockWithTokens2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.007
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.LargeBodyTextParserTest",
+          "name": "test",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsNotSelfClosingIfNotSelfClosingtag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.022
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsNotTerseIfTempalteSettingIsNotTerse",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsNotSelfClosingIfXmlDoctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsNotSelfclosingIfTheTagIsNotSelfclosing",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsSelfClosing",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsTerse",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.PathHelperTest",
+          "name": "shouldResolvePath",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.PathHelperTest",
+          "name": "shouldResolvePath2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.PathHelperTest",
+          "name": "shouldResolvePath3",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.PathHelperTest",
+          "name": "shouldResolvePathWindows",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testExceptionOnUnknowwTemplate",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.035
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testConfigurationWithNonExistingBasePath",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testGetTemplateWithBasepath",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.004
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testCache",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testGetTemplate",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testRootNode",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.001
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testPrettyPrint",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeRunFullTemplateTest",
+          "name": "testFullRun",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.012
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeRunFullTemplateTest",
+          "name": "testEachLoopWithIterableMap",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.046
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeBlocksInCurlyBraces",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "testSplit",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeDoubleQuotedParameterWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeSingleQuotedParametersWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeNumberOfParametersWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testFindsContentsOfBracketedExpressions",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testWorksOutHowMuchDepthChanges",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testFindsCodeUpToACustomDelimiter",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testFindsContentsOfBracketedExpressionsWithSpecifiedBracket",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testRegressionsNr1ParsesRegularExpressions",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testRegressionNr6ParsesBlockComments",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.JadeEscapeTest",
+          "name": "testEscape",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.03
+        }
+      ]
+    },
+    {
+      "run_id": "littleproxy-balanced-20261109-02-098e16a",
+      "head_sha": "098e16a3b1f65e4f9843a2fcef3cf083666c210c",
+      "first_parent": "7bf4483b98e55f9b2dfecc9072fbb9f3632943cd",
+      "counts": {
+        "class_observations": 5,
+        "method_executions": 13,
+        "failures": 0,
+        "errors": 1,
+        "skipped": 0
+      },
+      "maven_exit_code": 1,
+      "actual_reported_class_order": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyUtilsTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.StopProxyTest"
+      ],
+      "prior_observations_per_class": 1,
+      "decision_sha256": "9950a1bc06c88fbd289c7378fe3254424f194fa1a1fc181d791c1df317023837",
+      "history_features_recomputed_from_prior_xml": true,
+      "surefire_fork_count": null,
+      "project": "adamfisk@LittleProxy",
+      "target_archive": "data/processed/expansion/2026-11-09-balanced/build-output-archives/littleproxy-balanced-20261109-02-098e16a-target",
+      "xml_runtime_properties": {
+        "java.vm.name": [
+          "OpenJDK 64-Bit Server VM"
+        ],
+        "os.name": [
+          "Windows 11"
+        ],
+        "file.encoding": [
+          "Cp1252"
+        ],
+        "sun.java.command": [
+          "org.codehaus.plexus.classworlds.launcher.Launcher --batch-mode --no-transfer-progress test -DfailIfNoTests=true -Dsurefire.failIfNoSpecifiedTests=true -Dtest=org.littleshoot.proxy.impl.ProxyUtilsTest,org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest,org.littleshoot.proxy.DirectRequestTest,org.littleshoot.proxy.ProxyHeadersTest,org.littleshoot.proxy.StopProxyTest"
+        ],
+        "java.version": [
+          "1.8.0_504"
+        ]
+      },
+      "methods": [
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+          "status": "error",
+          "duration_seconds": 5.098
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAnswerFromFilterShouldBeServed",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.407
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testHttpsShouldCancelConnection",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.578
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "name": "testParseAddresses",
+          "status": "no_failure_reported",
+          "duration_seconds": 1.539
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testSplitCommaSeparatedHeaderValues",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.011
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testIsResponseSelfTerminating",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testAddNewViaHeaderToExistingViaHeader",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.004
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testParseHostAndPort",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testAddNewViaHeader",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testCommaSeparatedHeaderValues",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+          "name": "testProxyRemovesConnectionHeadersFromServer",
+          "status": "no_failure_reported",
+          "duration_seconds": 1.895
+        },
+        {
+          "classname": "org.littleshoot.proxy.StopProxyTest",
+          "name": "testAbort",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.049
+        },
+        {
+          "classname": "org.littleshoot.proxy.StopProxyTest",
+          "name": "testStop",
+          "status": "no_failure_reported",
+          "duration_seconds": 2.316
+        }
+      ]
+    },
+    {
+      "run_id": "jade-balanced-20261109-02-b91f08a",
+      "head_sha": "b91f08a89c1c89d8227a580bac3cfceedfd10098",
+      "first_parent": "f2e2d5f56e502bed11c72318446abcc1dbabcb3e",
+      "counts": {
+        "class_observations": 20,
+        "method_executions": 118,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 2
+      },
+      "maven_exit_code": 0,
+      "actual_reported_class_order": [
+        "de.neuland.jade4j.compiler.CompilerIndentationErrorTest",
+        "de.neuland.jade4j.compiler.CompilerTagErrorTest",
+        "de.neuland.jade4j.compiler.CompilerTest",
+        "de.neuland.jade4j.exceptions.JadeExceptionTest",
+        "de.neuland.jade4j.model.JadeModelTest",
+        "de.neuland.jade4j.parser.AssignmentParserTest",
+        "de.neuland.jade4j.parser.ComplexIndentOutdentParserTest",
+        "de.neuland.jade4j.parser.DoctypeParserTest",
+        "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+        "de.neuland.jade4j.parser.FileNameBuilderTest",
+        "de.neuland.jade4j.parser.IncludeParserTest",
+        "de.neuland.jade4j.parser.JadeParserTest",
+        "de.neuland.jade4j.parser.LargeBodyTextParserTest",
+        "de.neuland.jade4j.parser.node.TagNodeTest",
+        "de.neuland.jade4j.parser.PathHelperTest",
+        "de.neuland.jade4j.template.JadeConfigurationTest",
+        "de.neuland.jade4j.template.JadeRunFullTemplateTest",
+        "de.neuland.jade4j.util.ArgumentSplitterTest",
+        "de.neuland.jade4j.util.CharacterParserTest",
+        "de.neuland.jade4j.util.JadeEscapeTest"
+      ],
+      "prior_observations_per_class": 1,
+      "decision_sha256": "a5488612ac07e8f7b1e9344c0450171e69b604356c99af15ca5e183782689f42",
+      "history_features_recomputed_from_prior_xml": true,
+      "surefire_fork_count": 0,
+      "project": "neuland@jade4j",
+      "target_archive": "data/processed/expansion/2026-11-09-balanced/build-output-archives/jade-balanced-20261109-02-b91f08a-target",
+      "xml_runtime_properties": {
+        "os.name": [
+          "Windows 11"
+        ],
+        "sun.java.command": [
+          "org.codehaus.plexus.classworlds.launcher.Launcher --batch-mode --no-transfer-progress test -DfailIfNoTests=true -Dsurefire.failIfNoSpecifiedTests=true -Dtest=de.neuland.jade4j.compiler.CompilerTest,de.neuland.jade4j.compiler.CompilerIndentationErrorTest,de.neuland.jade4j.compiler.CompilerTagErrorTest,de.neuland.jade4j.exceptions.JadeExceptionTest,de.neuland.jade4j.model.JadeModelTest,de.neuland.jade4j.parser.AssignmentParserTest,de.neuland.jade4j.parser.ComplexIndentOutdentParserTest,de.neuland.jade4j.parser.DoctypeParserTest,de.neuland.jade4j.parser.FileNameBuilderTest,de.neuland.jade4j.parser.IncludeParserTest,de.neuland.jade4j.parser.JadeParserTest,de.neuland.jade4j.parser.LargeBodyTextParserTest,de.neuland.jade4j.parser.PathHelperTest,de.neuland.jade4j.parser.expression.BooleanUtilTest,de.neuland.jade4j.parser.node.TagNodeTest,de.neuland.jade4j.template.JadeConfigurationTest,de.neuland.jade4j.template.JadeRunFullTemplateTest,de.neuland.jade4j.util.ArgumentSplitterTest,de.neuland.jade4j.util.CharacterParserTest,de.neuland.jade4j.util.JadeEscapeTest -DforkCount=0"
+        ],
+        "file.encoding": [
+          "Cp1252"
+        ],
+        "java.vm.name": [
+          "OpenJDK 64-Bit Server VM"
+        ],
+        "java.version": [
+          "1.8.0_504"
+        ]
+      },
+      "methods": [
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerIndentationErrorTest",
+          "name": "testTagsWithErrors",
+          "status": "no_failure_reported",
+          "duration_seconds": 1.159
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTagErrorTest",
+          "name": "testTagsWithErrors",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.022
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "whileTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.048
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "complexIndentOutdentFile",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.026
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinWithCommaSinglearg",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.007
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "blockExpansionShorthand",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.014
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinWithCommaMorearg",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.025
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "expressionException",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.023
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "blockExpansion",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.02
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "expressionWrongMethodCall",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.011
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "extendsLayoutWithInclude",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.018
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinMultipleBlocksCase",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.031
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "escape",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.032
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "variable",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.036
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "eachElse",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.059
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "locals",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "shouldThrowGoodExceptions",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "reportedIssue90",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.207
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "beanPropertyCondition",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.084
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "oneTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.009
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "filterPlain",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "nestedTags",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.048
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "condition",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixin_with_conditional",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinWithComplexParameter",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.035
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinBlocks",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.03
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "largeBodyTextWithPipes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.017
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinDefaultBlockNested",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.021
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "conditionTypes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.024
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinExtend",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "scriptTemplate",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinAttrs",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.07
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinMerge",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.027
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "cssClassAndId",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinNested",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.018
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "inlineTextAndContent",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.029
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinDefaultBlock",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.04
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "xml",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.02
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "each",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.039
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "attribute",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.078
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "filterMarkdown",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.205
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinMultipleBlocks",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.017
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "include1",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.021
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "include2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.043
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixin",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.04
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "scope",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.041
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "conditionalComment",
+          "status": "skipped",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinVariableAttribute",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.024
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinMultipleBlocksIf",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.017
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "fuzzyBooleanCondition",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.013
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "scriptTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "whitespace",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.011
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "notTerseDoctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.012
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "indentTabs",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.006
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "caseTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.022
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "interpolation",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.017
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "extendsLayout",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.025
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "selfClosingTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.02
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "minusMinusPlusPlusMatching",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.046
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "comment",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "assignment",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.02
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "prettyPrint",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.02
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinExtendInclude",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.018
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "tagWithAttributes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.038
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "blockQuote",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.005
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "expressionLenientVariableEvaluation",
+          "status": "skipped",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "includeNonJade",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.051
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "blockquotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "terseDoctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "doctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.007
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "complexCondition",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.028
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "tagWithText",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.048
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "shouldThrowGoodExceptions2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.exceptions.JadeExceptionTest",
+          "name": "test",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.227
+        },
+        {
+          "classname": "de.neuland.jade4j.exceptions.JadeExceptionTest",
+          "name": "testMessage",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.model.JadeModelTest",
+          "name": "scope",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.model.JadeModelTest",
+          "name": "defaults",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.AssignmentParserTest",
+          "name": "shouldReturnTagsWithTexts",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.006
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.ComplexIndentOutdentParserTest",
+          "name": "shouldReturnABlockWithTokens2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.028
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.DoctypeParserTest",
+          "name": "shouldReturnDoctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+          "name": "convert",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.FileNameBuilderTest",
+          "name": "testIncludeFileName",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.IncludeParserTest",
+          "name": "testPug",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.014
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.IncludeParserTest",
+          "name": "testJade",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.JadeParserTest",
+          "name": "shouldReturnABlockWithTokens",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.JadeParserTest",
+          "name": "shouldReturnABlockWithTokens2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.036
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.LargeBodyTextParserTest",
+          "name": "test",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsNotSelfClosingIfNotSelfClosingtag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.005
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsNotTerseIfTempalteSettingIsNotTerse",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsNotSelfClosingIfXmlDoctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsNotSelfclosingIfTheTagIsNotSelfclosing",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsSelfClosing",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsTerse",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.PathHelperTest",
+          "name": "shouldResolvePath",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.PathHelperTest",
+          "name": "shouldResolvePath2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.PathHelperTest",
+          "name": "shouldResolvePath3",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.PathHelperTest",
+          "name": "shouldResolvePathWindows",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testExceptionOnUnknowwTemplate",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.046
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testConfigurationWithNonExistingBasePath",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testGetTemplateWithBasepath",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testCache",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testGetTemplate",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testRootNode",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.009
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testPrettyPrint",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeRunFullTemplateTest",
+          "name": "testFullRun",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.011
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeRunFullTemplateTest",
+          "name": "testEachLoopWithIterableMap",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.037
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeBlocksInCurlyBraces",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "testSplit",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeDoubleQuotedParameterWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeSingleQuotedParametersWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeNumberOfParametersWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testFindsContentsOfBracketedExpressions",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testWorksOutHowMuchDepthChanges",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testFindsCodeUpToACustomDelimiter",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testFindsContentsOfBracketedExpressionsWithSpecifiedBracket",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testRegressionsNr1ParsesRegularExpressions",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testRegressionNr6ParsesBlockComments",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.003
+        },
+        {
+          "classname": "de.neuland.jade4j.util.JadeEscapeTest",
+          "name": "testEscape",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.012
+        }
+      ]
+    },
+    {
+      "run_id": "littleproxy-balanced-20261109-03-904aea3",
+      "head_sha": "904aea3f7a9841b9c35f335cee6495686b7e2689",
+      "first_parent": "098e16a3b1f65e4f9843a2fcef3cf083666c210c",
+      "counts": {
+        "class_observations": 5,
+        "method_executions": 13,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "maven_exit_code": 0,
+      "actual_reported_class_order": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyUtilsTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.StopProxyTest"
+      ],
+      "prior_observations_per_class": 2,
+      "decision_sha256": "1fdbf2a274f4ab73c5217f857118a52d1fd353213f2387828544b718fb62fb86",
+      "history_features_recomputed_from_prior_xml": true,
+      "surefire_fork_count": null,
+      "project": "adamfisk@LittleProxy",
+      "target_archive": "data/processed/expansion/2026-11-09-balanced/build-output-archives/littleproxy-balanced-20261109-03-904aea3-target",
+      "xml_runtime_properties": {
+        "java.vm.name": [
+          "OpenJDK 64-Bit Server VM"
+        ],
+        "os.name": [
+          "Windows 11"
+        ],
+        "file.encoding": [
+          "Cp1252"
+        ],
+        "sun.java.command": [
+          "org.codehaus.plexus.classworlds.launcher.Launcher --batch-mode --no-transfer-progress test -DfailIfNoTests=true -Dsurefire.failIfNoSpecifiedTests=true -Dtest=org.littleshoot.proxy.impl.ProxyUtilsTest,org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest,org.littleshoot.proxy.DirectRequestTest,org.littleshoot.proxy.ProxyHeadersTest,org.littleshoot.proxy.StopProxyTest"
+        ],
+        "java.version": [
+          "1.8.0_504"
+        ]
+      },
+      "methods": [
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+          "status": "no_failure_reported",
+          "duration_seconds": 4.616
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAnswerFromFilterShouldBeServed",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.082
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testHttpsShouldCancelConnection",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.267
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "name": "testParseAddresses",
+          "status": "no_failure_reported",
+          "duration_seconds": 1.648
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testSplitCommaSeparatedHeaderValues",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.004
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testIsResponseSelfTerminating",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testAddNewViaHeaderToExistingViaHeader",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.011
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testParseHostAndPort",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testAddNewViaHeader",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testCommaSeparatedHeaderValues",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.005
+        },
+        {
+          "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+          "name": "testProxyRemovesConnectionHeadersFromServer",
+          "status": "no_failure_reported",
+          "duration_seconds": 1.863
+        },
+        {
+          "classname": "org.littleshoot.proxy.StopProxyTest",
+          "name": "testAbort",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.06
+        },
+        {
+          "classname": "org.littleshoot.proxy.StopProxyTest",
+          "name": "testStop",
+          "status": "no_failure_reported",
+          "duration_seconds": 2.302
+        }
+      ]
+    },
+    {
+      "run_id": "jade-balanced-20261109-03-b92f378",
+      "head_sha": "b92f37817be3f6fab43be71ed9d492dfe56c5076",
+      "first_parent": "b91f08a89c1c89d8227a580bac3cfceedfd10098",
+      "counts": {
+        "class_observations": 20,
+        "method_executions": 118,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 2
+      },
+      "maven_exit_code": 0,
+      "actual_reported_class_order": [
+        "de.neuland.jade4j.compiler.CompilerIndentationErrorTest",
+        "de.neuland.jade4j.compiler.CompilerTagErrorTest",
+        "de.neuland.jade4j.compiler.CompilerTest",
+        "de.neuland.jade4j.exceptions.JadeExceptionTest",
+        "de.neuland.jade4j.model.JadeModelTest",
+        "de.neuland.jade4j.parser.AssignmentParserTest",
+        "de.neuland.jade4j.parser.ComplexIndentOutdentParserTest",
+        "de.neuland.jade4j.parser.DoctypeParserTest",
+        "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+        "de.neuland.jade4j.parser.FileNameBuilderTest",
+        "de.neuland.jade4j.parser.IncludeParserTest",
+        "de.neuland.jade4j.parser.JadeParserTest",
+        "de.neuland.jade4j.parser.LargeBodyTextParserTest",
+        "de.neuland.jade4j.parser.node.TagNodeTest",
+        "de.neuland.jade4j.parser.PathHelperTest",
+        "de.neuland.jade4j.template.JadeConfigurationTest",
+        "de.neuland.jade4j.template.JadeRunFullTemplateTest",
+        "de.neuland.jade4j.util.ArgumentSplitterTest",
+        "de.neuland.jade4j.util.CharacterParserTest",
+        "de.neuland.jade4j.util.JadeEscapeTest"
+      ],
+      "prior_observations_per_class": 2,
+      "decision_sha256": "d7be9394ce4926922530e4020bb319ce15d6f9e83195df1114d110a7eb606c33",
+      "history_features_recomputed_from_prior_xml": true,
+      "surefire_fork_count": 0,
+      "project": "neuland@jade4j",
+      "target_archive": "data/processed/expansion/2026-11-09-balanced/build-output-archives/jade-balanced-20261109-03-b92f378-target",
+      "xml_runtime_properties": {
+        "os.name": [
+          "Windows 11"
+        ],
+        "sun.java.command": [
+          "org.codehaus.plexus.classworlds.launcher.Launcher --batch-mode --no-transfer-progress test -DfailIfNoTests=true -Dsurefire.failIfNoSpecifiedTests=true -Dtest=de.neuland.jade4j.compiler.CompilerTest,de.neuland.jade4j.compiler.CompilerIndentationErrorTest,de.neuland.jade4j.compiler.CompilerTagErrorTest,de.neuland.jade4j.exceptions.JadeExceptionTest,de.neuland.jade4j.model.JadeModelTest,de.neuland.jade4j.parser.AssignmentParserTest,de.neuland.jade4j.parser.ComplexIndentOutdentParserTest,de.neuland.jade4j.parser.DoctypeParserTest,de.neuland.jade4j.parser.FileNameBuilderTest,de.neuland.jade4j.parser.IncludeParserTest,de.neuland.jade4j.parser.JadeParserTest,de.neuland.jade4j.parser.LargeBodyTextParserTest,de.neuland.jade4j.parser.PathHelperTest,de.neuland.jade4j.parser.expression.BooleanUtilTest,de.neuland.jade4j.parser.node.TagNodeTest,de.neuland.jade4j.template.JadeConfigurationTest,de.neuland.jade4j.template.JadeRunFullTemplateTest,de.neuland.jade4j.util.ArgumentSplitterTest,de.neuland.jade4j.util.CharacterParserTest,de.neuland.jade4j.util.JadeEscapeTest -DforkCount=0"
+        ],
+        "file.encoding": [
+          "Cp1252"
+        ],
+        "java.vm.name": [
+          "OpenJDK 64-Bit Server VM"
+        ],
+        "java.version": [
+          "1.8.0_504"
+        ]
+      },
+      "methods": [
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerIndentationErrorTest",
+          "name": "testTagsWithErrors",
+          "status": "no_failure_reported",
+          "duration_seconds": 1.123
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTagErrorTest",
+          "name": "testTagsWithErrors",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "whileTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.047
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "complexIndentOutdentFile",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.028
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinWithCommaSinglearg",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.02
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "blockExpansionShorthand",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.012
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinWithCommaMorearg",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.024
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "expressionException",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.029
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "blockExpansion",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.01
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "expressionWrongMethodCall",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.01
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "extendsLayoutWithInclude",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.024
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinMultipleBlocksCase",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.021
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "escape",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.032
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "variable",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.033
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "eachElse",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.044
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "locals",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.018
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "shouldThrowGoodExceptions",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "reportedIssue90",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.058
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "beanPropertyCondition",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.031
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "oneTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "filterPlain",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "nestedTags",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.027
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "condition",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.022
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixin_with_conditional",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.014
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinWithComplexParameter",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.041
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinBlocks",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.21
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "largeBodyTextWithPipes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinDefaultBlockNested",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "conditionTypes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.023
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinExtend",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.032
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "scriptTemplate",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.01
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinAttrs",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.058
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinMerge",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.028
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "cssClassAndId",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.011
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinNested",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.032
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "inlineTextAndContent",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.042
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinDefaultBlock",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.015
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "xml",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.02
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "each",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "attribute",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.094
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "filterMarkdown",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.191
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinMultipleBlocks",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "include1",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.018
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "include2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.029
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixin",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.048
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "scope",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "conditionalComment",
+          "status": "skipped",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinVariableAttribute",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.044
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinMultipleBlocksIf",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.017
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "fuzzyBooleanCondition",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.018
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "scriptTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "whitespace",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "notTerseDoctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.015
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "indentTabs",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.021
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "caseTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.012
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "interpolation",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.022
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "extendsLayout",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.02
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "selfClosingTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "minusMinusPlusPlusMatching",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.055
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "comment",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.011
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "assignment",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.031
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "prettyPrint",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.007
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinExtendInclude",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.025
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "tagWithAttributes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.046
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "blockQuote",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.011
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "expressionLenientVariableEvaluation",
+          "status": "skipped",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "includeNonJade",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.036
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "blockquotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.009
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "terseDoctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "doctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "complexCondition",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.031
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "tagWithText",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.056
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "shouldThrowGoodExceptions2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.exceptions.JadeExceptionTest",
+          "name": "test",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.217
+        },
+        {
+          "classname": "de.neuland.jade4j.exceptions.JadeExceptionTest",
+          "name": "testMessage",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "de.neuland.jade4j.model.JadeModelTest",
+          "name": "scope",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.model.JadeModelTest",
+          "name": "defaults",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.AssignmentParserTest",
+          "name": "shouldReturnTagsWithTexts",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.006
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.ComplexIndentOutdentParserTest",
+          "name": "shouldReturnABlockWithTokens2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.04
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.DoctypeParserTest",
+          "name": "shouldReturnDoctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.004
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+          "name": "convert",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.FileNameBuilderTest",
+          "name": "testIncludeFileName",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.IncludeParserTest",
+          "name": "testPug",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.014
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.IncludeParserTest",
+          "name": "testJade",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.JadeParserTest",
+          "name": "shouldReturnABlockWithTokens",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.JadeParserTest",
+          "name": "shouldReturnABlockWithTokens2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.01
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.LargeBodyTextParserTest",
+          "name": "test",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.004
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsNotSelfClosingIfNotSelfClosingtag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.006
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsNotTerseIfTempalteSettingIsNotTerse",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsNotSelfClosingIfXmlDoctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsNotSelfclosingIfTheTagIsNotSelfclosing",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsSelfClosing",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsTerse",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.PathHelperTest",
+          "name": "shouldResolvePath",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.PathHelperTest",
+          "name": "shouldResolvePath2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.PathHelperTest",
+          "name": "shouldResolvePath3",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.PathHelperTest",
+          "name": "shouldResolvePathWindows",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testExceptionOnUnknowwTemplate",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.046
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testConfigurationWithNonExistingBasePath",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testGetTemplateWithBasepath",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testCache",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.014
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testGetTemplate",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testRootNode",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testPrettyPrint",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeRunFullTemplateTest",
+          "name": "testFullRun",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.011
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeRunFullTemplateTest",
+          "name": "testEachLoopWithIterableMap",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.025
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeBlocksInCurlyBraces",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "testSplit",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeDoubleQuotedParameterWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeSingleQuotedParametersWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeNumberOfParametersWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testFindsContentsOfBracketedExpressions",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testWorksOutHowMuchDepthChanges",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testFindsCodeUpToACustomDelimiter",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testFindsContentsOfBracketedExpressionsWithSpecifiedBracket",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testRegressionsNr1ParsesRegularExpressions",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testRegressionNr6ParsesBlockComments",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.JadeEscapeTest",
+          "name": "testEscape",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.007
+        }
+      ]
+    },
+    {
+      "run_id": "littleproxy-balanced-20261109-04-27dc4f4",
+      "head_sha": "27dc4f448a5afa53656f8445edc7efe1f71e9e14",
+      "first_parent": "904aea3f7a9841b9c35f335cee6495686b7e2689",
+      "counts": {
+        "class_observations": 5,
+        "method_executions": 13,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "maven_exit_code": 0,
+      "actual_reported_class_order": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyUtilsTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.StopProxyTest"
+      ],
+      "prior_observations_per_class": 3,
+      "decision_sha256": "68a42a12e086bd01be00e0267b092cab754550b522791f2580a1e4ebc69581ce",
+      "history_features_recomputed_from_prior_xml": true,
+      "surefire_fork_count": null,
+      "project": "adamfisk@LittleProxy",
+      "target_archive": "data/processed/expansion/2026-11-09-balanced/build-output-archives/littleproxy-balanced-20261109-04-27dc4f4-target",
+      "xml_runtime_properties": {
+        "java.vm.name": [
+          "OpenJDK 64-Bit Server VM"
+        ],
+        "os.name": [
+          "Windows 11"
+        ],
+        "file.encoding": [
+          "Cp1252"
+        ],
+        "sun.java.command": [
+          "org.codehaus.plexus.classworlds.launcher.Launcher --batch-mode --no-transfer-progress test -DfailIfNoTests=true -Dsurefire.failIfNoSpecifiedTests=true -Dtest=org.littleshoot.proxy.impl.ProxyUtilsTest,org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest,org.littleshoot.proxy.DirectRequestTest,org.littleshoot.proxy.ProxyHeadersTest,org.littleshoot.proxy.StopProxyTest"
+        ],
+        "java.version": [
+          "1.8.0_504"
+        ]
+      },
+      "methods": [
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+          "status": "no_failure_reported",
+          "duration_seconds": 3.706
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAnswerFromFilterShouldBeServed",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.106
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testHttpsShouldCancelConnection",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.296
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "name": "testParseAddresses",
+          "status": "no_failure_reported",
+          "duration_seconds": 1.657
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testSplitCommaSeparatedHeaderValues",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testIsResponseSelfTerminating",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.001
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testAddNewViaHeaderToExistingViaHeader",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.004
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testParseHostAndPort",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.001
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testAddNewViaHeader",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testCommaSeparatedHeaderValues",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+          "name": "testProxyRemovesConnectionHeadersFromServer",
+          "status": "no_failure_reported",
+          "duration_seconds": 2.044
+        },
+        {
+          "classname": "org.littleshoot.proxy.StopProxyTest",
+          "name": "testAbort",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.046
+        },
+        {
+          "classname": "org.littleshoot.proxy.StopProxyTest",
+          "name": "testStop",
+          "status": "no_failure_reported",
+          "duration_seconds": 2.336
+        }
+      ]
+    },
+    {
+      "run_id": "jade-balanced-20261109-04-5a7f2c7",
+      "head_sha": "5a7f2c7f666c218b5d1439fe492c30fbde72917e",
+      "first_parent": "b92f37817be3f6fab43be71ed9d492dfe56c5076",
+      "counts": {
+        "class_observations": 20,
+        "method_executions": 118,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 2
+      },
+      "maven_exit_code": 0,
+      "actual_reported_class_order": [
+        "de.neuland.jade4j.compiler.CompilerIndentationErrorTest",
+        "de.neuland.jade4j.compiler.CompilerTagErrorTest",
+        "de.neuland.jade4j.compiler.CompilerTest",
+        "de.neuland.jade4j.exceptions.JadeExceptionTest",
+        "de.neuland.jade4j.model.JadeModelTest",
+        "de.neuland.jade4j.parser.AssignmentParserTest",
+        "de.neuland.jade4j.parser.ComplexIndentOutdentParserTest",
+        "de.neuland.jade4j.parser.DoctypeParserTest",
+        "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+        "de.neuland.jade4j.parser.FileNameBuilderTest",
+        "de.neuland.jade4j.parser.IncludeParserTest",
+        "de.neuland.jade4j.parser.JadeParserTest",
+        "de.neuland.jade4j.parser.LargeBodyTextParserTest",
+        "de.neuland.jade4j.parser.node.TagNodeTest",
+        "de.neuland.jade4j.parser.PathHelperTest",
+        "de.neuland.jade4j.template.JadeConfigurationTest",
+        "de.neuland.jade4j.template.JadeRunFullTemplateTest",
+        "de.neuland.jade4j.util.ArgumentSplitterTest",
+        "de.neuland.jade4j.util.CharacterParserTest",
+        "de.neuland.jade4j.util.JadeEscapeTest"
+      ],
+      "prior_observations_per_class": 3,
+      "decision_sha256": "77478bb15ce76efa68a561a4d28059b74677de6358e77d70f3e19cc37f3452ed",
+      "history_features_recomputed_from_prior_xml": true,
+      "surefire_fork_count": 0,
+      "project": "neuland@jade4j",
+      "target_archive": "data/processed/expansion/2026-11-09-balanced/build-output-archives/jade-balanced-20261109-04-5a7f2c7-target",
+      "xml_runtime_properties": {
+        "os.name": [
+          "Windows 11"
+        ],
+        "sun.java.command": [
+          "org.codehaus.plexus.classworlds.launcher.Launcher --batch-mode --no-transfer-progress test -DfailIfNoTests=true -Dsurefire.failIfNoSpecifiedTests=true -Dtest=de.neuland.jade4j.compiler.CompilerTest,de.neuland.jade4j.compiler.CompilerIndentationErrorTest,de.neuland.jade4j.compiler.CompilerTagErrorTest,de.neuland.jade4j.exceptions.JadeExceptionTest,de.neuland.jade4j.model.JadeModelTest,de.neuland.jade4j.parser.AssignmentParserTest,de.neuland.jade4j.parser.ComplexIndentOutdentParserTest,de.neuland.jade4j.parser.DoctypeParserTest,de.neuland.jade4j.parser.FileNameBuilderTest,de.neuland.jade4j.parser.IncludeParserTest,de.neuland.jade4j.parser.JadeParserTest,de.neuland.jade4j.parser.LargeBodyTextParserTest,de.neuland.jade4j.parser.PathHelperTest,de.neuland.jade4j.parser.expression.BooleanUtilTest,de.neuland.jade4j.parser.node.TagNodeTest,de.neuland.jade4j.template.JadeConfigurationTest,de.neuland.jade4j.template.JadeRunFullTemplateTest,de.neuland.jade4j.util.ArgumentSplitterTest,de.neuland.jade4j.util.CharacterParserTest,de.neuland.jade4j.util.JadeEscapeTest -DforkCount=0"
+        ],
+        "file.encoding": [
+          "Cp1252"
+        ],
+        "java.vm.name": [
+          "OpenJDK 64-Bit Server VM"
+        ],
+        "java.version": [
+          "1.8.0_504"
+        ]
+      },
+      "methods": [
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerIndentationErrorTest",
+          "name": "testTagsWithErrors",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.97
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTagErrorTest",
+          "name": "testTagsWithErrors",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.012
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "whileTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.038
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "complexIndentOutdentFile",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.024
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinWithCommaSinglearg",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.011
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "blockExpansionShorthand",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.021
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinWithCommaMorearg",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.014
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "expressionException",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.028
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "blockExpansion",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.004
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "expressionWrongMethodCall",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.012
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "extendsLayoutWithInclude",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.014
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinMultipleBlocksCase",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.025
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "escape",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.037
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "variable",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.025
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "eachElse",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.033
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "locals",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "shouldThrowGoodExceptions",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.015
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "reportedIssue90",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.054
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "beanPropertyCondition",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.022
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "oneTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.01
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "filterPlain",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.007
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "nestedTags",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.027
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "condition",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.014
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixin_with_conditional",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.012
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinWithComplexParameter",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.022
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinBlocks",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.026
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "largeBodyTextWithPipes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.011
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinDefaultBlockNested",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.013
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "conditionTypes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.014
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinExtend",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.021
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "scriptTemplate",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.015
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinAttrs",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.147
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinMerge",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.026
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "cssClassAndId",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.013
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinNested",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.01
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "inlineTextAndContent",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.024
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinDefaultBlock",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.014
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "xml",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.014
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "each",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.023
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "attribute",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.056
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "filterMarkdown",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.141
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinMultipleBlocks",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "include1",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.014
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "include2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.028
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixin",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.042
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "scope",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.019
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "conditionalComment",
+          "status": "skipped",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinVariableAttribute",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinMultipleBlocksIf",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.019
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "fuzzyBooleanCondition",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.017
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "scriptTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "whitespace",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.015
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "notTerseDoctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.013
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "indentTabs",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "caseTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.012
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "interpolation",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.012
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "extendsLayout",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.025
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "selfClosingTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.015
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "minusMinusPlusPlusMatching",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.026
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "comment",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.011
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "assignment",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.031
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "prettyPrint",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.009
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinExtendInclude",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.01
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "tagWithAttributes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.039
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "blockQuote",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.011
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "expressionLenientVariableEvaluation",
+          "status": "skipped",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "includeNonJade",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.037
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "blockquotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "terseDoctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "doctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.01
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "complexCondition",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.032
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "tagWithText",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.045
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "shouldThrowGoodExceptions2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.001
+        },
+        {
+          "classname": "de.neuland.jade4j.exceptions.JadeExceptionTest",
+          "name": "test",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.216
+        },
+        {
+          "classname": "de.neuland.jade4j.exceptions.JadeExceptionTest",
+          "name": "testMessage",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.001
+        },
+        {
+          "classname": "de.neuland.jade4j.model.JadeModelTest",
+          "name": "scope",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.model.JadeModelTest",
+          "name": "defaults",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.AssignmentParserTest",
+          "name": "shouldReturnTagsWithTexts",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.006
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.ComplexIndentOutdentParserTest",
+          "name": "shouldReturnABlockWithTokens2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.025
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.DoctypeParserTest",
+          "name": "shouldReturnDoctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.01
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+          "name": "convert",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.FileNameBuilderTest",
+          "name": "testIncludeFileName",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.IncludeParserTest",
+          "name": "testPug",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.01
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.IncludeParserTest",
+          "name": "testJade",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.JadeParserTest",
+          "name": "shouldReturnABlockWithTokens",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.003
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.JadeParserTest",
+          "name": "shouldReturnABlockWithTokens2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.011
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.LargeBodyTextParserTest",
+          "name": "test",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsNotSelfClosingIfNotSelfClosingtag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsNotTerseIfTempalteSettingIsNotTerse",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsNotSelfClosingIfXmlDoctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsNotSelfclosingIfTheTagIsNotSelfclosing",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsSelfClosing",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsTerse",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.PathHelperTest",
+          "name": "shouldResolvePath",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.PathHelperTest",
+          "name": "shouldResolvePath2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.PathHelperTest",
+          "name": "shouldResolvePath3",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.PathHelperTest",
+          "name": "shouldResolvePathWindows",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testExceptionOnUnknowwTemplate",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.032
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testConfigurationWithNonExistingBasePath",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.004
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testGetTemplateWithBasepath",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.001
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testCache",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testGetTemplate",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testRootNode",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testPrettyPrint",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeRunFullTemplateTest",
+          "name": "testFullRun",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.006
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeRunFullTemplateTest",
+          "name": "testEachLoopWithIterableMap",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.024
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeBlocksInCurlyBraces",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "testSplit",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeDoubleQuotedParameterWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeSingleQuotedParametersWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeNumberOfParametersWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testFindsContentsOfBracketedExpressions",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testWorksOutHowMuchDepthChanges",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testFindsCodeUpToACustomDelimiter",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testFindsContentsOfBracketedExpressionsWithSpecifiedBracket",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testRegressionsNr1ParsesRegularExpressions",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testRegressionNr6ParsesBlockComments",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.JadeEscapeTest",
+          "name": "testEscape",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.003
+        }
+      ]
+    },
+    {
+      "run_id": "littleproxy-balanced-20261109-05-b92ed54",
+      "head_sha": "b92ed54a99cc18125cf074d803aac511ba9216c9",
+      "first_parent": "27dc4f448a5afa53656f8445edc7efe1f71e9e14",
+      "counts": {
+        "class_observations": 5,
+        "method_executions": 13,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "maven_exit_code": 0,
+      "actual_reported_class_order": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyUtilsTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.StopProxyTest"
+      ],
+      "prior_observations_per_class": 4,
+      "decision_sha256": "fbf47ea6cb41ac30c49e03837de126bbdfe954b4e19399739713ee1c6cd7c871",
+      "history_features_recomputed_from_prior_xml": true,
+      "surefire_fork_count": null,
+      "project": "adamfisk@LittleProxy",
+      "target_archive": "data/processed/expansion/2026-11-09-balanced/build-output-archives/littleproxy-balanced-20261109-05-b92ed54-target",
+      "xml_runtime_properties": {
+        "java.vm.name": [
+          "OpenJDK 64-Bit Server VM"
+        ],
+        "os.name": [
+          "Windows 11"
+        ],
+        "file.encoding": [
+          "Cp1252"
+        ],
+        "sun.java.command": [
+          "org.codehaus.plexus.classworlds.launcher.Launcher --batch-mode --no-transfer-progress test -DfailIfNoTests=true -Dsurefire.failIfNoSpecifiedTests=true -Dtest=org.littleshoot.proxy.impl.ProxyUtilsTest,org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest,org.littleshoot.proxy.DirectRequestTest,org.littleshoot.proxy.ProxyHeadersTest,org.littleshoot.proxy.StopProxyTest"
+        ],
+        "java.version": [
+          "1.8.0_504"
+        ]
+      },
+      "methods": [
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+          "status": "no_failure_reported",
+          "duration_seconds": 3.932
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAnswerFromFilterShouldBeServed",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.077
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testHttpsShouldCancelConnection",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.281
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "name": "testParseAddresses",
+          "status": "no_failure_reported",
+          "duration_seconds": 1.617
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testSplitCommaSeparatedHeaderValues",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testIsResponseSelfTerminating",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testAddNewViaHeaderToExistingViaHeader",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testParseHostAndPort",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testAddNewViaHeader",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testCommaSeparatedHeaderValues",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+          "name": "testProxyRemovesConnectionHeadersFromServer",
+          "status": "no_failure_reported",
+          "duration_seconds": 1.859
+        },
+        {
+          "classname": "org.littleshoot.proxy.StopProxyTest",
+          "name": "testAbort",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.05
+        },
+        {
+          "classname": "org.littleshoot.proxy.StopProxyTest",
+          "name": "testStop",
+          "status": "no_failure_reported",
+          "duration_seconds": 2.299
+        }
+      ]
+    },
+    {
+      "run_id": "jade-balanced-20261109-05-ea6ef5b",
+      "head_sha": "ea6ef5b047fe29241d57e810424d8150b67c115d",
+      "first_parent": "5a7f2c7f666c218b5d1439fe492c30fbde72917e",
+      "counts": {
+        "class_observations": 20,
+        "method_executions": 118,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 2
+      },
+      "maven_exit_code": 0,
+      "actual_reported_class_order": [
+        "de.neuland.jade4j.compiler.CompilerIndentationErrorTest",
+        "de.neuland.jade4j.compiler.CompilerTagErrorTest",
+        "de.neuland.jade4j.compiler.CompilerTest",
+        "de.neuland.jade4j.exceptions.JadeExceptionTest",
+        "de.neuland.jade4j.model.JadeModelTest",
+        "de.neuland.jade4j.parser.AssignmentParserTest",
+        "de.neuland.jade4j.parser.ComplexIndentOutdentParserTest",
+        "de.neuland.jade4j.parser.DoctypeParserTest",
+        "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+        "de.neuland.jade4j.parser.FileNameBuilderTest",
+        "de.neuland.jade4j.parser.IncludeParserTest",
+        "de.neuland.jade4j.parser.JadeParserTest",
+        "de.neuland.jade4j.parser.LargeBodyTextParserTest",
+        "de.neuland.jade4j.parser.node.TagNodeTest",
+        "de.neuland.jade4j.parser.PathHelperTest",
+        "de.neuland.jade4j.template.JadeConfigurationTest",
+        "de.neuland.jade4j.template.JadeRunFullTemplateTest",
+        "de.neuland.jade4j.util.ArgumentSplitterTest",
+        "de.neuland.jade4j.util.CharacterParserTest",
+        "de.neuland.jade4j.util.JadeEscapeTest"
+      ],
+      "prior_observations_per_class": 4,
+      "decision_sha256": "91e16e0f87a42a375403137fc6e014b62185b8ebaa8ddc7fe8eab93272ddac64",
+      "history_features_recomputed_from_prior_xml": true,
+      "surefire_fork_count": 0,
+      "project": "neuland@jade4j",
+      "target_archive": "data/processed/expansion/2026-11-09-balanced/build-output-archives/jade-balanced-20261109-05-ea6ef5b-target",
+      "xml_runtime_properties": {
+        "os.name": [
+          "Windows 11"
+        ],
+        "sun.java.command": [
+          "org.codehaus.plexus.classworlds.launcher.Launcher --batch-mode --no-transfer-progress test -DfailIfNoTests=true -Dsurefire.failIfNoSpecifiedTests=true -Dtest=de.neuland.jade4j.compiler.CompilerTest,de.neuland.jade4j.compiler.CompilerIndentationErrorTest,de.neuland.jade4j.compiler.CompilerTagErrorTest,de.neuland.jade4j.exceptions.JadeExceptionTest,de.neuland.jade4j.model.JadeModelTest,de.neuland.jade4j.parser.AssignmentParserTest,de.neuland.jade4j.parser.ComplexIndentOutdentParserTest,de.neuland.jade4j.parser.DoctypeParserTest,de.neuland.jade4j.parser.FileNameBuilderTest,de.neuland.jade4j.parser.IncludeParserTest,de.neuland.jade4j.parser.JadeParserTest,de.neuland.jade4j.parser.LargeBodyTextParserTest,de.neuland.jade4j.parser.PathHelperTest,de.neuland.jade4j.parser.expression.BooleanUtilTest,de.neuland.jade4j.parser.node.TagNodeTest,de.neuland.jade4j.template.JadeConfigurationTest,de.neuland.jade4j.template.JadeRunFullTemplateTest,de.neuland.jade4j.util.ArgumentSplitterTest,de.neuland.jade4j.util.CharacterParserTest,de.neuland.jade4j.util.JadeEscapeTest -DforkCount=0"
+        ],
+        "file.encoding": [
+          "Cp1252"
+        ],
+        "java.vm.name": [
+          "OpenJDK 64-Bit Server VM"
+        ],
+        "java.version": [
+          "1.8.0_504"
+        ]
+      },
+      "methods": [
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerIndentationErrorTest",
+          "name": "testTagsWithErrors",
+          "status": "no_failure_reported",
+          "duration_seconds": 1.199
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTagErrorTest",
+          "name": "testTagsWithErrors",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "whileTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.035
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "complexIndentOutdentFile",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.023
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinWithCommaSinglearg",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.018
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "blockExpansionShorthand",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.013
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinWithCommaMorearg",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.022
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "expressionException",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.064
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "blockExpansion",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.01
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "expressionWrongMethodCall",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.006
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "extendsLayoutWithInclude",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.022
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinMultipleBlocksCase",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.022
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "escape",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.041
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "variable",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.039
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "eachElse",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.038
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "locals",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.022
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "shouldThrowGoodExceptions",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "reportedIssue90",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.058
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "beanPropertyCondition",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.038
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "oneTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.011
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "filterPlain",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.007
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "nestedTags",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.039
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "condition",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.018
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixin_with_conditional",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.013
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinWithComplexParameter",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.2
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinBlocks",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.034
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "largeBodyTextWithPipes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.003
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinDefaultBlockNested",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.025
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "conditionTypes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.044
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinExtend",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.02
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "scriptTemplate",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.013
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinAttrs",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.056
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinMerge",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.027
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "cssClassAndId",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinNested",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.013
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "inlineTextAndContent",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.03
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinDefaultBlock",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "xml",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.018
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "each",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.03
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "attribute",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.082
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "filterMarkdown",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.203
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinMultipleBlocks",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.013
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "include1",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.014
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "include2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.021
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixin",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.051
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "scope",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.028
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "conditionalComment",
+          "status": "skipped",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinVariableAttribute",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.037
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinMultipleBlocksIf",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.014
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "fuzzyBooleanCondition",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.027
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "scriptTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.014
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "whitespace",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.012
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "notTerseDoctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.012
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "indentTabs",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.015
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "caseTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.01
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "interpolation",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.025
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "extendsLayout",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.023
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "selfClosingTag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.015
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "minusMinusPlusPlusMatching",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.041
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "comment",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.007
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "assignment",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.031
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "prettyPrint",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.011
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "mixinExtendInclude",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.02
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "tagWithAttributes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.048
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "blockQuote",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.012
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "expressionLenientVariableEvaluation",
+          "status": "skipped",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "includeNonJade",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.033
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "blockquotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "terseDoctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.017
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "doctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.02
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "complexCondition",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.027
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "tagWithText",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.048
+        },
+        {
+          "classname": "de.neuland.jade4j.compiler.CompilerTest",
+          "name": "shouldThrowGoodExceptions2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.01
+        },
+        {
+          "classname": "de.neuland.jade4j.exceptions.JadeExceptionTest",
+          "name": "test",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.23
+        },
+        {
+          "classname": "de.neuland.jade4j.exceptions.JadeExceptionTest",
+          "name": "testMessage",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.model.JadeModelTest",
+          "name": "scope",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.model.JadeModelTest",
+          "name": "defaults",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.001
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.AssignmentParserTest",
+          "name": "shouldReturnTagsWithTexts",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.009
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.ComplexIndentOutdentParserTest",
+          "name": "shouldReturnABlockWithTokens2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.035
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.DoctypeParserTest",
+          "name": "shouldReturnDoctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.011
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+          "name": "convert",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.FileNameBuilderTest",
+          "name": "testIncludeFileName",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.IncludeParserTest",
+          "name": "testPug",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.006
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.IncludeParserTest",
+          "name": "testJade",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.011
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.JadeParserTest",
+          "name": "shouldReturnABlockWithTokens",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.027
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.JadeParserTest",
+          "name": "shouldReturnABlockWithTokens2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.02
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.LargeBodyTextParserTest",
+          "name": "test",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.008
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsNotSelfClosingIfNotSelfClosingtag",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.013
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsNotTerseIfTempalteSettingIsNotTerse",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsNotSelfClosingIfXmlDoctype",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsNotSelfclosingIfTheTagIsNotSelfclosing",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsSelfClosing",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.node.TagNodeTest",
+          "name": "testThatTagNodeIsTerse",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.PathHelperTest",
+          "name": "shouldResolvePath",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.PathHelperTest",
+          "name": "shouldResolvePath2",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.PathHelperTest",
+          "name": "shouldResolvePath3",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.PathHelperTest",
+          "name": "shouldResolvePathWindows",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testExceptionOnUnknowwTemplate",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.044
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testConfigurationWithNonExistingBasePath",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testGetTemplateWithBasepath",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testCache",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testGetTemplate",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testRootNode",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeConfigurationTest",
+          "name": "testPrettyPrint",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeRunFullTemplateTest",
+          "name": "testFullRun",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        },
+        {
+          "classname": "de.neuland.jade4j.template.JadeRunFullTemplateTest",
+          "name": "testEachLoopWithIterableMap",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.032
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeBlocksInCurlyBraces",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "testSplit",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeDoubleQuotedParameterWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeSingleQuotedParametersWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeNumberOfParametersWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.012
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testFindsContentsOfBracketedExpressions",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testWorksOutHowMuchDepthChanges",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testFindsCodeUpToACustomDelimiter",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testFindsContentsOfBracketedExpressionsWithSpecifiedBracket",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testRegressionsNr1ParsesRegularExpressions",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.CharacterParserTest",
+          "name": "testRegressionNr6ParsesBlockComments",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.JadeEscapeTest",
+          "name": "testEscape",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        }
+      ]
+    }
+  ],
+  "new_batch_counts": {
+    "class_observations": 125,
+    "method_executions": 655,
+    "failures": 2,
+    "errors": 2,
+    "skipped": 10,
+    "runs": 10
+  },
+  "main_counts": {
+    "runs": 26,
+    "reports": 262,
+    "class_observations": 262,
+    "method_executions": 1362,
+    "failures": 3,
+    "errors": 7,
+    "skipped": 20,
+    "decisions": 23
+  },
+  "per_project_counts": {
+    "adamfisk@LittleProxy": {
+      "class_observations": 25,
+      "method_executions": 65,
+      "failures": 0,
+      "errors": 2,
+      "skipped": 0
+    },
+    "neuland@jade4j": {
+      "class_observations": 100,
+      "method_executions": 590,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 10
+    }
+  },
+  "all_ten_targets_archived_and_xml_matched": true,
+  "ordinary_history_counts_by_project": {
+    "adamfisk@LittleProxy": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "neuland@jade4j": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "previous_snapshot_and_split_unchanged": true,
+  "comparison_metrics_recomputed_independently": true,
+  "qualification_labels_and_cross_clone_commit_groups_verified": true,
+  "qualification_counts": {
+    "runs": 26,
+    "class_rows": 265,
+    "projects": 2,
+    "project_commit_groups": 21,
+    "eligible_class_rows": 254,
+    "eligible_commit_groups": 18,
+    "observed_failure_groups": 7
+  },
+  "new_split_present_at_verification": true,
+  "new_split_independently_reconstructed": true,
+  "new_split_sha256": "657564601f6dff1f5ca6966142cd9493fdf64628b17faee2761bfe4072030f7b",
+  "new_split_component_count": 14,
+  "new_split_allocation": {
+    "train": 8,
+    "validation": 2,
+    "test": 4
+  },
+  "new_split_support": {
+    "train": {
+      "rows": 179,
+      "groups": 12,
+      "runs": 15,
+      "components": 8,
+      "positive_rows": 7,
+      "negative_rows": 172,
+      "positive_groups": 7,
+      "projects": [
+        "adamfisk@LittleProxy",
+        "neuland@jade4j"
+      ]
+    },
+    "validation": {
+      "rows": 25,
+      "groups": 2,
+      "runs": 2,
+      "components": 2,
+      "positive_rows": 0,
+      "negative_rows": 25,
+      "positive_groups": 0,
+      "projects": [
+        "adamfisk@LittleProxy",
+        "neuland@jade4j"
+      ]
+    },
+    "test": {
+      "rows": 50,
+      "groups": 4,
+      "runs": 4,
+      "components": 4,
+      "positive_rows": 0,
+      "negative_rows": 50,
+      "positive_groups": 0,
+      "projects": [
+        "adamfisk@LittleProxy",
+        "neuland@jade4j"
+      ]
+    }
+  },
+  "limits": [
+    "Actual reported Running order is verified but the five recorded alternative orders remain simulations.",
+    "Annotation totals were not substituted for XML methods, nor ignored methods counted as executed bodies.",
+    "Histories are scoped separately to each new project/repository; no cross-project, old-clone or diagnostic history was imported.",
+    "No-report attempts have no class outcome label; failures with complete XML remain visible.",
+    "Frozen change-score fields are checked by hashes and order reconstruction, not a second source dependency analysis.",
+    "No model, training partition, fault-distinct APFD or CI wall-clock gain is validated."
+  ],
+  "training_ready": false
+}

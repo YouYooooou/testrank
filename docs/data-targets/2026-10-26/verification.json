@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "capture_completed_at": "2026-10-26T17:07:10.586802+00:00",
+  "baseline_capture_completed_at": "2026-10-24T18:07:30.049848+00:00",
+  "new_database_sha256": "90a79381173609f13cf177434534427f413d493a5d4510e3288d4f293885095b",
+  "previous_database_sha256": "ced2f3e0be422ff200ce16f2e8c74f112bcded24585c2bfeed2091be1981bdf7",
+  "normalized_database_sha256": "9302e4e17c9f65e198ddaee5032dfa41955750c41619684624e312b50bbc1ab4",
+  "checks": {
+    "all_totals_and_project_counts_match_previous_capture": true,
+    "normalized_source_and_previous_target_database_unchanged": true,
+    "all_class_groups_match_except_new_capture_time_and_internal_ids": true,
+    "every_job_context_and_every_reason_match_previous_capture": true,
+    "every_label_independently_recomputed_from_normalized_counts": true,
+    "all_15799_observations_have_one_correct_source_link": true,
+    "integrity_and_foreign_keys_valid_for_all_three_databases": true,
+    "every_lineage_link_matches_previous_capture": true,
+    "real_historical_query_returns_no_unproven_results": true,
+    "raw_csv_hash_still_matches_original_provenance": true
+  },
+  "checked_class_groups": 15772,
+  "checked_observations": 15799,
+  "future_seed_candidates": 10211,
+  "historical_candidates": 0,
+  "historical_query_example": {
+    "project": "adamfisk@LittleProxy",
+    "job_id": "150456526"
+  },
+  "training_enabled": false,
+  "method": "Read-only SQLite transactions; exhaustive key/content comparisons; labels recomputed from counts; source records and SHA-256 verified. New capture is not backdated."
+}

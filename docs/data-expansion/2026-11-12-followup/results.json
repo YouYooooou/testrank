@@ -1,0 +1,195 @@
+{
+  "generated_at_utc": "2026-11-12T14:54:09.766919+00:00",
+  "protocol_sha256": "8b530db83892c03ba5066618d8562c5a0551b6dfa2f551547fa78411b9727d3b",
+  "snapshot_sha256": "a30404b5d7081c3ba48b0fde3ec8383943491478b6bdde042de37be9fff7147a",
+  "qualification_counts": {
+    "runs": 30,
+    "class_rows": 275,
+    "projects": 2,
+    "project_commit_groups": 25,
+    "eligible_class_rows": 258,
+    "eligible_commit_groups": 20,
+    "observed_failure_groups": 8
+  },
+  "capture_count": 4,
+  "complete_populations": 2,
+  "captures_with_detection_metrics": 1,
+  "runs": [
+    {
+      "run_id": "LittleProxy-followup-20261112-01-7062538",
+      "project": "adamfisk@LittleProxy",
+      "head": "70625387d556caf85a437fa59888f5fade14fc75",
+      "selection": "Active test for removal of sdch from a list of encodings. A literal replacement can leave the leading comma in the first combined header case.",
+      "capture_status": "collected",
+      "maven_exit": 1,
+      "evaluation_status": "evaluated",
+      "coverage": {
+        "missing": [],
+        "unexpected": [],
+        "repeated": [],
+        "all_skipped": []
+      },
+      "reason": null,
+      "reports": 2,
+      "counts": {
+        "observations": 2,
+        "reported_cases": 8,
+        "skipped": 0,
+        "failures": 1,
+        "errors": 0
+      },
+      "issues": [
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "name": "testRemoveSdchEncoding",
+          "status": "failure",
+          "duration_seconds": 0.027,
+          "xml": "data/processed/prospective.sqlite.reports/LittleProxy-followup-20261112-01-7062538/0001-5de275ab20c877572fc412872e6948deb31228abbc25f71cfceb0335260177c5.xml"
+        }
+      ],
+      "candidate_classes": 2,
+      "recall_budget": 1,
+      "orders": {
+        "changed_name_proximity_first": {
+          "rank": 1,
+          "rank_fraction": 0.5,
+          "recall_at_budget": 1.0
+        },
+        "history_failure_first": {
+          "rank": 2,
+          "rank_fraction": 1.0,
+          "recall_at_budget": 0.0
+        },
+        "random_seeded": {
+          "rank": 1,
+          "rank_fraction": 0.5,
+          "recall_at_budget": 1.0
+        },
+        "selector_declared": {
+          "rank": 2,
+          "rank_fraction": 1.0,
+          "recall_at_budget": 0.0
+        },
+        "short_history_duration_first": {
+          "rank": 2,
+          "rank_fraction": 1.0,
+          "recall_at_budget": 0.0
+        }
+      },
+      "history_counts": [
+        0
+      ]
+    },
+    {
+      "run_id": "jade4j-followup-20261112-02-24eb359",
+      "project": "neuland@jade4j",
+      "head": "24eb359abfbd9c5bd1281f225583e326d28e6afb",
+      "selection": "Active PathHelperTest.shouldResolvePathWindows expects slashes despite platform-native normalization in commons-io.",
+      "capture_status": "collected",
+      "maven_exit": 1,
+      "evaluation_status": "not_evaluable",
+      "coverage": null,
+      "reason": "run_not_finished_with_reports",
+      "reports": 0,
+      "counts": {
+        "observations": 0,
+        "reported_cases": 0,
+        "skipped": 0,
+        "failures": 0,
+        "errors": 0
+      },
+      "issues": [],
+      "candidate_classes": 3,
+      "recall_budget": 1,
+      "orders": {},
+      "history_counts": [
+        0
+      ]
+    },
+    {
+      "run_id": "LittleProxy-followup-20261112-03-faba98f",
+      "project": "adamfisk@LittleProxy",
+      "head": "faba98f3693c79f9ac4d42c8f717e8c9ea1f24d1",
+      "selection": "Direct child switches to regex replacement and corrects a separate typo in the test data. Same POM and candidate population.",
+      "capture_status": "collected",
+      "maven_exit": 0,
+      "evaluation_status": "evaluated",
+      "coverage": {
+        "missing": [],
+        "unexpected": [],
+        "repeated": [],
+        "all_skipped": []
+      },
+      "reason": null,
+      "reports": 2,
+      "counts": {
+        "observations": 2,
+        "reported_cases": 8,
+        "skipped": 0,
+        "failures": 0,
+        "errors": 0
+      },
+      "issues": [],
+      "candidate_classes": 2,
+      "recall_budget": 1,
+      "orders": {
+        "changed_name_proximity_first": {
+          "rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "history_failure_first": {
+          "rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "random_seeded": {
+          "rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "selector_declared": {
+          "rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "short_history_duration_first": {
+          "rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        }
+      },
+      "history_counts": [
+        1
+      ]
+    },
+    {
+      "run_id": "jade4j-followup-20261112-04-20f39c5",
+      "project": "neuland@jade4j",
+      "head": "20f39c575255aa1a02b7397cabbbab1ebd7c5700",
+      "selection": "Direct child computes the expected separator using the local system. The change only touches PathHelperTest.java.",
+      "capture_status": "collected",
+      "maven_exit": 1,
+      "evaluation_status": "not_evaluable",
+      "coverage": null,
+      "reason": "run_not_finished_with_reports",
+      "reports": 0,
+      "counts": {
+        "observations": 0,
+        "reported_cases": 0,
+        "skipped": 0,
+        "failures": 0,
+        "errors": 0
+      },
+      "issues": [],
+      "candidate_classes": 3,
+      "recall_budget": 1,
+      "orders": {},
+      "history_counts": [
+        0
+      ]
+    }
+  ],
+  "model_trained": false,
+  "orders_applied": false
+}

@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "report_created_at_utc": "2026-10-26T17:10:39Z",
+  "probe_date_utc": "2026-10-26",
+  "request_window_utc": {
+    "first_started_at": "2026-10-26T16:59:03.831858+00:00",
+    "last_completed_at": "2026-10-26T16:59:10.384666+00:00"
+  },
+  "objective": "Seek a verifiable historical CI finish or result-availability source for three LittleProxy builds, using alternatives to the previously tested Travis endpoints.",
+  "evidence_basis": "This report records the six completed GET requests from their captured execution outputs; writing this report did not repeat them.",
+  "local_source": {
+    "database": "data/processed/ci-metadata.sqlite",
+    "access_mode": "SQLite URI mode=ro",
+    "meaning_of_commit_sha": "Original commit recorded by the CI metadata, not a claim that all historical statuses used that same SHA.",
+    "samples": [
+      {
+        "build_id": "1053608",
+        "repository_slug": "adamfisk/LittleProxy",
+        "original_commit_sha": "e8f1b0f7334229a4cbf91131e3757f10bb43ce24",
+        "represented_job_ids": [
+          "1053609"
+        ],
+        "local_started_at": "2012-04-10T01:37:30+00:00",
+        "local_finished_at": null
+      },
+      {
+        "build_id": "11687985",
+        "repository_slug": "adamfisk/LittleProxy",
+        "original_commit_sha": "8d3c9780f5ad4d147451b7f2908f8a68feb7fe80",
+        "represented_job_ids": [
+          "11687986"
+        ],
+        "local_started_at": "2013-09-23T13:10:31+00:00",
+        "local_finished_at": null
+      },
+      {
+        "build_id": "150456525",
+        "repository_slug": "adamfisk/LittleProxy",
+        "original_commit_sha": "6c4e2b4fffccaee5b178d44ec1253ddda3f9ae0e",
+        "represented_job_ids": [
+          "150456526",
+          "150456527",
+          "150456528"
+        ],
+        "local_started_at": "2016-08-07T18:04:04+00:00",
+        "local_finished_at": null
+      }
+    ]
+  },
+  "request_bounds": {
+    "total_get_requests": 6,
+    "github_status_requests": 3,
+    "wayback_availability_requests": 3,
+    "authentication": "none",
+    "max_concurrent_requests": 3,
+    "timeout_seconds_per_socket": 15,
+    "maximum_response_bytes_read": 65537,
+    "response_limit_bytes": 65536,
+    "github_per_page": 10,
+    "pagination_followed": false,
+    "permissions": "require_escalated; authorized and executed because sandbox network unreachability was already observed.",
+    "travis_api_endpoints_retried": false,
+    "existing_reports_modified": false
+  },
+  "requests": [
+    {
+      "kind": "github_commit_statuses",
+      "build_id": "1053608",
+      "url": "https://api.github.com/repos/adamfisk/LittleProxy/commits/e8f1b0f7334229a4cbf91131e3757f10bb43ce24/statuses?per_page=10",
+      "started_at_utc": "2026-10-26T16:59:03.831858+00:00",
+      "http_status": 200,
+      "final_url": "https://api.github.com/repos/adamfisk/LittleProxy/commits/e8f1b0f7334229a4cbf91131e3757f10bb43ce24/statuses?per_page=10",
+      "content_type": "application/json; charset=utf-8",
+      "link": null,
+      "body_bytes_read": 2,
+      "truncated": false,
+      "sha256_bounded_body": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "statuses": [],
+      "completed_at_utc": "2026-10-26T16:59:05.998493+00:00",
+      "request_original_commit_sha": "e8f1b0f7334229a4cbf91131e3757f10bb43ce24",
+      "request_repository_slug_expected": "adamfisk/LittleProxy",
+      "response_summary": "Empty JSON array []; no Link pagination header.",
+      "accepted_ci_finished_at": null,
+      "accepted_status_published_at": null,
+      "accepted_class_results_available_at": null
+    },
+    {
+      "kind": "wayback_availability",
+      "build_id": "1053608",
+      "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fapi.travis-ci.org%2Fbuilds%2F1053608&timestamp=20170208",
+      "started_at_utc": "2026-10-26T16:59:03.837876+00:00",
+      "http_status": 200,
+      "final_url": "https://archive.org/wayback/available?url=https%3A%2F%2Fapi.travis-ci.org%2Fbuilds%2F1053608&timestamp=20170208",
+      "content_type": "application/json",
+      "link": null,
+      "body_bytes_read": 102,
+      "truncated": false,
+      "sha256_bounded_body": "763aa934ff78d9e62c3bd886cd1c8fe60f453c007034fcaaad6334165603bedc",
+      "payload": {
+        "url": "https://api.travis-ci.org/builds/1053608",
+        "archived_snapshots": {},
+        "timestamp": "20170208"
+      },
+      "completed_at_utc": "2026-10-26T16:59:10.384666+00:00",
+      "request_original_commit_sha": "e8f1b0f7334229a4cbf91131e3757f10bb43ce24",
+      "request_repository_slug_expected": "adamfisk/LittleProxy",
+      "response_summary": "archived_snapshots is an empty object for the exact requested URL and timestamp anchor.",
+      "accepted_ci_finished_at": null,
+      "accepted_status_published_at": null,
+      "accepted_class_results_available_at": null
+    },
+    {
+      "kind": "github_commit_statuses",
+      "build_id": "11687985",
+      "url": "https://api.github.com/repos/adamfisk/LittleProxy/commits/8d3c9780f5ad4d147451b7f2908f8a68feb7fe80/statuses?per_page=10",
+      "started_at_utc": "2026-10-26T16:59:03.838887+00:00",
+      "http_status": 200,
+      "final_url": "https://api.github.com/repos/adamfisk/LittleProxy/commits/8d3c9780f5ad4d147451b7f2908f8a68feb7fe80/statuses?per_page=10",
+      "content_type": "application/json; charset=utf-8",
+      "link": null,
+      "body_bytes_read": 2,
+      "truncated": false,
+      "sha256_bounded_body": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "statuses": [],
+      "completed_at_utc": "2026-10-26T16:59:06.053152+00:00",
+      "request_original_commit_sha": "8d3c9780f5ad4d147451b7f2908f8a68feb7fe80",
+      "request_repository_slug_expected": "adamfisk/LittleProxy",
+      "response_summary": "Empty JSON array []; no Link pagination header.",
+      "accepted_ci_finished_at": null,
+      "accepted_status_published_at": null,
+      "accepted_class_results_available_at": null
+    },
+    {
+      "kind": "wayback_availability",
+      "build_id": "11687985",
+      "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fapi.travis-ci.org%2Fbuilds%2F11687985&timestamp=20170208",
+      "started_at_utc": "2026-10-26T16:59:05.998493+00:00",
+      "http_status": 200,
+      "final_url": "https://archive.org/wayback/available?url=https%3A%2F%2Fapi.travis-ci.org%2Fbuilds%2F11687985&timestamp=20170208",
+      "content_type": "application/json",
+      "link": null,
+      "body_bytes_read": 103,
+      "truncated": false,
+      "sha256_bounded_body": "47684e28f011cfeaa72c4f765a1d5797eea4d83a2f379bd7d200c911f82b7243",
+      "payload": {
+        "url": "https://api.travis-ci.org/builds/11687985",
+        "archived_snapshots": {},
+        "timestamp": "20170208"
+      },
+      "completed_at_utc": "2026-10-26T16:59:07.372241+00:00",
+      "request_original_commit_sha": "8d3c9780f5ad4d147451b7f2908f8a68feb7fe80",
+      "request_repository_slug_expected": "adamfisk/LittleProxy",
+      "response_summary": "archived_snapshots is an empty object for the exact requested URL and timestamp anchor.",
+      "accepted_ci_finished_at": null,
+      "accepted_status_published_at": null,
+      "accepted_class_results_available_at": null
+    },
+    {
+      "kind": "github_commit_statuses",
+      "build_id": "150456525",
+      "url": "https://api.github.com/repos/adamfisk/LittleProxy/commits/6c4e2b4fffccaee5b178d44ec1253ddda3f9ae0e/statuses?per_page=10",
+      "started_at_utc": "2026-10-26T16:59:06.053152+00:00",
+      "http_status": 200,
+      "final_url": "https://api.github.com/repos/adamfisk/LittleProxy/commits/6c4e2b4fffccaee5b178d44ec1253ddda3f9ae0e/statuses?per_page=10",
+      "content_type": "application/json; charset=utf-8",
+      "link": null,
+      "body_bytes_read": 2,
+      "truncated": false,
+      "sha256_bounded_body": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "statuses": [],
+      "completed_at_utc": "2026-10-26T16:59:06.748853+00:00",
+      "request_original_commit_sha": "6c4e2b4fffccaee5b178d44ec1253ddda3f9ae0e",
+      "request_repository_slug_expected": "adamfisk/LittleProxy",
+      "response_summary": "Empty JSON array []; no Link pagination header.",
+      "accepted_ci_finished_at": null,
+      "accepted_status_published_at": null,
+      "accepted_class_results_available_at": null
+    },
+    {
+      "kind": "wayback_availability",
+      "build_id": "150456525",
+      "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fapi.travis-ci.org%2Fbuilds%2F150456525&timestamp=20170208",
+      "started_at_utc": "2026-10-26T16:59:06.748853+00:00",
+      "http_status": 200,
+      "final_url": "https://archive.org/wayback/available?url=https%3A%2F%2Fapi.travis-ci.org%2Fbuilds%2F150456525&timestamp=20170208",
+      "content_type": "application/json",
+      "link": null,
+      "body_bytes_read": 104,
+      "truncated": false,
+      "sha256_bounded_body": "3da80b17a76c421a68ba61d522630e6bf690d13669243b911493c742b62317fc",
+      "payload": {
+        "url": "https://api.travis-ci.org/builds/150456525",
+        "archived_snapshots": {},
+        "timestamp": "20170208"
+      },
+      "completed_at_utc": "2026-10-26T16:59:08.613108+00:00",
+      "request_original_commit_sha": "6c4e2b4fffccaee5b178d44ec1253ddda3f9ae0e",
+      "request_repository_slug_expected": "adamfisk/LittleProxy",
+      "response_summary": "archived_snapshots is an empty object for the exact requested URL and timestamp anchor.",
+      "accepted_ci_finished_at": null,
+      "accepted_status_published_at": null,
+      "accepted_class_results_available_at": null
+    }
+  ],
+  "summary": {
+    "http_status_counts": {
+      "200": 6
+    },
+    "github_status_records_returned": 0,
+    "wayback_snapshots_returned": 0,
+    "accepted_ci_finishes": 0,
+    "accepted_status_publication_timestamps": 0,
+    "accepted_class_result_availability_timestamps": 0,
+    "historical_availability_changed": false,
+    "conclusion": "No qualifying date was returned by these six targeted alternative requests. The sample does not establish that no historical end timestamp or other archive exists."
+  },
+  "time_semantics": {
+    "ci_finished_at": "Explicit end of a validated CI build/job attempt, tied to repository, build and attempt identities; not computed from duration, Git dates, or capture time.",
+    "ci_status_published_at": "Creation/publication time of a CI status record on GitHub, if one is returned and linked to the exact build. This is a separate event from CI completion.",
+    "class_results_available_at": "Time at which the relevant class-level observations are demonstrably available with matching identities and versions. A terminal build status alone does not establish all these facts.",
+    "local_observed_available_at": "Time when the local pipeline captured these observations. It may support only decisions after that capture, never a replay of 2012–2016.",
+    "wayback_anchor": "20170208 is the requested search anchor, not a returned archive timestamp or CI event date."
+  },
+  "primary_sources": [
+    {
+      "url": "https://docs.github.com/en/rest/commits/statuses#list-commit-statuses-for-a-reference",
+      "supports": "Public unauthenticated status listing for a reference; reverse chronological order; status fields and CI target URLs."
+    },
+    {
+      "url": "https://archive.org/help/wayback_api.php",
+      "supports": "Availability API exact-URL query, optional timestamp anchor, and meaning of empty archived_snapshots."
+    },
+    {
+      "url": "https://testroots.github.io/travistorrent-site/page_access/",
+      "supports": "Author-maintained notice dated March 7, 2022 that raw build-log access is no longer available."
+    },
+    {
+      "url": "https://testroots.github.io/travistorrent-site/page_dataformat/",
+      "supports": "The original commit may be a virtual integration commit; not every related CI status must use that SHA."
+    },
+    {
+      "url": "https://github.com/ghtorrent/ghtorrent.org/blob/master/mongo.md",
+      "supports": "Documented cached GitHub collections do not list a dedicated CI status collection; this list alone is not evidence that no archival status ever exists."
+    },
+    {
+      "url": "https://github.com/ghtorrent/ghtorrent.org/blob/master/relational.md",
+      "supports": "The documented relational schema does not provide a verified Travis-finish mapping for these sampled builds."
+    },
+    {
+      "url": "https://github.com/ghtorrent/ghtorrent.org",
+      "supports": "Official repository notice that shell access ceased in July 2019."
+    }
+  ],
+  "previous_probe_reference": {
+    "json": "docs/data-normalization/ci-end-probe.json",
+    "markdown": "docs/data-normalization/ci-end-probe.md",
+    "date_utc": "2026-10-24",
+    "repeated_in_this_probe": false
+  },
+  "limits": [
+    "HTTP 200 with an empty GitHub status list means this exact public reference query returned no stored statuses at probe time. It does not prove that no status existed historically or on a different related SHA.",
+    "No Link header was returned for any of the three empty GitHub lists; no pagination was followed.",
+    "Wayback returned no accessible closest snapshot for the exact HTTPS /builds/{id} URLs and anchor tested. Other URLs, archives, schemes or payload versions were not exhausted.",
+    "No returned build/repository/status payload could be used to verify a CI end, publication date, complete job matrix or class-result version.",
+    "A GitHub terminal status timestamp, a CI end timestamp and a class-result availability timestamp must remain separate evidence types.",
+    "The official TravisTorrent access notice and GHTorrent documentation describe source limitations; they do not prove universal absence of preserved data.",
+    "The request times are local UTC client observations, not a third-party certified timestamp.",
+    "No existing report, SQLite database, source CSV, README, journal or script was changed."
+  ]
+}

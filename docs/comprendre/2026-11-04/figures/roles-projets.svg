@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="828pt" height="756pt" viewBox="0 0 828 756" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>TestRank — roles-projets</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>TestRank — roles-projets</dc:title>
+    <dc:description>Carte pédagogique française, 4 novembre 2026.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>TestRank</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 756 
+L 828 756 
+L 828 0 
+L 0 0 
+z
+" style="fill: #fafcfe"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 212.4 207.404407 
+Q 212.4 240.30214 212.4 271.299216 
+" clip-path="url(#p3e4a621377)" style="fill: none; stroke: #61798b; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 215.8 264.499216 
+L 212.4 271.299216 
+L 209 264.499216 
+z
+" clip-path="url(#p3e4a621377)" style="fill: #61798b; stroke: #61798b; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 615.6 207.404407 
+Q 615.6 240.30214 615.6 271.299216 
+" clip-path="url(#p3e4a621377)" style="fill: none; stroke: #61798b; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 619 264.499216 
+L 615.6 271.299216 
+L 612.2 264.499216 
+z
+" clip-path="url(#p3e4a621377)" style="fill: #61798b; stroke: #61798b; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 215.818835 401.68103 
+Q 253.800329 424.8002 290.158284 446.931129 
+" clip-path="url(#p3e4a621377)" style="fill: none; stroke: #61798b; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 286.117553 440.491215 
+L 290.158284 446.931129 
+L 282.581914 446.299765 
+z
+" clip-path="url(#p3e4a621377)" style="fill: #61798b; stroke: #61798b; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 612.181165 401.68103 
+Q 574.199671 424.8002 537.841716 446.931129 
+" clip-path="url(#p3e4a621377)" style="fill: none; stroke: #61798b; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 545.418086 446.299765 
+L 537.841716 446.931129 
+L 541.882447 440.491215 
+z
+" clip-path="url(#p3e4a621377)" style="fill: #61798b; stroke: #61798b; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 414 547.597925 
+Q 414 570.598452 414 591.698322 
+" clip-path="url(#p3e4a621377)" style="fill: none; stroke: #61798b; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 417.4 584.898322 
+L 414 591.698322 
+L 410.6 584.898322 
+z
+" clip-path="url(#p3e4a621377)" style="fill: #61798b; stroke: #61798b; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 53.64 205.2 
+L 774.36 205.2 
+Q 783 205.2 783 196.56 
+L 783 113.04 
+Q 783 104.4 774.36 104.4 
+L 53.64 104.4 
+Q 45 104.4 45 113.04 
+L 45 196.56 
+Q 45 205.2 53.64 205.2 
+z
+" clip-path="url(#p3e4a621377)" style="fill: #edf4fa; stroke: #245d90; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 50.04 401.4 
+L 374.76 401.4 
+Q 383.4 401.4 383.4 392.76 
+L 383.4 284.04 
+Q 383.4 275.4 374.76 275.4 
+L 50.04 275.4 
+Q 41.4 275.4 41.4 284.04 
+L 41.4 392.76 
+Q 41.4 401.4 50.04 401.4 
+z
+" clip-path="url(#p3e4a621377)" style="fill: #ecf7f3; stroke: #236e66; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 453.24 401.4 
+L 777.96 401.4 
+Q 786.6 401.4 786.6 392.76 
+L 786.6 284.04 
+Q 786.6 275.4 777.96 275.4 
+L 453.24 275.4 
+Q 444.6 275.4 444.6 284.04 
+L 444.6 392.76 
+Q 444.6 401.4 453.24 401.4 
+z
+" clip-path="url(#p3e4a621377)" style="fill: #ecf7f3; stroke: #236e66; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 53.64 545.4 
+L 774.36 545.4 
+Q 783 545.4 783 536.76 
+L 783 456.84 
+Q 783 448.2 774.36 448.2 
+L 53.64 448.2 
+Q 45 448.2 45 456.84 
+L 45 536.76 
+Q 45 545.4 53.64 545.4 
+z
+" clip-path="url(#p3e4a621377)" style="fill: #edf4fa; stroke: #245d90; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 53.64 693 
+L 774.36 693 
+Q 783 693 783 684.36 
+L 783 604.44 
+Q 783 595.8 774.36 595.8 
+L 53.64 595.8 
+Q 45 595.8 45 604.44 
+L 45 684.36 
+Q 45 693 53.64 693 
+z
+" clip-path="url(#p3e4a621377)" style="fill: #edf4fa; stroke: #245d90; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18334a" x="43.2" y="46.095117" transform="rotate(-0 43.2 46.095117)">Qui fait quoi ?</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #465d70" x="43.2" y="80.076875" transform="rotate(-0 43.2 80.076875)">Deux logiciels Java servent de terrains d’étude à TestRank.</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #245d90" x="414" y="132.476484" transform="rotate(-0 414 132.476484)">TestRank — notre outil</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #18334a" transform="translate(234.065 163.8375)">Lance une sélection de tests Java via Maven.</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #18334a" transform="translate(263.34 184.095)">Observe les résultats de ces logiciels.</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #236e66" x="212.4" y="303.476484" transform="rotate(-0 212.4 303.476484)">LittleProxy</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #18334a" transform="translate(91.6975 336.895)">Proxy HTTP : transmet et filtre</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #18334a" transform="translate(99.10875 357.535)">les échanges entre un client</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #18334a" transform="translate(137.0925 379.085)">et un serveur web.</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #236e66" x="615.6" y="303.476484" transform="rotate(-0 615.6 303.476484)">jade4j</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #18334a" transform="translate(497.99125 337.215)">Moteur de modèles de page :</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #18334a" transform="translate(533.57125 357.535)">template + données</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #18334a" transform="translate(559.02375 377.28875)">→ page HTML.</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #465d70" x="414" y="247.836875" transform="rotate(-0 414 247.836875)">Leurs propres tests sont exécutés.</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #245d90" x="414" y="476.276484" transform="rotate(-0 414 476.276484)">Rapports de tests XML</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #18334a" transform="translate(234.67125 505.775)">Chaque projet produit les résultats et durées</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #18334a" transform="translate(278.55 527.645)">des tests effectivement exécutés.</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #245d90" x="414" y="623.876484" transform="rotate(-0 414 623.876484)">Collecte TestRank</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #18334a" transform="translate(230.51125 653.375)">Archive les rapports et conserve les résultats,</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #18334a" transform="translate(263.63625 673.695)">leur origine et leur date de réception.</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #65508a" x="414" y="736.296875" transform="rotate(-0 414 736.296875)">État actuel : aucun modèle d’apprentissage entraîné.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3e4a621377">
+   <rect x="0" y="0" width="828" height="756"/>
+  </clipPath>
+ </defs>
+</svg>

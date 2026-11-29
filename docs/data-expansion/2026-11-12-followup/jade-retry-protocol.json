@@ -1,0 +1,69 @@
+{
+  "recorded_at_utc": "2026-11-12T14:58:07.614219+00:00",
+  "initial_protocol_sha256": "8b530db83892c03ba5066618d8562c5a0551b6dfa2f551547fa78411b9727d3b",
+  "before_retry_snapshot_sha256": "a30404b5d7081c3ba48b0fde3ec8383943491478b6bdde042de37be9fff7147a",
+  "reason": "The initial jade4j attempts could not connect to Maven Central to fetch the source plugin POM.",
+  "transport": {
+    "source": "https://repo.maven.apache.org",
+    "client": "curl.exe with HTTPS certificate verification",
+    "loopback_port": 62542,
+    "settings_sha256": "c998d0672738176c7d9fe389fb23b3d77d8b74266dfc0b414122a231c829746e"
+  },
+  "timeout_seconds_including_downloads": 720,
+  "classes": [
+    "de.neuland.jade4j.parser.PathHelperTest",
+    "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+    "de.neuland.jade4j.util.CharacterParserTest"
+  ],
+  "runs": [
+    {
+      "project_key": "jade4j",
+      "head": "24eb359abfbd9c5bd1281f225583e326d28e6afb",
+      "selection": "Active PathHelperTest.shouldResolvePathWindows expects slashes despite platform-native normalization in commons-io.",
+      "project": "neuland@jade4j",
+      "parent": "830bb4ec33a061a6d4154aa3d2004f46e95e2b43",
+      "run_id": "jade4j-followup-20261112-02-24eb359",
+      "workspace": "C:\\testrank-workspaces\\2026-11-12-followup\\jade4j",
+      "source_sha256": {
+        "pom.xml": "ce481cfc44e90bbac1dc3c6496dfccd04526d4f672b20becbd48cd43ba450055",
+        "src/test/java/de/neuland/jade4j/parser/PathHelperTest.java": "b947df69721f95d7d5f7b53a5ddff6af85568ea2f1edcda34bd63e6015c2f1bc",
+        "src/test/java/de/neuland/jade4j/parser/expression/BooleanUtilTest.java": "93cdfa5e5904b5f8ed37f04a1cc16112e9713706991c7b663ae4a4ea9460c243",
+        "src/test/java/de/neuland/jade4j/util/CharacterParserTest.java": "4b83d0099d73397d853652b815adbf5967d3adb8449a6c8ae4bc892c3a76726b"
+      },
+      "retry_run_id": "jade4j-followup-20261112-02-24eb359-retry"
+    },
+    {
+      "project_key": "jade4j",
+      "head": "20f39c575255aa1a02b7397cabbbab1ebd7c5700",
+      "selection": "Direct child computes the expected separator using the local system. The change only touches PathHelperTest.java.",
+      "project": "neuland@jade4j",
+      "parent": "24eb359abfbd9c5bd1281f225583e326d28e6afb",
+      "run_id": "jade4j-followup-20261112-04-20f39c5",
+      "workspace": "C:\\testrank-workspaces\\2026-11-12-followup\\jade4j",
+      "source_sha256": {
+        "pom.xml": "ce481cfc44e90bbac1dc3c6496dfccd04526d4f672b20becbd48cd43ba450055",
+        "src/test/java/de/neuland/jade4j/parser/PathHelperTest.java": "a30ed5c64328e46295dc725d60e6b07241b076d4a10d0de1cb479282315f0a8a",
+        "src/test/java/de/neuland/jade4j/parser/expression/BooleanUtilTest.java": "93cdfa5e5904b5f8ed37f04a1cc16112e9713706991c7b663ae4a4ea9460c243",
+        "src/test/java/de/neuland/jade4j/util/CharacterParserTest.java": "4b83d0099d73397d853652b815adbf5967d3adb8449a6c8ae4bc892c3a76726b"
+      },
+      "retry_run_id": "jade4j-followup-20261112-04-20f39c5-retry"
+    }
+  ],
+  "same_java_pom_sources_tests_and_fork_count": true,
+  "metrics": {
+    "primary": "first failing class rank per run",
+    "secondary": [
+      "rank divided by class count",
+      "recall at ceil(20% of classes)"
+    ],
+    "denominator": "Only runs with a complete candidate population and at least one class failure/error.",
+    "no_failures": null,
+    "pool_projects": false
+  },
+  "use": {
+    "cohort": "exploratory_followup",
+    "representative_sample": false,
+    "blind_predictive_test": false,
+    "train_model": false
+  }
+}

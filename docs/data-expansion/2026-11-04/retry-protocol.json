@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "kind": "prospective_multi_project_expansion",
+  "preregistered_at_utc": "2026-11-04T17:29:26.973160+00:00",
+  "project": "neuland@jade4j",
+  "candidate_classes": [
+    "de.neuland.jade4j.util.ArgumentSplitterTest",
+    "de.neuland.jade4j.util.JadeEscapeTest",
+    "de.neuland.jade4j.parser.expression.BooleanUtilTest"
+  ],
+  "repository": "data/processed/workspaces/2026-11-04-expansion/jade4j",
+  "registry": "data/processed/prospective.sqlite",
+  "output": "data/processed/expansion/2026-11-04-retry",
+  "snapshot_name": "prospective-snapshot-expansion-2026-11-04.sqlite",
+  "source_review_sha256": "34c93eafbca97a255a1198f68cff6981064769f3a1a586646fbd4468ef8eb362",
+  "runs": [
+    {
+      "run_id": "jade-20261104-r1-12a7ee7",
+      "head_sha": "12a7ee75382229da9019c878e821189a73c56a3f",
+      "change_base": "b1b95a403c12d41ead35e9c050d1336f313d6dbc",
+      "full_test_stacktraces": false,
+      "surefire_run_order": null
+    },
+    {
+      "run_id": "jade-20261104-r2-5ec464d",
+      "head_sha": "5ec464dce5a6850cce9d764d65a463a42ca90be2",
+      "change_base": "12a7ee75382229da9019c878e821189a73c56a3f",
+      "full_test_stacktraces": false,
+      "surefire_run_order": null
+    },
+    {
+      "run_id": "jade-20261104-r3-bb914e5",
+      "head_sha": "bb914e57b23e0fd5485f5b971a711fe103839335",
+      "change_base": "5ec464dce5a6850cce9d764d65a463a42ca90be2",
+      "full_test_stacktraces": false,
+      "surefire_run_order": null
+    }
+  ],
+  "planned_class_observations": 9,
+  "planned_method_executions_indicative": 21,
+  "java_home": "data/processed/tools/temurin8/jdk8u504-b01",
+  "java_max_heap_mb_requested": 512,
+  "maven": "mvn",
+  "process_timeout_seconds": 600,
+  "quiet_seconds_between_runs": 5,
+  "record_decision": true,
+  "comparison_seed": 20261101,
+  "phase_agent": null,
+  "expected_prior_history_per_class": [
+    0,
+    1,
+    2
+  ],
+  "target_preparation": "Fresh isolated clone; archive entire target before switching commits. Shared Maven dependency cache.",
+  "limits": [
+    "Three classes and seven unchanged method sources on three versions test the pipeline; not the full project or predictive diversity.",
+    "New local captures of historical source in November2026, not reconstruction of old Travis finish times.",
+    "Dependencies/plugins not cached may require downloads and the build may fail before selected tests.",
+    "Compiler compiles all sources/tests, not only the selected three classes.",
+    "No model training, no injected failure and no wall-clock gain claim.",
+    "Tests run in the Maven JVM. This differs from a forked JVM and is recorded as execution context, not compared as a timing gain.",
+    "The failed first attempt is not a failed class result and is not replaced or relabeled."
+  ],
+  "failure_policy": "Preserve each attempted run and evidence. Do not replace failures under the same ID or alter POM/tests; record any retry/amendment separately.",
+  "preservation": "Preserve existing seven runs/decisions/archives and all earlier snapshots; verify old rows exactly.",
+  "amendments": "Keep preregistration unchanged after first Jade Maven.",
+  "surefire_fork_count": 0,
+  "original_protocol_sha256": "57377e280c7156f21ba21869a19245c5e559cb2c009f78612c0db4f708dfbb6e",
+  "retained_failed_run_id": "jade-20261104-01-12a7ee7",
+  "retry_reason": "The forked Surefire JVM halted before selected tests; dump says Maven process died. Root cause not established. Run in Maven JVM to avoid this child-monitor path.",
+  "execution_context": "in_maven_jvm; explicit forkCount=0, unchanged source/POM/Surefire2.20.1",
+  "unattempted_original_run_ids": [
+    "jade-20261104-02-5ec464d",
+    "jade-20261104-03-bb914e5"
+  ],
+  "history_note": "The prior attempt has no reports and cannot contribute class outcomes; preserved and explicitly excluded."
+}

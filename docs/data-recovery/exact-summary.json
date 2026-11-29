@@ -1,0 +1,31 @@
+{
+  "source": {
+    "metadata_filename": "travistorrent_8_2_2017.csv.gz",
+    "metadata_sha256": "cde855a0d9573b11b1d5f4a0e0b3805cca13db00eabd9441cba410087ad32c69",
+    "start_field": "gh_build_started_at",
+    "finish_field": null,
+    "commit_field": "tr_original_commit",
+    "timezone": "UTC; timezone-less TravisTorrent values interpreted using documented UTC convention",
+    "source_page": "https://archive.org/details/travistorrent_8_2_2017.csv",
+    "license": "CC BY-NC-ND 3.0 (Internet Archive record uploaded by Moritz Beller)",
+    "version_note": "Snapshot named by RTPTorrent, preserved in the author's Internet Archive record. Coverage must be measured."
+  },
+  "counters": {
+    "metadata_rows": 3702595
+  },
+  "totals": {
+    "invalid_raw_id_rows": 0,
+    "raw_jobs": 110126,
+    "baseline_jobs_mapped": 6198,
+    "metadata_jobs_mapped": 59728,
+    "jobs_with_build": 59728,
+    "jobs_with_start": 59728,
+    "jobs_with_finish": 0,
+    "temporal_ready_jobs": 0,
+    "conflicts": 0,
+    "builds": 30332,
+    "passed_builds": 22772,
+    "failed_builds": 5434,
+    "jobs_with_commits": 59728
+  }
+}

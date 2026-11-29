@@ -1,0 +1,41 @@
+{
+  "verified_at_utc": "2026-11-08T11:37:46.341766+00:00",
+  "targeted_tests": {
+    "count": 47,
+    "seconds": 17.562,
+    "result": "OK",
+    "command": ".\\.venv\\Scripts\\python.exe -m unittest ml.tests.test_qualify_prospective ml.tests.test_evaluate_comparisons ml.tests.test_fork_count -v",
+    "log": "data/processed/expansion/2026-11-08/preflight-tests.log",
+    "sha256": "01b19e6da9f7e22c71f4ca7754c280fdab51014981a966ab91f65b55f6b1368c"
+  },
+  "previous_full_suite": {
+    "date": "2026-11-04",
+    "count": 378,
+    "rerun_for_this_data_collection": false
+  },
+  "production_pipeline_code_unchanged_from_nov4": true,
+  "executed_code_pins_unchanged": true,
+  "snapshot_sha256": "b7ed922f35c33829e863a899ba9a2632ab8fc03efb5f041b946eb281a3db1c44",
+  "previous_snapshots_unchanged": {
+    "data/processed/prospective-snapshot-2026-10-31.sqlite": "33ce185a8f7f99eb402bf5d6abe0484426ed3b6c734288c9fe1f8f555bf54ec9",
+    "data/processed/prospective-snapshot-features-2026-10-31.sqlite": "4517f7c80fd90710ab29f61de01dc91dadcf79a00ae9e650e3207601cfafa088",
+    "data/processed/prospective-snapshot-comparisons-2026-11-01.sqlite": "28beb1f4bd01e626d346388b8107e1a33520f3dd5e471f7906680ec1d449c665",
+    "data/processed/timeout-diagnostics/2026-11-02/registry-snapshot.sqlite": "4e29dd284eaf3cfdf11a4a23700d945f00d839fda638d6256569f769eb8948b1",
+    "data/processed/phase-diagnostics/2026-11-04/registry-snapshot.sqlite": "71b5f66603b4aaa74ab475fbdf498252dc1263217d993efeb8c505a0aa532ae3",
+    "data/processed/expansion/2026-11-04-retry/prospective-snapshot-expansion-2026-11-04.sqlite": "a719f48aa42536846ef6d3a0bba1f20000db54316ba9e0662190261948938c1d"
+  },
+  "old_main_rows_and_all_prior_qualification_records_preserved": true,
+  "all_prior_comparison_evaluations_unchanged": true,
+  "new_qualification_and_comparison_replays_identical_except_generated_at": true,
+  "independent_verification_sha256": "21aafa0f9a4c42b360de6c613286b68273a20b32bd31d7aa0e3475047faa6e0e",
+  "source_review_sha256": "cfc84c18d8e855a92ee862e37aad66d4b2dbd20a439c48eb9f552a9902b12aac",
+  "failure_analysis_sha256": "e25fa3aec5f59b1b5faa9219f8579d028520488bdbceec02e9a081380a0cbb1a",
+  "protocol_sha256": "abfe2de070c2b185a904a79aeccd23f5531eadd428f7831796c686db9c46a1ae",
+  "report_sha256": "791ef82dd0a5a4d40b08c3cb5ca0e5fd5baeeeb108d59d54ccac7acb36560e94",
+  "syntax_python_files": 51,
+  "json_files_checked_before_this_receipt": 3,
+  "local_markdown_links_checked": 135,
+  "git_diff_check": "passed",
+  "training_ready": false,
+  "model_trained": false
+}

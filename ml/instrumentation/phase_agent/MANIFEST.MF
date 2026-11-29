@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+Premain-Class: testrank.phase.PhaseAgent
+Can-Redefine-Classes: false
+Can-Retransform-Classes: false
+

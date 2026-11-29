@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "policy_version": "class-job-conservative-v1",
+  "capture_completed_at": "2026-10-26T17:07:10.586802+00:00",
+  "database": "data/processed/class-targets-2026-10-26.sqlite",
+  "source": {
+    "database": "data/processed/test-executions.sqlite",
+    "sha256": "9302e4e17c9f65e198ddaee5032dfa41955750c41619684624e312b50bbc1ab4",
+    "raw_sources": [
+      {
+        "project": "adamfisk@LittleProxy",
+        "relative_path": "adamfisk@LittleProxy/adamfisk@LittleProxy.csv",
+        "sha256": "4e41b18241133d877951eb32aa796898e6cb167cf6d3740e29996c8763824b95"
+      }
+    ]
+  },
+  "totals": {
+    "observations": 15799,
+    "class_groups": 15772,
+    "policy_candidates": 14726,
+    "review_groups": 1046,
+    "label_0": 14539,
+    "label_1": 187,
+    "historical_candidates": 0,
+    "future_seed_candidates": 10211,
+    "reasons": {
+      "policy:no_non_skipped_methods_reported": 1018,
+      "policy:repeated_class_requires_review": 27,
+      "policy:unqualified_name_requires_review": 7,
+      "temporal:missing_build": 4798,
+      "temporal:missing_build_finish": 15772,
+      "temporal:missing_build_start": 4798,
+      "temporal:observed_build_finish_incomplete": 10974
+    },
+    "coverage": [
+      {
+        "label": 0,
+        "candidates": 14539,
+        "with_context": 10039,
+        "with_explicit_finish": 0
+      },
+      {
+        "label": 1,
+        "candidates": 187,
+        "with_context": 172,
+        "with_explicit_finish": 0
+      }
+    ],
+    "candidate_jobs": 579,
+    "candidate_classes": 51
+  },
+  "projects": [
+    {
+      "project": "adamfisk@LittleProxy",
+      "observations": 15799,
+      "class_groups": 15772,
+      "policy_candidates": 14726,
+      "review_groups": 1046,
+      "label_0": 14539,
+      "label_1": 187,
+      "historical_candidates": 0,
+      "future_seed_candidates": 10211,
+      "reasons": {
+        "policy:no_non_skipped_methods_reported": 1018,
+        "policy:repeated_class_requires_review": 27,
+        "policy:unqualified_name_requires_review": 7,
+        "temporal:missing_build": 4798,
+        "temporal:missing_build_finish": 15772,
+        "temporal:missing_build_start": 4798,
+        "temporal:observed_build_finish_incomplete": 10974
+      },
+      "coverage": [
+        {
+          "label": 0,
+          "candidates": 14539,
+          "with_context": 10039,
+          "with_explicit_finish": 0
+        },
+        {
+          "label": 1,
+          "candidates": 187,
+          "with_context": 172,
+          "with_explicit_finish": 0
+        }
+      ],
+      "candidate_jobs": 579,
+      "candidate_classes": 51
+    }
+  ],
+  "readiness": {
+    "training_enabled": false,
+    "historical": "blocked_missing_usable_explicit_finishes",
+    "prospective": "new_future_builds_and_predictions_must_be_collected",
+    "future_evaluation_records": 0
+  },
+  "limits": [
+    "Les labels sont candidats : les noms qualifiés sont une heuristique, pas une identité Java vérifiée.",
+    "Un label 0 signifie sans échec observé sur des méthodes déclarées non ignorées, pas une réussite complète démontrée.",
+    "Toutes les répétitions restent à réviser, quel que soit leur résultat ; aucun label ni durée n'est agrégé.",
+    "Ces filtres peuvent modifier la population étudiée ; la conservation du registre ne supprime pas le biais de sélection.",
+    "La couverture des fins de build ne porte que sur les jobs présents dans cette source, pas sur tous les jobs Travis possibles.",
+    "La capture est datée par l'horloge locale UTC et liée aux empreintes ; ce n'est pas un horodatage tiers certifié.",
+    "future_history_seed concerne uniquement de nouvelles décisions après capture ; ce n'est pas un jeu d'entraînement historique.",
+    "Aucune durée, aucun résultat ni motif du test courant n'est automatiquement une feature avant exécution."
+  ],
+  "database_sha256": "90a79381173609f13cf177434534427f413d493a5d4510e3288d4f293885095b"
+}

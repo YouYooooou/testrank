@@ -1,0 +1,97 @@
+{
+  "verified_at_utc": "2026-11-08T12:11:37.050206+00:00",
+  "tests": {
+    "count": 410,
+    "seconds": 328.44,
+    "result": "OK",
+    "command": ".\\.venv\\Scripts\\python.exe -m unittest discover -s ml/tests -v",
+    "log": "data/processed/temporal-splits/2026-11-08/tests.log",
+    "log_sha256": "c34a3d38c611e2616efdb4cd0e211996dcbe292d47e8a24930c80de6cb55e771"
+  },
+  "new_tests": 32,
+  "new_code_sha256": {
+    "ml\\scripts\\prepare_temporal_split.py": "2a57da82fe2c31b87a24e6d0168534113d25421123916ae25230d66b78a8a8df",
+    "ml\\tests\\test_temporal_split.py": "8ffadc9ea54dd45d037feee277bba2100debbb16cdbe66cebbbff394e35710ff"
+  },
+  "initial_full_suite": {
+    "count": 410,
+    "seconds": 378.427,
+    "result": "FAILED (failures=1)",
+    "failing_test": "test_run_maven_capture.MavenCaptureTests.test_interruption_stops_parent_and_child_and_aborts",
+    "log": "data/processed/temporal-splits/2026-11-08/tests-first-attempt.log",
+    "log_sha256": "6709deaf9ea62c3963cf6b88b3493de981f585bca0372fff50a44a798db50d70",
+    "meaning": "Windows taskkill returned 255 after an already-disappeared child; conservative stop confirmation remained false."
+  },
+  "isolated_interruption_recheck": {
+    "count": 1,
+    "seconds": 3.246,
+    "result": "OK",
+    "log": "data/processed/temporal-splits/2026-11-08/interruption-recheck.log",
+    "log_sha256": "73656348445b6092b5116b7942298c5ec28ef26b4e3b89d109e856b86dff55d5"
+  },
+  "supervisor_and_existing_tests_unchanged": true,
+  "new_source_files_unchanged_since_suite_started": true,
+  "split_sha256": "019a2f1e8b86d1707a41e01d1d8368d79ae1f9f9b7c1f21a4aeebb36d2797c40",
+  "protocol_sha256": "734177629703bdebe3db8d29dca79b6925cfc037de22ac92b049f16747d27abe",
+  "independent_verification_sha256": "e1727c68227b3c98b23dfd3ca14b94363f87a53ad9e4d455a5889e6f74f62aa6",
+  "report_sha256": "a95732d9b3072548276525039aa204484961876322875c783917e6146b4f1854",
+  "split_replay_identical_except_generated_at": true,
+  "figure_sha256": {
+    "groupes-temporels.png": "11fc9c66d4a98d4e94af35d645702b6799e3d56b371a8485d3b9b844f87fdd82",
+    "groupes-temporels.svg": "b4aeefc7908ec1f6d05b036b60de91292329545ad00378443556491092c0faac"
+  },
+  "figure_visually_verified": true,
+  "previous_qualification_and_comparison_exports_unchanged": true,
+  "old_collection_code_and_snapshots_unchanged": true,
+  "registry_counts_unchanged": {
+    "runs": 16,
+    "observations": 137,
+    "reported_cases": 707
+  },
+  "syntax_python_files": 51,
+  "json_files_checked_before_this_receipt": 2,
+  "local_markdown_links_checked": 147,
+  "git_diff_check": "passed",
+  "support": {
+    "train": {
+      "rows": 10,
+      "groups": 2,
+      "runs": 2,
+      "components": 2,
+      "positive_rows": 2,
+      "negative_rows": 8,
+      "positive_groups": 2,
+      "projects": [
+        "adamfisk@LittleProxy"
+      ]
+    },
+    "validation": {
+      "rows": 5,
+      "groups": 1,
+      "runs": 1,
+      "components": 1,
+      "positive_rows": 1,
+      "negative_rows": 4,
+      "positive_groups": 1,
+      "projects": [
+        "adamfisk@LittleProxy"
+      ]
+    },
+    "test": {
+      "rows": 114,
+      "groups": 5,
+      "runs": 8,
+      "components": 1,
+      "positive_rows": 1,
+      "negative_rows": 113,
+      "positive_groups": 1,
+      "projects": [
+        "neuland@jade4j"
+      ]
+    }
+  },
+  "technical_split_valid": true,
+  "training_ready": false,
+  "new_maven_runs": 0,
+  "model_trained": false
+}

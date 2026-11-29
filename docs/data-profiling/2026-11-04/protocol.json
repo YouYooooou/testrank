@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "kind": "fixed_commit_timeout_diagnostic",
+  "project": "adamfisk@LittleProxy",
+  "preregistered_at_utc": "2026-11-04T11:06:08.544860+00:00",
+  "head_sha": "43ee962b0bb8f107409943670d49def683c2c082",
+  "candidate_classes": [
+    "org.littleshoot.proxy.impl.ProxyUtilsTest",
+    "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+    "org.littleshoot.proxy.StopProxyTest",
+    "org.littleshoot.proxy.DirectRequestTest",
+    "org.littleshoot.proxy.ProxyHeadersTest"
+  ],
+  "method_timeout_ms": 5000,
+  "repository": "data/processed/workspaces/2026-11-04-phases/LittleProxy",
+  "registry": "data/processed/phase-diagnostics/2026-11-04/registry.sqlite",
+  "output": "data/processed/phase-diagnostics/2026-11-04",
+  "snapshot_name": "registry-snapshot.sqlite",
+  "phase_agent": "data/processed/phase-diagnostics/2026-11-04/phase-agent.jar",
+  "events_root": "data/processed/phase-diagnostics/2026-11-04/phase-events",
+  "runs": [
+    {
+      "run_id": "lp-phase-20261104-01-first",
+      "mode": "order_control",
+      "phase_context": "first",
+      "full_test_stacktraces": true,
+      "surefire_run_order": "alphabetical"
+    },
+    {
+      "run_id": "lp-phase-20261104-02-last",
+      "mode": "order_control",
+      "phase_context": "last",
+      "full_test_stacktraces": true,
+      "surefire_run_order": "reversealphabetical"
+    },
+    {
+      "run_id": "lp-phase-20261104-03-last",
+      "mode": "order_control",
+      "phase_context": "last",
+      "full_test_stacktraces": true,
+      "surefire_run_order": "reversealphabetical"
+    },
+    {
+      "run_id": "lp-phase-20261104-04-first",
+      "mode": "order_control",
+      "phase_context": "first",
+      "full_test_stacktraces": true,
+      "surefire_run_order": "alphabetical"
+    },
+    {
+      "run_id": "lp-phase-20261104-05-last",
+      "mode": "order_control",
+      "phase_context": "last",
+      "full_test_stacktraces": true,
+      "surefire_run_order": "reversealphabetical"
+    },
+    {
+      "run_id": "lp-phase-20261104-06-first",
+      "mode": "order_control",
+      "phase_context": "first",
+      "full_test_stacktraces": true,
+      "surefire_run_order": "alphabetical"
+    },
+    {
+      "run_id": "lp-phase-20261104-07-first",
+      "mode": "order_control",
+      "phase_context": "first",
+      "full_test_stacktraces": true,
+      "surefire_run_order": "alphabetical"
+    },
+    {
+      "run_id": "lp-phase-20261104-08-last",
+      "mode": "order_control",
+      "phase_context": "last",
+      "full_test_stacktraces": true,
+      "surefire_run_order": "reversealphabetical"
+    }
+  ],
+  "counterbalance": "A B B A B A A B; A=Direct first, B=Direct last. Four per context, each has mean chronological position 4.5.",
+  "planned_class_observations": 40,
+  "planned_method_executions_indicative": 120,
+  "java_home": "data/processed/tools/temurin8/jdk8u504-b01",
+  "java_max_heap_mb_requested": 512,
+  "maven": "mvn",
+  "process_timeout_seconds": 300,
+  "quiet_seconds_between_runs": 5,
+  "source_or_pom_changes": false,
+  "bytecode_transformed_in_memory": true,
+  "record_decision": false,
+  "target_preparation": "Archive entire target between runs, verified endpoints/reparse-point refusal; first target absent. Maven dependencies/OS cache not purged.",
+  "measurement": "System.nanoTime in test body and selected helper call sites; buffers flushed on JVM shutdown. No added finally, catch or changed timeout.",
+  "phase_scope": [
+    "test body",
+    "bootstrap.start",
+    "local hostname",
+    "HTTP helper",
+    "HTTP client construction",
+    "execute response",
+    "consume body",
+    "client close"
+  ],
+  "not_measured": [
+    "JUnit deadline instant",
+    "Before/After fixtures",
+    "all Netty thread termination",
+    "complete machine load",
+    "instrumentation overhead baseline"
+  ],
+  "analysis": "One sample per method/run/phase; missing/open phases remain unknown. Summaries grouped by method AND first/last context, medians descriptive.",
+  "limits": [
+    "All eight runs are instrumented diagnostics, excluded from model data and ranking evaluation.",
+    "An XML timeout remains an error even if the timed body later returns.",
+    "Probe overhead, class loading, shared state and uncontrolled machine load prevent general causal or speedup claims.",
+    "Phase intervals may nest; do not sum nested hostname/build/execute durations with their enclosing start/HTTP intervals.",
+    "A missing exit is incomplete evidence, not zero duration or a proven hang."
+  ],
+  "amendments": "Keep protocol files unchanged after the first real phase Maven; record deviations in a separate report."
+}

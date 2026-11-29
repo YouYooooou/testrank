@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "kind": "post_collection_outcome_interpretation",
+  "generated_at_utc": "2026-11-09T09:28:49.989395+00:00",
+  "snapshot_sha256": "e67b0f8ca33a4daf7393395eb97f19d9a35458db11d9ab75aad967ca47d156cc",
+  "collection_plan_sha256": "82320167165d2d27e35ebbce509a5d778da0b087758fa7349a897d4fcd45e8a0",
+  "observed_labels_unchanged": true,
+  "recorded_decisions_unchanged": true,
+  "used_as_model_features": false,
+  "annotations": [
+    {
+      "run_id": "littleproxy-balanced-20261109-01-7bf4483",
+      "classname": "org.littleshoot.proxy.DirectRequestTest",
+      "method": "testAnswerBadRequestInsteadOfEndlessLoop",
+      "status": "error",
+      "type": "org.junit.runners.model.TestTimedOutException",
+      "report_sha256": "604129409b079a2aafcc39419fca04e62a0945f60cb3b49837840806be8100d7",
+      "cause_category": "junit_timeout_cause_undetermined",
+      "explanation": "JUnit reported its existing 5000 ms deadline at a local HTTP call; DNS/cache/load/startup influences were not isolated.",
+      "limitation": "Different commits were tested once each; no fixed-commit instability rate or causal repair is established.",
+      "analysis": "docs\\data-expansion\\2026-11-09-balanced\\littleproxy-outcome-analysis.md",
+      "analysis_sha256": "2d4d5c834feb9c22578893d25704135639c11e88f34360b9b555e4fc6e26bece"
+    },
+    {
+      "run_id": "jade-balanced-20261109-01-f2e2d5f",
+      "classname": "de.neuland.jade4j.compiler.CompilerTest",
+      "method": "reportedIssue90",
+      "status": "failure",
+      "type": "org.junit.ComparisonFailure",
+      "report_sha256": "00066f9d678b2b99aca4e82fbfa6f40b10159b69eb54ffcf29c51463e500a024",
+      "cause_category": "expected_fixture_read_with_default_encoding",
+      "explanation": "Expected HTML is UTF-8 read with default Cp1252 at this commit; the next upstream test-helper change specifies UTF-8 while actual HTML and JVM default encoding remain consistent.",
+      "limitation": "Source/bytes and adjacent captures support the mechanism; no locally modified counterfactual or general product fault is asserted.",
+      "analysis": "docs\\data-expansion\\2026-11-09-balanced\\jade-outcome-analysis.md",
+      "analysis_sha256": "a0a70ae77d8b3877355bf44e2785f38e7ba7ac541ca171097c27dfaa2f9391e5"
+    },
+    {
+      "run_id": "jade-balanced-20261109-01-f2e2d5f",
+      "classname": "de.neuland.jade4j.compiler.CompilerTest",
+      "method": "mixinWithComplexParameter",
+      "status": "failure",
+      "type": "org.junit.ComparisonFailure",
+      "report_sha256": "00066f9d678b2b99aca4e82fbfa6f40b10159b69eb54ffcf29c51463e500a024",
+      "cause_category": "expected_fixture_read_with_default_encoding",
+      "explanation": "Expected HTML is UTF-8 read with default Cp1252 at this commit; the next upstream test-helper change specifies UTF-8 while actual HTML and JVM default encoding remain consistent.",
+      "limitation": "Source/bytes and adjacent captures support the mechanism; no locally modified counterfactual or general product fault is asserted.",
+      "analysis": "docs\\data-expansion\\2026-11-09-balanced\\jade-outcome-analysis.md",
+      "analysis_sha256": "a0a70ae77d8b3877355bf44e2785f38e7ba7ac541ca171097c27dfaa2f9391e5"
+    },
+    {
+      "run_id": "littleproxy-balanced-20261109-02-098e16a",
+      "classname": "org.littleshoot.proxy.DirectRequestTest",
+      "method": "testAnswerBadRequestInsteadOfEndlessLoop",
+      "status": "error",
+      "type": "org.junit.runners.model.TestTimedOutException",
+      "report_sha256": "79ca324a8307f857f572546b59ac04584f0b19add27ed67de80e3cf236f878a0",
+      "cause_category": "junit_timeout_cause_undetermined",
+      "explanation": "JUnit reported its existing 5000 ms deadline at a local HTTP call; DNS/cache/load/startup influences were not isolated.",
+      "limitation": "Different commits were tested once each; no fixed-commit instability rate or causal repair is established.",
+      "analysis": "docs\\data-expansion\\2026-11-09-balanced\\littleproxy-outcome-analysis.md",
+      "analysis_sha256": "2d4d5c834feb9c22578893d25704135639c11e88f34360b9b555e4fc6e26bece"
+    }
+  ]
+}

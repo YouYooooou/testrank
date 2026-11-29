@@ -1,0 +1,2892 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-10-24T17:15:03.665157+00:00",
+  "scope": "full_dataset",
+  "discovered_projects": 20,
+  "metadata_source": {
+    "filename": "ci-metadata.sqlite",
+    "sha256": "8945c7b93124326db6f0003de22feee9d60642f2f48ee7718dfcaca36bd0939d"
+  },
+  "definitions": {
+    "label": "failures > 0 or errors > 0",
+    "exact_duplicate": "Equal textual values in the eight required CSV columns; formatting differences are preserved.",
+    "group_keys": "Job IDs canonicalized as decimal strings; test names stripped; positions parsed as integers.",
+    "name_flags": "ASCII Java-name heuristic only; short or atypical names require review, not automatic exclusion."
+  },
+  "projects": [
+    {
+      "project": "CloudifySource@cloudify",
+      "source": {
+        "file": "CloudifySource@cloudify/CloudifySource@cloudify.csv",
+        "bytes": 23922628,
+        "sha256": "201e2e3b092fa8c10818784b7a3fba1ef0be1fa351aa1749427ce2b74fdf7e8a"
+      },
+      "raw": {
+        "rows": 295141,
+        "valid_rows": 295132,
+        "failed_test_executions": 701,
+        "zero_duration_rows": 11989,
+        "invalid_rows": 9,
+        "jobs": 5206,
+        "failed_jobs": 563,
+        "tests": 118,
+        "invalid_reasons": {
+          "invalid_duration": 9
+        }
+      },
+      "quality": {
+        "distinct_job_class_pairs": 285819,
+        "repeated_job_class_pairs": 9313,
+        "repeated_pair_rows": 18626,
+        "repeated_pair_extra_rows": 9313,
+        "jobs_with_repeated_classes": 97,
+        "exact_duplicate_extra_rows": 0,
+        "divergent_job_class_pairs": 9313,
+        "consistent_nonfailure_pairs": 9313,
+        "consistent_failure_pairs": 0,
+        "conflicting_label_pairs": 0,
+        "jobs_with_label_conflicts": 0,
+        "repeated_job_position_pairs": 0,
+        "position_collision_pairs": 0,
+        "jobs_with_position_collisions": 0,
+        "atypical_name_rows": 0,
+        "unqualified_name_rows": 3205,
+        "zero_method_rows": 0,
+        "fully_skipped_rows": 16665,
+        "repeated_pair_rate": 0.03258355812594684,
+        "atypical_names": [],
+        "unqualified_names": [
+          "ManagementSpacePUTest"
+        ]
+      },
+      "examples": {
+        "invalid_rows": [
+          {
+            "line": 17511,
+            "reason": "invalid_duration"
+          },
+          {
+            "line": 32808,
+            "reason": "invalid_duration"
+          },
+          {
+            "line": 94881,
+            "reason": "invalid_duration"
+          },
+          {
+            "line": 115787,
+            "reason": "invalid_duration"
+          },
+          {
+            "line": 214018,
+            "reason": "invalid_duration"
+          }
+        ],
+        "exact_duplicates": [],
+        "repeated_classes": [
+          {
+            "job": "16546304",
+            "test": "org.cloudifysource.dsl.ProcessingUnitClosureDuplicationTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              28533,
+              28631
+            ]
+          },
+          {
+            "job": "16546304",
+            "test": "org.cloudifysource.dsl.download.ResourceDownloaderTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              28534,
+              28632
+            ]
+          },
+          {
+            "job": "16546304",
+            "test": "org.cloudifysource.dsl.UseManagementIsolationSLATest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              28535,
+              28633
+            ]
+          },
+          {
+            "job": "16546304",
+            "test": "org.cloudifysource.dsl.TomcatServiceParsingAndReturnTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              28536,
+              28634
+            ]
+          },
+          {
+            "job": "16546304",
+            "test": "org.cloudifysource.dsl.CassandraServiceParsingAndReturnTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              28537,
+              28635
+            ]
+          }
+        ],
+        "label_conflicts": [],
+        "position_collisions": []
+      },
+      "metadata": {
+        "jobs_with_build": 4974,
+        "jobs_with_start": 4974,
+        "jobs_with_finish": 0,
+        "temporal_ready_jobs": 0,
+        "jobs_with_commits": 4974,
+        "conflicts": 0,
+        "builds": 4974,
+        "builds_with_observed_test_failure": 496,
+        "failed_jobs_with_build": 496,
+        "nonfailed_jobs_with_build": 4478,
+        "available": true,
+        "build_coverage": 0.955436035343834,
+        "failed_job_build_coverage": 0.8809946714031972,
+        "nonfailed_job_build_coverage": 0.9644626319190178
+      },
+      "processing": {
+        "partitions": 128,
+        "largest_partition_bytes": 369461
+      }
+    },
+    {
+      "project": "DSpace@DSpace",
+      "source": {
+        "file": "DSpace@DSpace/DSpace@DSpace.csv",
+        "bytes": 14734090,
+        "sha256": "cbd83d2cd9c6db427cddc0f1066213c2b10f6ae23d81137f3d5c258a3883f0f1"
+      },
+      "raw": {
+        "rows": 210091,
+        "valid_rows": 210091,
+        "failed_test_executions": 3762,
+        "zero_duration_rows": 936,
+        "invalid_rows": 0,
+        "jobs": 3338,
+        "failed_jobs": 223,
+        "tests": 106,
+        "invalid_reasons": {}
+      },
+      "quality": {
+        "distinct_job_class_pairs": 207640,
+        "repeated_job_class_pairs": 1613,
+        "repeated_pair_rows": 4064,
+        "repeated_pair_extra_rows": 2451,
+        "jobs_with_repeated_classes": 36,
+        "exact_duplicate_extra_rows": 0,
+        "divergent_job_class_pairs": 1613,
+        "consistent_nonfailure_pairs": 1580,
+        "consistent_failure_pairs": 28,
+        "conflicting_label_pairs": 5,
+        "jobs_with_label_conflicts": 5,
+        "repeated_job_position_pairs": 0,
+        "position_collision_pairs": 0,
+        "jobs_with_position_collisions": 0,
+        "atypical_name_rows": 0,
+        "unqualified_name_rows": 0,
+        "zero_method_rows": 0,
+        "fully_skipped_rows": 0,
+        "repeated_pair_rate": 0.007768252745135812,
+        "atypical_names": [],
+        "unqualified_names": []
+      },
+      "examples": {
+        "invalid_rows": [],
+        "exact_duplicates": [],
+        "repeated_classes": [
+          {
+            "job": "32347520",
+            "test": "org.dspace.utils.servicemanager.ProviderHolderTest",
+            "rows": 3,
+            "distinct_signatures": 3,
+            "label_conflict": false,
+            "lines": [
+              138588,
+              138641,
+              138694
+            ]
+          },
+          {
+            "job": "32347520",
+            "test": "org.dspace.utils.servicemanager.ProviderStackTest",
+            "rows": 3,
+            "distinct_signatures": 3,
+            "label_conflict": false,
+            "lines": [
+              138589,
+              138642,
+              138695
+            ]
+          },
+          {
+            "job": "32347520",
+            "test": "org.dspace.test.TestAbstractDSpaceRequestTest",
+            "rows": 3,
+            "distinct_signatures": 3,
+            "label_conflict": false,
+            "lines": [
+              138590,
+              138643,
+              138696
+            ]
+          },
+          {
+            "job": "32347520",
+            "test": "org.dspace.test.TestAbstractDSpaceTest",
+            "rows": 3,
+            "distinct_signatures": 3,
+            "label_conflict": false,
+            "lines": [
+              138591,
+              138644,
+              138697
+            ]
+          },
+          {
+            "job": "32347520",
+            "test": "org.dspace.servicemanager.spring.TestSpringServiceManager",
+            "rows": 3,
+            "distinct_signatures": 3,
+            "label_conflict": false,
+            "lines": [
+              138592,
+              138645,
+              138698
+            ]
+          }
+        ],
+        "label_conflicts": [
+          {
+            "job": "43720618",
+            "test": "org.dspace.content.MetadataSchemaTest",
+            "lines": [
+              28330,
+              28383
+            ]
+          },
+          {
+            "job": "32334398",
+            "test": "org.dspace.identifier.DOIIdentifierProviderTest",
+            "lines": [
+              205188,
+              205241
+            ]
+          },
+          {
+            "job": "32539585",
+            "test": "org.dspace.identifier.DOIIdentifierProviderTest",
+            "lines": [
+              120657,
+              120710
+            ]
+          },
+          {
+            "job": "32642514",
+            "test": "org.dspace.identifier.DOIIdentifierProviderTest",
+            "lines": [
+              26724,
+              26777
+            ]
+          },
+          {
+            "job": "32238320",
+            "test": "org.dspace.identifier.DOIIdentifierProviderTest",
+            "lines": [
+              98723,
+              98776
+            ]
+          }
+        ],
+        "position_collisions": []
+      },
+      "metadata": {
+        "jobs_with_build": 1949,
+        "jobs_with_start": 1949,
+        "jobs_with_finish": 0,
+        "temporal_ready_jobs": 0,
+        "jobs_with_commits": 1949,
+        "conflicts": 0,
+        "builds": 1949,
+        "builds_with_observed_test_failure": 82,
+        "failed_jobs_with_build": 82,
+        "nonfailed_jobs_with_build": 1867,
+        "available": true,
+        "build_coverage": 0.5838825644098262,
+        "failed_job_build_coverage": 0.36771300448430494,
+        "nonfailed_job_build_coverage": 0.5993579454253611
+      },
+      "processing": {
+        "partitions": 128,
+        "largest_partition_bytes": 292960
+      }
+    },
+    {
+      "project": "Graylog2@graylog2-server",
+      "source": {
+        "file": "Graylog2@graylog2-server/Graylog2@graylog2-server.csv",
+        "bytes": 106946453,
+        "sha256": "b932708c5a2e97c2009412d5acbdf57cb5e65a547bff89e1a9c2ad9a7a14110d"
+      },
+      "raw": {
+        "rows": 1373749,
+        "valid_rows": 1373749,
+        "failed_test_executions": 431,
+        "zero_duration_rows": 18986,
+        "invalid_rows": 0,
+        "jobs": 10622,
+        "failed_jobs": 263,
+        "tests": 324,
+        "invalid_reasons": {}
+      },
+      "quality": {
+        "distinct_job_class_pairs": 905070,
+        "repeated_job_class_pairs": 452308,
+        "repeated_pair_rows": 920987,
+        "repeated_pair_extra_rows": 468679,
+        "jobs_with_repeated_classes": 6697,
+        "exact_duplicate_extra_rows": 0,
+        "divergent_job_class_pairs": 452308,
+        "consistent_nonfailure_pairs": 452234,
+        "consistent_failure_pairs": 1,
+        "conflicting_label_pairs": 73,
+        "jobs_with_label_conflicts": 73,
+        "repeated_job_position_pairs": 0,
+        "position_collision_pairs": 0,
+        "jobs_with_position_collisions": 0,
+        "atypical_name_rows": 4,
+        "unqualified_name_rows": 23342,
+        "zero_method_rows": 0,
+        "fully_skipped_rows": 20098,
+        "repeated_pair_rate": 0.4997491906703349,
+        "atypical_names": [
+          "org.Running org.graylog2.inputs.extractors.JsonExtractorTest",
+          "org.graylog2.alarmcallbacks.AlarmCallbackFactoryTestTests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 18.132 sec - in org.graylog2.indexer.ranges.EsIndexRangeTest",
+          "org.graylog2.shared.security.tls.PemKeyStoreTestTests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.151 sec - in org.graylog2.shared.security.tls.SelfSignedCertificateTest",
+          "org.graylogRunning org.graylog2.plugin.inputs.IOStateTest"
+        ],
+        "unqualified_names": [
+          "TestSuite"
+        ]
+      },
+      "examples": {
+        "invalid_rows": [],
+        "exact_duplicates": [],
+        "repeated_classes": [
+          {
+            "job": "95532416",
+            "test": "org.graylog2.plugin.configuration.fields.DropdownFieldTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              8080,
+              8223
+            ]
+          },
+          {
+            "job": "95532416",
+            "test": "org.graylog2.plugin.configuration.fields.TextFieldTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              8081,
+              8220
+            ]
+          },
+          {
+            "job": "95532416",
+            "test": "org.graylog2.plugin.ToolsTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              8082,
+              8224
+            ]
+          },
+          {
+            "job": "95532416",
+            "test": "org.graylog2.plugin.configuration.fields.BooleanFieldTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              8083,
+              8222
+            ]
+          },
+          {
+            "job": "95532416",
+            "test": "org.graylog2.plugin.configuration.fields.NumberFieldTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              8084,
+              8221
+            ]
+          }
+        ],
+        "label_conflicts": [
+          {
+            "job": "19504260",
+            "test": "TestSuite",
+            "lines": [
+              965940,
+              965941
+            ]
+          },
+          {
+            "job": "19504261",
+            "test": "TestSuite",
+            "lines": [
+              365763,
+              365764
+            ]
+          },
+          {
+            "job": "44339589",
+            "test": "TestSuite",
+            "lines": [
+              1362769,
+              1362770,
+              1362771
+            ]
+          },
+          {
+            "job": "42398854",
+            "test": "TestSuite",
+            "lines": [
+              482452,
+              482453,
+              482454
+            ]
+          },
+          {
+            "job": "19504262",
+            "test": "TestSuite",
+            "lines": [
+              973300,
+              973301
+            ]
+          }
+        ],
+        "position_collisions": []
+      },
+      "metadata": {
+        "jobs_with_build": 8387,
+        "jobs_with_start": 8387,
+        "jobs_with_finish": 0,
+        "temporal_ready_jobs": 0,
+        "jobs_with_commits": 8387,
+        "conflicts": 0,
+        "builds": 4914,
+        "builds_with_observed_test_failure": 165,
+        "failed_jobs_with_build": 247,
+        "nonfailed_jobs_with_build": 8140,
+        "available": true,
+        "build_coverage": 0.7895876482771607,
+        "failed_job_build_coverage": 0.9391634980988594,
+        "nonfailed_job_build_coverage": 0.7857901341828362
+      },
+      "processing": {
+        "partitions": 128,
+        "largest_partition_bytes": 1550517
+      }
+    },
+    {
+      "project": "SonarSource@sonarqube",
+      "source": {
+        "file": "SonarSource@sonarqube/SonarSource@sonarqube.csv",
+        "bytes": 1322598271,
+        "sha256": "b42ce8a08db525c1b32f22d8b6eb16ceb8d9a8d9496a4f8190fbb2042cc7282d"
+      },
+      "raw": {
+        "rows": 17134773,
+        "valid_rows": 17134772,
+        "failed_test_executions": 10968,
+        "zero_duration_rows": 1317327,
+        "invalid_rows": 1,
+        "jobs": 53307,
+        "failed_jobs": 3138,
+        "tests": 3365,
+        "invalid_reasons": {
+          "invalid_duration": 1
+        }
+      },
+      "quality": {
+        "distinct_job_class_pairs": 17115608,
+        "repeated_job_class_pairs": 19160,
+        "repeated_pair_rows": 38324,
+        "repeated_pair_extra_rows": 19164,
+        "jobs_with_repeated_classes": 3162,
+        "exact_duplicate_extra_rows": 0,
+        "divergent_job_class_pairs": 19160,
+        "consistent_nonfailure_pairs": 18959,
+        "consistent_failure_pairs": 0,
+        "conflicting_label_pairs": 201,
+        "jobs_with_label_conflicts": 5,
+        "repeated_job_position_pairs": 0,
+        "position_collision_pairs": 0,
+        "jobs_with_position_collisions": 0,
+        "atypical_name_rows": 0,
+        "unqualified_name_rows": 5974,
+        "zero_method_rows": 0,
+        "fully_skipped_rows": 25116,
+        "repeated_pair_rate": 0.001119446063499468,
+        "atypical_names": [],
+        "unqualified_names": [
+          "HelloTest",
+          "org"
+        ]
+      },
+      "examples": {
+        "invalid_rows": [
+          {
+            "line": 2104787,
+            "reason": "invalid_duration"
+          }
+        ],
+        "exact_duplicates": [],
+        "repeated_classes": [
+          {
+            "job": "95402624",
+            "test": "org.sonar.tests.AppTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              166855,
+              166856
+            ]
+          },
+          {
+            "job": "98484224",
+            "test": "org.sonar.tests.AppTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              615199,
+              615200
+            ]
+          },
+          {
+            "job": "95537920",
+            "test": "org.sonar.tests.AppTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              1917381,
+              1917382
+            ]
+          },
+          {
+            "job": "85754112",
+            "test": "org.sonar.tests.AppTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              2072610,
+              2072611
+            ]
+          },
+          {
+            "job": "95380480",
+            "test": "org.sonar.tests.AppTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              3055378,
+              3055379
+            ]
+          }
+        ],
+        "label_conflicts": [
+          {
+            "job": "78404912",
+            "test": "org.sonar.db.purge.PurgeDaoTest",
+            "lines": [
+              9640317,
+              9640420
+            ]
+          },
+          {
+            "job": "78404912",
+            "test": "org.sonar.db.component.ResourceDaoTest",
+            "lines": [
+              9640318,
+              9640411
+            ]
+          },
+          {
+            "job": "78404912",
+            "test": "org.sonar.db.source.FileSourceDaoTest",
+            "lines": [
+              9640319,
+              9640417
+            ]
+          },
+          {
+            "job": "78404912",
+            "test": "org.sonar.db.permission.PermissionRepositoryTest",
+            "lines": [
+              9640320,
+              9640418
+            ]
+          },
+          {
+            "job": "78404912",
+            "test": "org.sonar.db.property.PropertiesDaoTest",
+            "lines": [
+              9640321,
+              9640386
+            ]
+          }
+        ],
+        "position_collisions": []
+      },
+      "metadata": {
+        "jobs_with_build": 20986,
+        "jobs_with_start": 20986,
+        "jobs_with_finish": 0,
+        "temporal_ready_jobs": 0,
+        "jobs_with_commits": 20986,
+        "conflicts": 0,
+        "builds": 4299,
+        "builds_with_observed_test_failure": 489,
+        "failed_jobs_with_build": 620,
+        "nonfailed_jobs_with_build": 20366,
+        "available": true,
+        "build_coverage": 0.39368188042846153,
+        "failed_job_build_coverage": 0.1975780752071383,
+        "nonfailed_job_build_coverage": 0.40594789611114435
+      },
+      "processing": {
+        "partitions": 128,
+        "largest_partition_bytes": 18676493
+      }
+    },
+    {
+      "project": "adamfisk@LittleProxy",
+      "source": {
+        "file": "adamfisk@LittleProxy/adamfisk@LittleProxy.csv",
+        "bytes": 1209894,
+        "sha256": "4e41b18241133d877951eb32aa796898e6cb167cf6d3740e29996c8763824b95"
+      },
+      "raw": {
+        "rows": 15799,
+        "valid_rows": 15799,
+        "failed_test_executions": 187,
+        "zero_duration_rows": 806,
+        "invalid_rows": 0,
+        "jobs": 581,
+        "failed_jobs": 77,
+        "tests": 52,
+        "invalid_reasons": {}
+      },
+      "quality": {
+        "distinct_job_class_pairs": 15772,
+        "repeated_job_class_pairs": 27,
+        "repeated_pair_rows": 54,
+        "repeated_pair_extra_rows": 27,
+        "jobs_with_repeated_classes": 7,
+        "exact_duplicate_extra_rows": 0,
+        "divergent_job_class_pairs": 27,
+        "consistent_nonfailure_pairs": 27,
+        "consistent_failure_pairs": 0,
+        "conflicting_label_pairs": 0,
+        "jobs_with_label_conflicts": 0,
+        "repeated_job_position_pairs": 0,
+        "position_collision_pairs": 0,
+        "jobs_with_position_collisions": 0,
+        "atypical_name_rows": 0,
+        "unqualified_name_rows": 10,
+        "zero_method_rows": 0,
+        "fully_skipped_rows": 1025,
+        "repeated_pair_rate": 0.001711894496576211,
+        "atypical_names": [],
+        "unqualified_names": [
+          "proxy"
+        ]
+      },
+      "examples": {
+        "invalid_rows": [],
+        "exact_duplicates": [],
+        "repeated_classes": [
+          {
+            "job": "122135458",
+            "test": "org.littleshoot.proxy.HttpStreamingFilterTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              3217,
+              3219
+            ]
+          },
+          {
+            "job": "122135458",
+            "test": "org.littleshoot.proxy.MitmWithEncryptedUDTChainedProxyTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              3218,
+              3220
+            ]
+          },
+          {
+            "job": "122135458",
+            "test": "org.littleshoot.proxy.MitmWithChainedProxyTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              3221,
+              3222
+            ]
+          },
+          {
+            "job": "122135458",
+            "test": "org.littleshoot.proxy.NoChainedProxiesTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              3223,
+              3225
+            ]
+          },
+          {
+            "job": "122135458",
+            "test": "org.littleshoot.proxy.ChainedProxyWithFallbackTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              3224,
+              3226
+            ]
+          }
+        ],
+        "label_conflicts": [],
+        "position_collisions": []
+      },
+      "metadata": {
+        "jobs_with_build": 431,
+        "jobs_with_start": 431,
+        "jobs_with_finish": 0,
+        "temporal_ready_jobs": 0,
+        "jobs_with_commits": 431,
+        "conflicts": 0,
+        "builds": 271,
+        "builds_with_observed_test_failure": 62,
+        "failed_jobs_with_build": 62,
+        "nonfailed_jobs_with_build": 369,
+        "available": true,
+        "build_coverage": 0.7418244406196214,
+        "failed_job_build_coverage": 0.8051948051948052,
+        "nonfailed_job_build_coverage": 0.7321428571428571
+      },
+      "processing": {
+        "partitions": 128,
+        "largest_partition_bytes": 39990
+      }
+    },
+    {
+      "project": "apache@sling",
+      "source": {
+        "file": "apache@sling/apache@sling.csv",
+        "bytes": 138546984,
+        "sha256": "2aeee8716ac0fc1ce26a7f87f51bc91fd45d9a64b6efaedf5cb270d9ee7feb72"
+      },
+      "raw": {
+        "rows": 1555645,
+        "valid_rows": 1555645,
+        "failed_test_executions": 7686,
+        "zero_duration_rows": 31622,
+        "invalid_rows": 0,
+        "jobs": 8552,
+        "failed_jobs": 4815,
+        "tests": 673,
+        "invalid_reasons": {}
+      },
+      "quality": {
+        "distinct_job_class_pairs": 1533296,
+        "repeated_job_class_pairs": 22341,
+        "repeated_pair_rows": 44690,
+        "repeated_pair_extra_rows": 22349,
+        "jobs_with_repeated_classes": 312,
+        "exact_duplicate_extra_rows": 0,
+        "divergent_job_class_pairs": 22341,
+        "consistent_nonfailure_pairs": 22303,
+        "consistent_failure_pairs": 23,
+        "conflicting_label_pairs": 15,
+        "jobs_with_label_conflicts": 15,
+        "repeated_job_position_pairs": 0,
+        "position_collision_pairs": 0,
+        "jobs_with_position_collisions": 0,
+        "atypical_name_rows": 0,
+        "unqualified_name_rows": 4736,
+        "zero_method_rows": 0,
+        "fully_skipped_rows": 11113,
+        "repeated_pair_rate": 0.014570572153061118,
+        "atypical_names": [],
+        "unqualified_names": [
+          "LaunchpadReadyIT",
+          "MultipleOsgiConsoleTest",
+          "checkRuleWithMoreThanOneTest",
+          "on",
+          "testSomeConsolePaths"
+        ]
+      },
+      "examples": {
+        "invalid_rows": [],
+        "exact_duplicates": [],
+        "repeated_classes": [
+          {
+            "job": "30577920",
+            "test": "testSomeConsolePaths",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              34328,
+              34329
+            ]
+          },
+          {
+            "job": "30577920",
+            "test": "checkRuleWithMoreThanOneTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              34330,
+              34331
+            ]
+          },
+          {
+            "job": "17289217",
+            "test": "org.apache.sling.maven.projectsupport.PreparePackageMojoTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              622851,
+              623189
+            ]
+          },
+          {
+            "job": "17289217",
+            "test": "org.apache.sling.maven.projectsupport.BundleListContentProviderTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              622852,
+              623190
+            ]
+          },
+          {
+            "job": "17289217",
+            "test": "org.apache.sling.api.wrappers.CompositeValueMapTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              622853,
+              623191
+            ]
+          }
+        ],
+        "label_conflicts": [
+          {
+            "job": "61043585",
+            "test": "org.apache.sling.jcr.repository.it.OakRepositoryIT",
+            "lines": [
+              689371,
+              689372
+            ]
+          },
+          {
+            "job": "57005314",
+            "test": "org.apache.sling.jcr.repository.it.OakRepositoryIT",
+            "lines": [
+              30303,
+              30304
+            ]
+          },
+          {
+            "job": "17051780",
+            "test": "org.apache.sling.launchpad.webapp.integrationtest.scripting.StandaloneScriptExecutionTest",
+            "lines": [
+              1401420,
+              1401641
+            ]
+          },
+          {
+            "job": "30550789",
+            "test": "testSomeConsolePaths",
+            "lines": [
+              487558,
+              487559
+            ]
+          },
+          {
+            "job": "29485834",
+            "test": "checkRuleWithMoreThanOneTest",
+            "lines": [
+              444400,
+              444401
+            ]
+          }
+        ],
+        "position_collisions": []
+      },
+      "metadata": {
+        "jobs_with_build": 8098,
+        "jobs_with_start": 8098,
+        "jobs_with_finish": 0,
+        "temporal_ready_jobs": 0,
+        "jobs_with_commits": 8098,
+        "conflicts": 0,
+        "builds": 5215,
+        "builds_with_observed_test_failure": 3563,
+        "failed_jobs_with_build": 4598,
+        "nonfailed_jobs_with_build": 3500,
+        "available": true,
+        "build_coverage": 0.946913002806361,
+        "failed_job_build_coverage": 0.954932502596054,
+        "nonfailed_job_build_coverage": 0.9365801445009366
+      },
+      "processing": {
+        "partitions": 128,
+        "largest_partition_bytes": 1883281
+      }
+    },
+    {
+      "project": "brettwooldridge@HikariCP",
+      "source": {
+        "file": "brettwooldridge@HikariCP/brettwooldridge@HikariCP.csv",
+        "bytes": 2825388,
+        "sha256": "0ebc3dd28d09227f6aa56698b76c7a217d034aa83318ffc5a75ff8d2d0632687"
+      },
+      "raw": {
+        "rows": 46995,
+        "valid_rows": 46995,
+        "failed_test_executions": 417,
+        "zero_duration_rows": 2146,
+        "invalid_rows": 0,
+        "jobs": 1662,
+        "failed_jobs": 132,
+        "tests": 23,
+        "invalid_reasons": {}
+      },
+      "quality": {
+        "distinct_job_class_pairs": 23693,
+        "repeated_job_class_pairs": 16251,
+        "repeated_pair_rows": 39553,
+        "repeated_pair_extra_rows": 23302,
+        "jobs_with_repeated_classes": 909,
+        "exact_duplicate_extra_rows": 0,
+        "divergent_job_class_pairs": 16251,
+        "consistent_nonfailure_pairs": 16130,
+        "consistent_failure_pairs": 58,
+        "conflicting_label_pairs": 63,
+        "jobs_with_label_conflicts": 44,
+        "repeated_job_position_pairs": 0,
+        "position_collision_pairs": 0,
+        "jobs_with_position_collisions": 0,
+        "atypical_name_rows": 0,
+        "unqualified_name_rows": 0,
+        "zero_method_rows": 0,
+        "fully_skipped_rows": 0,
+        "repeated_pair_rate": 0.6858987886717596,
+        "atypical_names": [],
+        "unqualified_names": []
+      },
+      "examples": {
+        "invalid_rows": [],
+        "exact_duplicates": [],
+        "repeated_classes": [
+          {
+            "job": "67352832",
+            "test": "com.zaxxer.hikari.TestValidation",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              1300,
+              1320
+            ]
+          },
+          {
+            "job": "67352832",
+            "test": "com.zaxxer.hikari.StatementTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              1301,
+              1321
+            ]
+          },
+          {
+            "job": "67352832",
+            "test": "com.zaxxer.hikari.TestConnections",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              1302,
+              1322
+            ]
+          },
+          {
+            "job": "67352832",
+            "test": "com.zaxxer.hikari.ShutdownTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              1303,
+              1323
+            ]
+          },
+          {
+            "job": "67352832",
+            "test": "com.zaxxer.hikari.TestPropertySetter",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              1304,
+              1325
+            ]
+          }
+        ],
+        "label_conflicts": [
+          {
+            "job": "42311939",
+            "test": "com.zaxxer.hikari.StatementTest",
+            "lines": [
+              26434,
+              26454
+            ]
+          },
+          {
+            "job": "43323140",
+            "test": "com.zaxxer.hikari.StatementTest",
+            "lines": [
+              11126,
+              11146
+            ]
+          },
+          {
+            "job": "37821707",
+            "test": "com.zaxxer.hikari.MiscTest",
+            "lines": [
+              18297,
+              18328,
+              18333,
+              18351,
+              18382
+            ]
+          },
+          {
+            "job": "37823758",
+            "test": "com.zaxxer.hikari.MiscTest",
+            "lines": [
+              9867,
+              9902
+            ]
+          },
+          {
+            "job": "43323919",
+            "test": "com.zaxxer.hikari.StatementTest",
+            "lines": [
+              3733,
+              3753
+            ]
+          }
+        ],
+        "position_collisions": []
+      },
+      "metadata": {
+        "jobs_with_build": 1577,
+        "jobs_with_start": 1577,
+        "jobs_with_finish": 0,
+        "temporal_ready_jobs": 0,
+        "jobs_with_commits": 1577,
+        "conflicts": 0,
+        "builds": 1575,
+        "builds_with_observed_test_failure": 125,
+        "failed_jobs_with_build": 125,
+        "nonfailed_jobs_with_build": 1452,
+        "available": true,
+        "build_coverage": 0.9488567990373045,
+        "failed_job_build_coverage": 0.946969696969697,
+        "nonfailed_job_build_coverage": 0.9490196078431372
+      },
+      "processing": {
+        "partitions": 128,
+        "largest_partition_bytes": 63642
+      }
+    },
+    {
+      "project": "deeplearning4j@deeplearning4j",
+      "source": {
+        "file": "deeplearning4j@deeplearning4j/deeplearning4j@deeplearning4j.csv",
+        "bytes": 1174201,
+        "sha256": "538c1dbca0ecc204ec752376a3dce36bcdac6ad0d674f1084478de436919b03c"
+      },
+      "raw": {
+        "rows": 15511,
+        "valid_rows": 15511,
+        "failed_test_executions": 932,
+        "zero_duration_rows": 1705,
+        "invalid_rows": 0,
+        "jobs": 1038,
+        "failed_jobs": 587,
+        "tests": 174,
+        "invalid_reasons": {}
+      },
+      "quality": {
+        "distinct_job_class_pairs": 15509,
+        "repeated_job_class_pairs": 2,
+        "repeated_pair_rows": 4,
+        "repeated_pair_extra_rows": 2,
+        "jobs_with_repeated_classes": 2,
+        "exact_duplicate_extra_rows": 0,
+        "divergent_job_class_pairs": 2,
+        "consistent_nonfailure_pairs": 0,
+        "consistent_failure_pairs": 0,
+        "conflicting_label_pairs": 2,
+        "jobs_with_label_conflicts": 2,
+        "repeated_job_position_pairs": 0,
+        "position_collision_pairs": 0,
+        "jobs_with_position_collisions": 0,
+        "atypical_name_rows": 0,
+        "unqualified_name_rows": 4,
+        "zero_method_rows": 0,
+        "fully_skipped_rows": 808,
+        "repeated_pair_rate": 0.0001289573795860468,
+        "atypical_names": [],
+        "unqualified_names": [
+          "change"
+        ]
+      },
+      "examples": {
+        "invalid_rows": [],
+        "exact_duplicates": [],
+        "repeated_classes": [
+          {
+            "job": "45121523",
+            "test": "change",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": true,
+            "lines": [
+              5339,
+              5340
+            ]
+          },
+          {
+            "job": "45122036",
+            "test": "change",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": true,
+            "lines": [
+              11443,
+              11444
+            ]
+          }
+        ],
+        "label_conflicts": [
+          {
+            "job": "45121523",
+            "test": "change",
+            "lines": [
+              5339,
+              5340
+            ]
+          },
+          {
+            "job": "45122036",
+            "test": "change",
+            "lines": [
+              11443,
+              11444
+            ]
+          }
+        ],
+        "position_collisions": []
+      },
+      "metadata": {
+        "jobs_with_build": 982,
+        "jobs_with_start": 982,
+        "jobs_with_finish": 0,
+        "temporal_ready_jobs": 0,
+        "jobs_with_commits": 982,
+        "conflicts": 0,
+        "builds": 982,
+        "builds_with_observed_test_failure": 566,
+        "failed_jobs_with_build": 566,
+        "nonfailed_jobs_with_build": 416,
+        "available": true,
+        "build_coverage": 0.9460500963391136,
+        "failed_job_build_coverage": 0.9642248722316865,
+        "nonfailed_job_build_coverage": 0.9223946784922394
+      },
+      "processing": {
+        "partitions": 128,
+        "largest_partition_bytes": 35841
+      }
+    },
+    {
+      "project": "doanduyhai@Achilles",
+      "source": {
+        "file": "doanduyhai@Achilles/doanduyhai@Achilles.csv",
+        "bytes": 16610950,
+        "sha256": "7089e509226e6be3c9e71f592fafd3075213ab024cc7a5e14826728f361b0dce"
+      },
+      "raw": {
+        "rows": 177366,
+        "valid_rows": 177366,
+        "failed_test_executions": 774,
+        "zero_duration_rows": 9178,
+        "invalid_rows": 0,
+        "jobs": 997,
+        "failed_jobs": 70,
+        "tests": 636,
+        "invalid_reasons": {}
+      },
+      "quality": {
+        "distinct_job_class_pairs": 169958,
+        "repeated_job_class_pairs": 7370,
+        "repeated_pair_rows": 14778,
+        "repeated_pair_extra_rows": 7408,
+        "jobs_with_repeated_classes": 291,
+        "exact_duplicate_extra_rows": 0,
+        "divergent_job_class_pairs": 7370,
+        "consistent_nonfailure_pairs": 6988,
+        "consistent_failure_pairs": 1,
+        "conflicting_label_pairs": 381,
+        "jobs_with_label_conflicts": 22,
+        "repeated_job_position_pairs": 0,
+        "position_collision_pairs": 0,
+        "jobs_with_position_collisions": 0,
+        "atypical_name_rows": 0,
+        "unqualified_name_rows": 0,
+        "zero_method_rows": 0,
+        "fully_skipped_rows": 54,
+        "repeated_pair_rate": 0.04336365454994764,
+        "atypical_names": [],
+        "unqualified_names": []
+      },
+      "examples": {
+        "invalid_rows": [],
+        "exact_duplicates": [],
+        "repeated_classes": [
+          {
+            "job": "10594433",
+            "test": "info.archinnov.achilles.test.integration.tests.ClusteredEntityWithObjectPropertyIT",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              124915,
+              124986
+            ]
+          },
+          {
+            "job": "10594433",
+            "test": "info.archinnov.achilles.test.integration.tests.UnwrapIT",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              124916,
+              124987
+            ]
+          },
+          {
+            "job": "10594433",
+            "test": "info.archinnov.achilles.test.integration.tests.InitializeIT",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              124917,
+              124988
+            ]
+          },
+          {
+            "job": "10594433",
+            "test": "info.archinnov.achilles.test.integration.tests.ConsistencyLevelPriorityOrderingIT",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              124918,
+              124989
+            ]
+          },
+          {
+            "job": "10594433",
+            "test": "info.archinnov.achilles.test.integration.tests.LazyLoadingIT",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              124919,
+              124990
+            ]
+          }
+        ],
+        "label_conflicts": [
+          {
+            "job": "12343824",
+            "test": "info.archinnov.achilles.test.integration.tests.ClusteredEntityWithCompositePartitionKeyIT",
+            "lines": [
+              96012,
+              96081
+            ]
+          },
+          {
+            "job": "12343824",
+            "test": "info.archinnov.achilles.test.integration.tests.BatchModeIT",
+            "lines": [
+              96013,
+              96082
+            ]
+          },
+          {
+            "job": "12343824",
+            "test": "info.archinnov.achilles.test.integration.tests.ClusteredEntityWithObjectPropertyIT",
+            "lines": [
+              96014,
+              96083
+            ]
+          },
+          {
+            "job": "12343824",
+            "test": "info.archinnov.achilles.test.integration.tests.LazyLoadingIT",
+            "lines": [
+              96015,
+              96084
+            ]
+          },
+          {
+            "job": "12343824",
+            "test": "info.archinnov.achilles.test.integration.tests.ValuelessClusteredEntityIT",
+            "lines": [
+              96016,
+              96085
+            ]
+          }
+        ],
+        "position_collisions": []
+      },
+      "metadata": {
+        "jobs_with_build": 773,
+        "jobs_with_start": 773,
+        "jobs_with_finish": 0,
+        "temporal_ready_jobs": 0,
+        "jobs_with_commits": 773,
+        "conflicts": 0,
+        "builds": 642,
+        "builds_with_observed_test_failure": 23,
+        "failed_jobs_with_build": 27,
+        "nonfailed_jobs_with_build": 746,
+        "available": true,
+        "build_coverage": 0.7753259779338014,
+        "failed_job_build_coverage": 0.38571428571428573,
+        "nonfailed_job_build_coverage": 0.8047464940668824
+      },
+      "processing": {
+        "partitions": 128,
+        "largest_partition_bytes": 387165
+      }
+    },
+    {
+      "project": "dynjs@dynjs",
+      "source": {
+        "file": "dynjs@dynjs/dynjs@dynjs.csv",
+        "bytes": 5006764,
+        "sha256": "fde2fbf2fcb3667f6429c16ab6d2235e4c42f04297243803802f542a959ad35b"
+      },
+      "raw": {
+        "rows": 74741,
+        "valid_rows": 74741,
+        "failed_test_executions": 510,
+        "zero_duration_rows": 3586,
+        "invalid_rows": 0,
+        "jobs": 1020,
+        "failed_jobs": 55,
+        "tests": 85,
+        "invalid_reasons": {}
+      },
+      "quality": {
+        "distinct_job_class_pairs": 74741,
+        "repeated_job_class_pairs": 0,
+        "repeated_pair_rows": 0,
+        "repeated_pair_extra_rows": 0,
+        "jobs_with_repeated_classes": 0,
+        "exact_duplicate_extra_rows": 0,
+        "divergent_job_class_pairs": 0,
+        "consistent_nonfailure_pairs": 0,
+        "consistent_failure_pairs": 0,
+        "conflicting_label_pairs": 0,
+        "jobs_with_label_conflicts": 0,
+        "repeated_job_position_pairs": 0,
+        "position_collision_pairs": 0,
+        "jobs_with_position_collisions": 0,
+        "atypical_name_rows": 0,
+        "unqualified_name_rows": 0,
+        "zero_method_rows": 0,
+        "fully_skipped_rows": 2035,
+        "repeated_pair_rate": 0.0,
+        "atypical_names": [],
+        "unqualified_names": []
+      },
+      "examples": {
+        "invalid_rows": [],
+        "exact_duplicates": [],
+        "repeated_classes": [],
+        "label_conflicts": [],
+        "position_collisions": []
+      },
+      "metadata": {
+        "jobs_with_build": 935,
+        "jobs_with_start": 935,
+        "jobs_with_finish": 0,
+        "temporal_ready_jobs": 0,
+        "jobs_with_commits": 935,
+        "conflicts": 0,
+        "builds": 385,
+        "builds_with_observed_test_failure": 25,
+        "failed_jobs_with_build": 41,
+        "nonfailed_jobs_with_build": 894,
+        "available": true,
+        "build_coverage": 0.9166666666666666,
+        "failed_job_build_coverage": 0.7454545454545455,
+        "nonfailed_job_build_coverage": 0.9264248704663213
+      },
+      "processing": {
+        "partitions": 128,
+        "largest_partition_bytes": 99349
+      }
+    },
+    {
+      "project": "eclipse@jetty.project",
+      "source": {
+        "file": "eclipse@jetty.project/eclipse@jetty.project.csv",
+        "bytes": 5128101,
+        "sha256": "9897fa3a277f43184f0bb87313b208b9e2840b24a0eea4230f5578cefbd13e28"
+      },
+      "raw": {
+        "rows": 64113,
+        "valid_rows": 64113,
+        "failed_test_executions": 417,
+        "zero_duration_rows": 568,
+        "invalid_rows": 0,
+        "jobs": 383,
+        "failed_jobs": 329,
+        "tests": 787,
+        "invalid_reasons": {}
+      },
+      "quality": {
+        "distinct_job_class_pairs": 61447,
+        "repeated_job_class_pairs": 1312,
+        "repeated_pair_rows": 3978,
+        "repeated_pair_extra_rows": 2666,
+        "jobs_with_repeated_classes": 122,
+        "exact_duplicate_extra_rows": 0,
+        "divergent_job_class_pairs": 1312,
+        "consistent_nonfailure_pairs": 1281,
+        "consistent_failure_pairs": 0,
+        "conflicting_label_pairs": 31,
+        "jobs_with_label_conflicts": 11,
+        "repeated_job_position_pairs": 0,
+        "position_collision_pairs": 0,
+        "jobs_with_position_collisions": 0,
+        "atypical_name_rows": 0,
+        "unqualified_name_rows": 103,
+        "zero_method_rows": 0,
+        "fully_skipped_rows": 3193,
+        "repeated_pair_rate": 0.021351734014679317,
+        "atypical_names": [],
+        "unqualified_names": [
+          "change"
+        ]
+      },
+      "examples": {
+        "invalid_rows": [],
+        "exact_duplicates": [],
+        "repeated_classes": [
+          {
+            "job": "6843776",
+            "test": "org.eclipse.jetty.client.HttpClientLoadTest.testIterative",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              39010,
+              39011
+            ]
+          },
+          {
+            "job": "6843776",
+            "test": "org.eclipse.jetty.client.HttpCookieTest.test_CookieIsSent",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              39013,
+              39016
+            ]
+          },
+          {
+            "job": "6843776",
+            "test": "org.eclipse.jetty.client.HttpCookieTest.test_CookieWithoutValue",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              39014,
+              39017
+            ]
+          },
+          {
+            "job": "6843776",
+            "test": "org.eclipse.jetty.client.HttpCookieTest.test_CookieIsStored",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              39015,
+              39018
+            ]
+          },
+          {
+            "job": "6843776",
+            "test": "org.eclipse.jetty.client.HttpClientSynchronizationTest.testSynchronizationOnException",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              39020,
+              39022
+            ]
+          }
+        ],
+        "label_conflicts": [
+          {
+            "job": "6784655",
+            "test": "org.eclipse.jetty.spdy.server.proxy.ProxyHTTPToSPDYTest.testClosingClientDoesNotCloseServer",
+            "lines": [
+              11018,
+              11026
+            ]
+          },
+          {
+            "job": "6784655",
+            "test": "org.eclipse.jetty.spdy.server.proxy.ProxyHTTPToSPDYTest.testGETThenNoContentFromTwoClients",
+            "lines": [
+              11019,
+              11027
+            ]
+          },
+          {
+            "job": "6784655",
+            "test": "org.eclipse.jetty.spdy.server.proxy.ProxyHTTPToSPDYTest.testGETThenSmallResponseContent",
+            "lines": [
+              11021,
+              11029
+            ]
+          },
+          {
+            "job": "6843290",
+            "test": "org.eclipse.jetty.spdy.server.proxy.ProxyHTTPToSPDYTest.testClosingClientDoesNotCloseServer",
+            "lines": [
+              55135,
+              55143
+            ]
+          },
+          {
+            "job": "6843290",
+            "test": "org.eclipse.jetty.spdy.server.proxy.ProxyHTTPToSPDYTest.testGETThenNoContentFromTwoClients",
+            "lines": [
+              55136,
+              55144
+            ]
+          }
+        ],
+        "position_collisions": []
+      },
+      "metadata": {
+        "jobs_with_build": 381,
+        "jobs_with_start": 381,
+        "jobs_with_finish": 0,
+        "temporal_ready_jobs": 0,
+        "jobs_with_commits": 381,
+        "conflicts": 0,
+        "builds": 192,
+        "builds_with_observed_test_failure": 174,
+        "failed_jobs_with_build": 327,
+        "nonfailed_jobs_with_build": 54,
+        "available": true,
+        "build_coverage": 0.9947780678851175,
+        "failed_job_build_coverage": 0.993920972644377,
+        "nonfailed_job_build_coverage": 1.0
+      },
+      "processing": {
+        "partitions": 128,
+        "largest_partition_bytes": 148301
+      }
+    },
+    {
+      "project": "facebook@buck",
+      "source": {
+        "file": "facebook@buck/facebook@buck.csv",
+        "bytes": 58350145,
+        "sha256": "4a6b378286ada710c4886e2570fb4ba3599000d89ae1bd065deeb37b9b47b222"
+      },
+      "raw": {
+        "rows": 783990,
+        "valid_rows": 783990,
+        "failed_test_executions": 2293,
+        "zero_duration_rows": 620502,
+        "invalid_rows": 0,
+        "jobs": 1148,
+        "failed_jobs": 479,
+        "tests": 894,
+        "invalid_reasons": {}
+      },
+      "quality": {
+        "distinct_job_class_pairs": 781126,
+        "repeated_job_class_pairs": 2860,
+        "repeated_pair_rows": 5724,
+        "repeated_pair_extra_rows": 2864,
+        "jobs_with_repeated_classes": 12,
+        "exact_duplicate_extra_rows": 0,
+        "divergent_job_class_pairs": 2860,
+        "consistent_nonfailure_pairs": 2841,
+        "consistent_failure_pairs": 19,
+        "conflicting_label_pairs": 0,
+        "jobs_with_label_conflicts": 0,
+        "repeated_job_position_pairs": 0,
+        "position_collision_pairs": 0,
+        "jobs_with_position_collisions": 0,
+        "atypical_name_rows": 7769,
+        "unqualified_name_rows": 1671,
+        "zero_method_rows": 6663,
+        "fully_skipped_rows": 21925,
+        "repeated_pair_rate": 0.0036613811344136543,
+        "atypical_names": [
+          "//:FailingSuiteTest",
+          "//:spinning",
+          "//:test-failure",
+          "//:test-panic",
+          "//:test-spinning"
+        ],
+        "unqualified_names": [
+          "MockTest",
+          "SimpleTest"
+        ]
+      },
+      "examples": {
+        "invalid_rows": [],
+        "exact_duplicates": [],
+        "repeated_classes": [
+          {
+            "job": "107863554",
+            "test": "//py/buck/zip:test",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              428407,
+              428489
+            ]
+          },
+          {
+            "job": "107863554",
+            "test": "//src/com/facebook/buck/apple:fixuuid_test",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              428408,
+              428488
+            ]
+          },
+          {
+            "job": "107863554",
+            "test": "//src/com/facebook/buck/json:buck_test",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              428409,
+              428490
+            ]
+          },
+          {
+            "job": "107863554",
+            "test": "com.android.manifmerger.ManifestMergerTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              428410,
+              428495
+            ]
+          },
+          {
+            "job": "107863554",
+            "test": "com.facebook.buck.util.versioncontrol.VersionControlBuckConfigTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              428411,
+              428504
+            ]
+          }
+        ],
+        "label_conflicts": [],
+        "position_collisions": []
+      },
+      "metadata": {
+        "jobs_with_build": 855,
+        "jobs_with_start": 855,
+        "jobs_with_finish": 0,
+        "temporal_ready_jobs": 0,
+        "jobs_with_commits": 855,
+        "conflicts": 0,
+        "builds": 849,
+        "builds_with_observed_test_failure": 341,
+        "failed_jobs_with_build": 341,
+        "nonfailed_jobs_with_build": 514,
+        "available": true,
+        "build_coverage": 0.7447735191637631,
+        "failed_job_build_coverage": 0.7118997912317327,
+        "nonfailed_job_build_coverage": 0.7683109118086696
+      },
+      "processing": {
+        "partitions": 128,
+        "largest_partition_bytes": 1083663
+      }
+    },
+    {
+      "project": "jOOQ@jOOQ",
+      "source": {
+        "file": "jOOQ@jOOQ/jOOQ@jOOQ.csv",
+        "bytes": 4714395,
+        "sha256": "a475f5c34ff1a3bef52ae1278456730bacd29384cc0499f199b21767a671732c"
+      },
+      "raw": {
+        "rows": 83374,
+        "valid_rows": 83374,
+        "failed_test_executions": 584,
+        "zero_duration_rows": 6472,
+        "invalid_rows": 0,
+        "jobs": 3245,
+        "failed_jobs": 534,
+        "tests": 51,
+        "invalid_reasons": {}
+      },
+      "quality": {
+        "distinct_job_class_pairs": 82307,
+        "repeated_job_class_pairs": 1067,
+        "repeated_pair_rows": 2134,
+        "repeated_pair_extra_rows": 1067,
+        "jobs_with_repeated_classes": 387,
+        "exact_duplicate_extra_rows": 0,
+        "divergent_job_class_pairs": 1067,
+        "consistent_nonfailure_pairs": 1058,
+        "consistent_failure_pairs": 0,
+        "conflicting_label_pairs": 9,
+        "jobs_with_label_conflicts": 9,
+        "repeated_job_position_pairs": 0,
+        "position_collision_pairs": 0,
+        "jobs_with_position_collisions": 0,
+        "atypical_name_rows": 0,
+        "unqualified_name_rows": 996,
+        "zero_method_rows": 0,
+        "fully_skipped_rows": 1752,
+        "repeated_pair_rate": 0.012963660442003718,
+        "atypical_names": [],
+        "unqualified_names": [
+          "AfterMigrationTest",
+          "with"
+        ]
+      },
+      "examples": {
+        "invalid_rows": [],
+        "exact_duplicates": [],
+        "repeated_classes": [
+          {
+            "job": "64102656",
+            "test": "org.jooq.example.QueryTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              7730,
+              7736
+            ]
+          },
+          {
+            "job": "42172544",
+            "test": "org.jooq.example.QueryTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              43907,
+              43913
+            ]
+          },
+          {
+            "job": "46188032",
+            "test": "org.jooq.example.QueryTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              53243,
+              53249
+            ]
+          },
+          {
+            "job": "34695425",
+            "test": "org.jooq.example.QueryTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              3361,
+              3363
+            ]
+          },
+          {
+            "job": "74273665",
+            "test": "org.jooq.example.QueryTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              19363,
+              19369
+            ]
+          }
+        ],
+        "label_conflicts": [
+          {
+            "job": "26942984",
+            "test": "org.jooq.test.H2Test",
+            "lines": [
+              21649,
+              21661
+            ]
+          },
+          {
+            "job": "28312342",
+            "test": "org.jooq.test.H2Test",
+            "lines": [
+              42572,
+              42584
+            ]
+          },
+          {
+            "job": "28312369",
+            "test": "org.jooq.test.H2Test",
+            "lines": [
+              44851,
+              44863
+            ]
+          },
+          {
+            "job": "26944956",
+            "test": "org.jooq.test.H2Test",
+            "lines": [
+              46728,
+              46740
+            ]
+          },
+          {
+            "job": "28025930",
+            "test": "org.jooq.test.H2Test",
+            "lines": [
+              23320,
+              23332
+            ]
+          }
+        ],
+        "position_collisions": []
+      },
+      "metadata": {
+        "jobs_with_build": 3166,
+        "jobs_with_start": 3166,
+        "jobs_with_finish": 0,
+        "temporal_ready_jobs": 0,
+        "jobs_with_commits": 3166,
+        "conflicts": 0,
+        "builds": 1318,
+        "builds_with_observed_test_failure": 403,
+        "failed_jobs_with_build": 523,
+        "nonfailed_jobs_with_build": 2643,
+        "available": true,
+        "build_coverage": 0.9756548536209553,
+        "failed_job_build_coverage": 0.9794007490636704,
+        "nonfailed_job_build_coverage": 0.9749170047952785
+      },
+      "processing": {
+        "partitions": 128,
+        "largest_partition_bytes": 75375
+      }
+    },
+    {
+      "project": "jcabi@jcabi-github",
+      "source": {
+        "file": "jcabi@jcabi-github/jcabi@jcabi-github.csv",
+        "bytes": 33776298,
+        "sha256": "f3434a3cc6e5cf7cee757ab9978200b97bef8be0280c5cf68c97cfb7226d56c4"
+      },
+      "raw": {
+        "rows": 555139,
+        "valid_rows": 555139,
+        "failed_test_executions": 1110,
+        "zero_duration_rows": 58986,
+        "invalid_rows": 0,
+        "jobs": 3241,
+        "failed_jobs": 470,
+        "tests": 201,
+        "invalid_reasons": {}
+      },
+      "quality": {
+        "distinct_job_class_pairs": 552160,
+        "repeated_job_class_pairs": 2818,
+        "repeated_pair_rows": 5797,
+        "repeated_pair_extra_rows": 2979,
+        "jobs_with_repeated_classes": 2660,
+        "exact_duplicate_extra_rows": 0,
+        "divergent_job_class_pairs": 2818,
+        "consistent_nonfailure_pairs": 2599,
+        "consistent_failure_pairs": 149,
+        "conflicting_label_pairs": 70,
+        "jobs_with_label_conflicts": 70,
+        "repeated_job_position_pairs": 0,
+        "position_collision_pairs": 0,
+        "jobs_with_position_collisions": 0,
+        "atypical_name_rows": 0,
+        "unqualified_name_rows": 0,
+        "zero_method_rows": 0,
+        "fully_skipped_rows": 107404,
+        "repeated_pair_rate": 0.005103593161402492,
+        "atypical_names": [],
+        "unqualified_names": []
+      },
+      "examples": {
+        "invalid_rows": [],
+        "exact_duplicates": [],
+        "repeated_classes": [
+          {
+            "job": "32607232",
+            "test": "com.jcabi.foo.SampleTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              68095,
+              68263
+            ]
+          },
+          {
+            "job": "66140800",
+            "test": "com.jcabi.foo.SampleTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              97631,
+              97816
+            ]
+          },
+          {
+            "job": "46844544",
+            "test": "com.jcabi.foo.SampleTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              98868,
+              99045
+            ]
+          },
+          {
+            "job": "95975552",
+            "test": "com.jcabi.foo.SampleTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              159603,
+              159803
+            ]
+          },
+          {
+            "job": "31214848",
+            "test": "com.jcabi.foo.SampleTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              166917,
+              167085
+            ]
+          }
+        ],
+        "label_conflicts": [
+          {
+            "job": "48342656",
+            "test": "com.jcabi.foo.SampleTest",
+            "lines": [
+              374528,
+              374529,
+              374707
+            ]
+          },
+          {
+            "job": "65441409",
+            "test": "com.jcabi.foo.SampleTest",
+            "lines": [
+              121242,
+              121243,
+              121244,
+              121432
+            ]
+          },
+          {
+            "job": "98340481",
+            "test": "com.jcabi.foo.SampleTest",
+            "lines": [
+              183194,
+              183394
+            ]
+          },
+          {
+            "job": "83011586",
+            "test": "com.jcabi.foo.SampleTest",
+            "lines": [
+              231469,
+              231669
+            ]
+          },
+          {
+            "job": "98340482",
+            "test": "com.jcabi.foo.SampleTest",
+            "lines": [
+              396525,
+              396725
+            ]
+          }
+        ],
+        "position_collisions": []
+      },
+      "metadata": {
+        "jobs_with_build": 2310,
+        "jobs_with_start": 2310,
+        "jobs_with_finish": 0,
+        "temporal_ready_jobs": 0,
+        "jobs_with_commits": 2310,
+        "conflicts": 0,
+        "builds": 809,
+        "builds_with_observed_test_failure": 205,
+        "failed_jobs_with_build": 337,
+        "nonfailed_jobs_with_build": 1973,
+        "available": true,
+        "build_coverage": 0.712742980561555,
+        "failed_job_build_coverage": 0.7170212765957447,
+        "nonfailed_job_build_coverage": 0.7120173222663299
+      },
+      "processing": {
+        "partitions": 128,
+        "largest_partition_bytes": 558385
+      }
+    },
+    {
+      "project": "jsprit@jsprit",
+      "source": {
+        "file": "jsprit@jsprit/jsprit@jsprit.csv",
+        "bytes": 7601225,
+        "sha256": "d6bec5d1cd3be2105c54d4d183a23b5d982a833dda80854dedd9b6b77868a78a"
+      },
+      "raw": {
+        "rows": 94253,
+        "valid_rows": 94253,
+        "failed_test_executions": 135,
+        "zero_duration_rows": 9408,
+        "invalid_rows": 0,
+        "jobs": 1089,
+        "failed_jobs": 59,
+        "tests": 110,
+        "invalid_reasons": {}
+      },
+      "quality": {
+        "distinct_job_class_pairs": 94253,
+        "repeated_job_class_pairs": 0,
+        "repeated_pair_rows": 0,
+        "repeated_pair_extra_rows": 0,
+        "jobs_with_repeated_classes": 0,
+        "exact_duplicate_extra_rows": 0,
+        "divergent_job_class_pairs": 0,
+        "consistent_nonfailure_pairs": 0,
+        "consistent_failure_pairs": 0,
+        "conflicting_label_pairs": 0,
+        "jobs_with_label_conflicts": 0,
+        "repeated_job_position_pairs": 0,
+        "position_collision_pairs": 0,
+        "jobs_with_position_collisions": 0,
+        "atypical_name_rows": 0,
+        "unqualified_name_rows": 0,
+        "zero_method_rows": 0,
+        "fully_skipped_rows": 488,
+        "repeated_pair_rate": 0.0,
+        "atypical_names": [],
+        "unqualified_names": []
+      },
+      "examples": {
+        "invalid_rows": [],
+        "exact_duplicates": [],
+        "repeated_classes": [],
+        "label_conflicts": [],
+        "position_collisions": []
+      },
+      "metadata": {
+        "jobs_with_build": 1061,
+        "jobs_with_start": 1061,
+        "jobs_with_finish": 0,
+        "temporal_ready_jobs": 0,
+        "jobs_with_commits": 1061,
+        "conflicts": 0,
+        "builds": 267,
+        "builds_with_observed_test_failure": 14,
+        "failed_jobs_with_build": 51,
+        "nonfailed_jobs_with_build": 1010,
+        "available": true,
+        "build_coverage": 0.9742883379247016,
+        "failed_job_build_coverage": 0.864406779661017,
+        "nonfailed_job_build_coverage": 0.9805825242718447
+      },
+      "processing": {
+        "partitions": 128,
+        "largest_partition_bytes": 141586
+      }
+    },
+    {
+      "project": "julianhyde@optiq",
+      "source": {
+        "file": "julianhyde@optiq/julianhyde@optiq.csv",
+        "bytes": 5513498,
+        "sha256": "b3d2984a120438483200573216e46e6ef9e9d4df830c329d52e76fdada54f1ea"
+      },
+      "raw": {
+        "rows": 79843,
+        "valid_rows": 79843,
+        "failed_test_executions": 179,
+        "zero_duration_rows": 1849,
+        "invalid_rows": 0,
+        "jobs": 1808,
+        "failed_jobs": 132,
+        "tests": 64,
+        "invalid_reasons": {}
+      },
+      "quality": {
+        "distinct_job_class_pairs": 79604,
+        "repeated_job_class_pairs": 239,
+        "repeated_pair_rows": 478,
+        "repeated_pair_extra_rows": 239,
+        "jobs_with_repeated_classes": 52,
+        "exact_duplicate_extra_rows": 0,
+        "divergent_job_class_pairs": 239,
+        "consistent_nonfailure_pairs": 236,
+        "consistent_failure_pairs": 3,
+        "conflicting_label_pairs": 0,
+        "jobs_with_label_conflicts": 0,
+        "repeated_job_position_pairs": 0,
+        "position_collision_pairs": 0,
+        "jobs_with_position_collisions": 0,
+        "atypical_name_rows": 0,
+        "unqualified_name_rows": 0,
+        "zero_method_rows": 0,
+        "fully_skipped_rows": 1549,
+        "repeated_pair_rate": 0.0030023616903673183,
+        "atypical_names": [],
+        "unqualified_names": []
+      },
+      "examples": {
+        "invalid_rows": [],
+        "exact_duplicates": [],
+        "repeated_classes": [
+          {
+            "job": "16557440",
+            "test": "net.hydromatic.avatica.test.ConnectStringParserTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              22385,
+              22387
+            ]
+          },
+          {
+            "job": "16557440",
+            "test": "net.hydromatic.optiq.test.OptiqSuite",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              22386,
+              22388
+            ]
+          },
+          {
+            "job": "16557442",
+            "test": "net.hydromatic.avatica.test.ConnectStringParserTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              9261,
+              9263
+            ]
+          },
+          {
+            "job": "16557442",
+            "test": "net.hydromatic.optiq.test.OptiqSuite",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              9262,
+              9264
+            ]
+          },
+          {
+            "job": "16564611",
+            "test": "net.hydromatic.avatica.test.ConnectStringParserTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              74128,
+              74130
+            ]
+          }
+        ],
+        "label_conflicts": [],
+        "position_collisions": []
+      },
+      "metadata": {
+        "jobs_with_build": 1306,
+        "jobs_with_start": 1306,
+        "jobs_with_finish": 0,
+        "temporal_ready_jobs": 0,
+        "jobs_with_commits": 1306,
+        "conflicts": 0,
+        "builds": 458,
+        "builds_with_observed_test_failure": 38,
+        "failed_jobs_with_build": 70,
+        "nonfailed_jobs_with_build": 1236,
+        "available": true,
+        "build_coverage": 0.7223451327433629,
+        "failed_job_build_coverage": 0.5303030303030303,
+        "nonfailed_job_build_coverage": 0.7374701670644391
+      },
+      "processing": {
+        "partitions": 128,
+        "largest_partition_bytes": 99605
+      }
+    },
+    {
+      "project": "l0rdn1kk0n@wicket-bootstrap",
+      "source": {
+        "file": "l0rdn1kk0n@wicket-bootstrap/l0rdn1kk0n@wicket-bootstrap.csv",
+        "bytes": 5055771,
+        "sha256": "7ead1b7834f9b04f70d5b8f059da66a5969cc834eab7c58525430f2ca808a9ad"
+      },
+      "raw": {
+        "rows": 51169,
+        "valid_rows": 51169,
+        "failed_test_executions": 10860,
+        "zero_duration_rows": 588,
+        "invalid_rows": 0,
+        "jobs": 1110,
+        "failed_jobs": 414,
+        "tests": 97,
+        "invalid_reasons": {}
+      },
+      "quality": {
+        "distinct_job_class_pairs": 48228,
+        "repeated_job_class_pairs": 2941,
+        "repeated_pair_rows": 5882,
+        "repeated_pair_extra_rows": 2941,
+        "jobs_with_repeated_classes": 55,
+        "exact_duplicate_extra_rows": 0,
+        "divergent_job_class_pairs": 2941,
+        "consistent_nonfailure_pairs": 2941,
+        "consistent_failure_pairs": 0,
+        "conflicting_label_pairs": 0,
+        "jobs_with_label_conflicts": 0,
+        "repeated_job_position_pairs": 0,
+        "position_collision_pairs": 0,
+        "jobs_with_position_collisions": 0,
+        "atypical_name_rows": 0,
+        "unqualified_name_rows": 0,
+        "zero_method_rows": 0,
+        "fully_skipped_rows": 774,
+        "repeated_pair_rate": 0.06098117276271046,
+        "atypical_names": [],
+        "unqualified_names": []
+      },
+      "examples": {
+        "invalid_rows": [],
+        "exact_duplicates": [],
+        "repeated_classes": [
+          {
+            "job": "51287558",
+            "test": "de.agilecoders.wicket.core.util.ModelsTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              31696,
+              31753
+            ]
+          },
+          {
+            "job": "51287558",
+            "test": "de.agilecoders.wicket.core.util.DatesTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              31697,
+              31754
+            ]
+          },
+          {
+            "job": "51287558",
+            "test": "de.agilecoders.wicket.core.util.ComponentsTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              31698,
+              31755
+            ]
+          },
+          {
+            "job": "51287558",
+            "test": "de.agilecoders.wicket.core.util.CssClassNamesTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              31699,
+              31756
+            ]
+          },
+          {
+            "job": "51287558",
+            "test": "de.agilecoders.wicket.core.util.AttributesTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              31700,
+              31757
+            ]
+          }
+        ],
+        "label_conflicts": [],
+        "position_collisions": []
+      },
+      "metadata": {
+        "jobs_with_build": 907,
+        "jobs_with_start": 907,
+        "jobs_with_finish": 0,
+        "temporal_ready_jobs": 0,
+        "jobs_with_commits": 907,
+        "conflicts": 0,
+        "builds": 907,
+        "builds_with_observed_test_failure": 342,
+        "failed_jobs_with_build": 342,
+        "nonfailed_jobs_with_build": 565,
+        "available": true,
+        "build_coverage": 0.8171171171171171,
+        "failed_job_build_coverage": 0.8260869565217391,
+        "nonfailed_job_build_coverage": 0.8117816091954023
+      },
+      "processing": {
+        "partitions": 128,
+        "largest_partition_bytes": 100075
+      }
+    },
+    {
+      "project": "neuland@jade4j",
+      "source": {
+        "file": "neuland@jade4j/neuland@jade4j.csv",
+        "bytes": 2534462,
+        "sha256": "50ea86dd2c7659a525865c5ca6fdc473ba2809449533d28e373f3b0e7720070a"
+      },
+      "raw": {
+        "rows": 35887,
+        "valid_rows": 35887,
+        "failed_test_executions": 1323,
+        "zero_duration_rows": 11375,
+        "invalid_rows": 0,
+        "jobs": 932,
+        "failed_jobs": 96,
+        "tests": 46,
+        "invalid_reasons": {}
+      },
+      "quality": {
+        "distinct_job_class_pairs": 35887,
+        "repeated_job_class_pairs": 0,
+        "repeated_pair_rows": 0,
+        "repeated_pair_extra_rows": 0,
+        "jobs_with_repeated_classes": 0,
+        "exact_duplicate_extra_rows": 0,
+        "divergent_job_class_pairs": 0,
+        "consistent_nonfailure_pairs": 0,
+        "consistent_failure_pairs": 0,
+        "conflicting_label_pairs": 0,
+        "jobs_with_label_conflicts": 0,
+        "repeated_job_position_pairs": 0,
+        "position_collision_pairs": 0,
+        "jobs_with_position_collisions": 0,
+        "atypical_name_rows": 0,
+        "unqualified_name_rows": 0,
+        "zero_method_rows": 0,
+        "fully_skipped_rows": 4965,
+        "repeated_pair_rate": 0.0,
+        "atypical_names": [],
+        "unqualified_names": []
+      },
+      "examples": {
+        "invalid_rows": [],
+        "exact_duplicates": [],
+        "repeated_classes": [],
+        "label_conflicts": [],
+        "position_collisions": []
+      },
+      "metadata": {
+        "jobs_with_build": 931,
+        "jobs_with_start": 931,
+        "jobs_with_finish": 0,
+        "temporal_ready_jobs": 0,
+        "jobs_with_commits": 931,
+        "conflicts": 0,
+        "builds": 358,
+        "builds_with_observed_test_failure": 59,
+        "failed_jobs_with_build": 96,
+        "nonfailed_jobs_with_build": 835,
+        "available": true,
+        "build_coverage": 0.9989270386266095,
+        "failed_job_build_coverage": 1.0,
+        "nonfailed_job_build_coverage": 0.9988038277511961
+      },
+      "processing": {
+        "partitions": 128,
+        "largest_partition_bytes": 50136
+      }
+    },
+    {
+      "project": "square@okhttp",
+      "source": {
+        "file": "square@okhttp/square@okhttp.csv",
+        "bytes": 28818604,
+        "sha256": "7505f6b655b0a0e4cf30cc5bb704ae09d2dcb3c2fc884598d449f1cd684541f6"
+      },
+      "raw": {
+        "rows": 414963,
+        "valid_rows": 414963,
+        "failed_test_executions": 2706,
+        "zero_duration_rows": 35540,
+        "invalid_rows": 0,
+        "jobs": 9772,
+        "failed_jobs": 1947,
+        "tests": 292,
+        "invalid_reasons": {}
+      },
+      "quality": {
+        "distinct_job_class_pairs": 412644,
+        "repeated_job_class_pairs": 2319,
+        "repeated_pair_rows": 4638,
+        "repeated_pair_extra_rows": 2319,
+        "jobs_with_repeated_classes": 103,
+        "exact_duplicate_extra_rows": 0,
+        "divergent_job_class_pairs": 2319,
+        "consistent_nonfailure_pairs": 2283,
+        "consistent_failure_pairs": 36,
+        "conflicting_label_pairs": 0,
+        "jobs_with_label_conflicts": 0,
+        "repeated_job_position_pairs": 0,
+        "position_collision_pairs": 0,
+        "jobs_with_position_collisions": 0,
+        "atypical_name_rows": 0,
+        "unqualified_name_rows": 0,
+        "zero_method_rows": 0,
+        "fully_skipped_rows": 10393,
+        "repeated_pair_rate": 0.005619856341059121,
+        "atypical_names": [],
+        "unqualified_names": []
+      },
+      "examples": {
+        "invalid_rows": [],
+        "exact_duplicates": [],
+        "repeated_classes": [
+          {
+            "job": "16965504",
+            "test": "com.squareup.okhttp.internal.spdy.SettingsTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              309625,
+              309650
+            ]
+          },
+          {
+            "job": "16965504",
+            "test": "com.squareup.okhttp.internal.spdy.HuffmanTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              309626,
+              309651
+            ]
+          },
+          {
+            "job": "16965504",
+            "test": "com.squareup.okhttp.internal.spdy.HpackDraft05Test",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              309627,
+              309652
+            ]
+          },
+          {
+            "job": "16965504",
+            "test": "com.squareup.okhttp.internal.spdy.ByteArrayPoolTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              309628,
+              309653
+            ]
+          },
+          {
+            "job": "16965504",
+            "test": "com.squareup.okhttp.internal.spdy.Http20Draft09Test",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              309629,
+              309654
+            ]
+          }
+        ],
+        "label_conflicts": [],
+        "position_collisions": []
+      },
+      "metadata": {
+        "jobs_with_build": 5497,
+        "jobs_with_start": 5497,
+        "jobs_with_finish": 0,
+        "temporal_ready_jobs": 0,
+        "jobs_with_commits": 5497,
+        "conflicts": 0,
+        "builds": 3420,
+        "builds_with_observed_test_failure": 749,
+        "failed_jobs_with_build": 779,
+        "nonfailed_jobs_with_build": 4718,
+        "available": true,
+        "build_coverage": 0.5625255832992223,
+        "failed_job_build_coverage": 0.40010272213662046,
+        "nonfailed_job_build_coverage": 0.6029392971246006
+      },
+      "processing": {
+        "partitions": 128,
+        "largest_partition_bytes": 426310
+      }
+    },
+    {
+      "project": "thinkaurelius@titan",
+      "source": {
+        "file": "thinkaurelius@titan/thinkaurelius@titan.csv",
+        "bytes": 4991603,
+        "sha256": "38f58aff01fef6410f6828b5f56eb1f856f16b856336cd98ee7fa590c0862617"
+      },
+      "raw": {
+        "rows": 49998,
+        "valid_rows": 49991,
+        "failed_test_executions": 678,
+        "zero_duration_rows": 1822,
+        "invalid_rows": 7,
+        "jobs": 1075,
+        "failed_jobs": 295,
+        "tests": 121,
+        "invalid_reasons": {
+          "invalid_duration": 7
+        }
+      },
+      "quality": {
+        "distinct_job_class_pairs": 45051,
+        "repeated_job_class_pairs": 4568,
+        "repeated_pair_rows": 9508,
+        "repeated_pair_extra_rows": 4940,
+        "jobs_with_repeated_classes": 319,
+        "exact_duplicate_extra_rows": 0,
+        "divergent_job_class_pairs": 4568,
+        "consistent_nonfailure_pairs": 4548,
+        "consistent_failure_pairs": 2,
+        "conflicting_label_pairs": 18,
+        "jobs_with_label_conflicts": 16,
+        "repeated_job_position_pairs": 0,
+        "position_collision_pairs": 0,
+        "jobs_with_position_collisions": 0,
+        "atypical_name_rows": 0,
+        "unqualified_name_rows": 0,
+        "zero_method_rows": 0,
+        "fully_skipped_rows": 0,
+        "repeated_pair_rate": 0.10139619542296509,
+        "atypical_names": [],
+        "unqualified_names": []
+      },
+      "examples": {
+        "invalid_rows": [
+          {
+            "line": 12456,
+            "reason": "invalid_duration"
+          },
+          {
+            "line": 16288,
+            "reason": "invalid_duration"
+          },
+          {
+            "line": 29034,
+            "reason": "invalid_duration"
+          },
+          {
+            "line": 39301,
+            "reason": "invalid_duration"
+          },
+          {
+            "line": 43752,
+            "reason": "invalid_duration"
+          }
+        ],
+        "exact_duplicates": [],
+        "repeated_classes": [
+          {
+            "job": "15804800",
+            "test": "com.thinkaurelius.titan.diskstorage.cassandra.thrift.InternalCassandraLockKeyColumnValueStoreTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              4988,
+              5009
+            ]
+          },
+          {
+            "job": "15804800",
+            "test": "com.thinkaurelius.titan.graphdb.thrift.InternalCassandraGraphCacheTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              4989,
+              5010
+            ]
+          },
+          {
+            "job": "15804800",
+            "test": "com.thinkaurelius.titan.graphdb.embedded.InternalCassandraEmbeddedEventualGraphTest",
+            "rows": 3,
+            "distinct_signatures": 3,
+            "label_conflict": false,
+            "lines": [
+              4990,
+              5011,
+              5030
+            ]
+          },
+          {
+            "job": "15804800",
+            "test": "com.thinkaurelius.titan.diskstorage.cassandra.astyanax.InternalAstyanaxMultiWriteKeyColumnValueTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              4991,
+              5012
+            ]
+          },
+          {
+            "job": "15804800",
+            "test": "com.thinkaurelius.titan.diskstorage.cassandra.thrift.InternalCassandraThriftKeyColumnValueTest",
+            "rows": 2,
+            "distinct_signatures": 2,
+            "label_conflict": false,
+            "lines": [
+              4992,
+              5013
+            ]
+          }
+        ],
+        "label_conflicts": [
+          {
+            "job": "13667202",
+            "test": "com.thinkaurelius.titan.diskstorage.cassandra.thrift.InternalCassandraThriftMultiWriteKeyColumnValueStoreTest",
+            "lines": [
+              11252,
+              11271
+            ]
+          },
+          {
+            "job": "14060423",
+            "test": "com.thinkaurelius.titan.diskstorage.cassandra.embedded.InternalCassandraEmbeddedMultiWriteKeyColumnValueStoreTest",
+            "lines": [
+              28623,
+              28644
+            ]
+          },
+          {
+            "job": "15908383",
+            "test": "com.thinkaurelius.titan.diskstorage.cassandra.embedded.InternalCassandraEmbeddedMultiWriteKeyColumnValueStoreTest",
+            "lines": [
+              25402,
+              25423
+            ]
+          },
+          {
+            "job": "14289956",
+            "test": "com.thinkaurelius.titan.graphdb.embedded.InternalCassandraEmbeddedEventualGraphTest",
+            "lines": [
+              49546,
+              49567,
+              49586
+            ]
+          },
+          {
+            "job": "14289956",
+            "test": "com.thinkaurelius.titan.graphdb.thrift.InternalCassandraEventualGraphTest",
+            "lines": [
+              49558,
+              49579,
+              49587
+            ]
+          }
+        ],
+        "position_collisions": []
+      },
+      "metadata": {
+        "jobs_with_build": 941,
+        "jobs_with_start": 941,
+        "jobs_with_finish": 0,
+        "temporal_ready_jobs": 0,
+        "jobs_with_commits": 941,
+        "conflicts": 0,
+        "builds": 384,
+        "builds_with_observed_test_failure": 156,
+        "failed_jobs_with_build": 253,
+        "nonfailed_jobs_with_build": 688,
+        "available": true,
+        "build_coverage": 0.8753488372093023,
+        "failed_job_build_coverage": 0.8576271186440678,
+        "nonfailed_job_build_coverage": 0.882051282051282
+      },
+      "processing": {
+        "partitions": 128,
+        "largest_partition_bytes": 116325
+      }
+    }
+  ],
+  "totals": {
+    "rows": 23112540,
+    "valid_rows": 23112523,
+    "invalid_rows": 17,
+    "jobs": 110126,
+    "failed_jobs": 14678,
+    "failed_test_executions": 46653,
+    "zero_duration_rows": 2145391,
+    "distinct_job_class_pairs": 22539813,
+    "repeated_job_class_pairs": 546509,
+    "repeated_pair_rows": 1119219,
+    "repeated_pair_extra_rows": 572710,
+    "jobs_with_repeated_classes": 15223,
+    "exact_duplicate_extra_rows": 0,
+    "divergent_job_class_pairs": 546509,
+    "consistent_nonfailure_pairs": 545321,
+    "consistent_failure_pairs": 320,
+    "conflicting_label_pairs": 868,
+    "jobs_with_label_conflicts": 272,
+    "repeated_job_position_pairs": 0,
+    "position_collision_pairs": 0,
+    "jobs_with_position_collisions": 0,
+    "atypical_name_rows": 7773,
+    "unqualified_name_rows": 40041,
+    "zero_method_rows": 6663,
+    "fully_skipped_rows": 229357,
+    "jobs_with_build": 66447,
+    "jobs_with_start": 66447,
+    "jobs_with_finish": 0,
+    "jobs_with_commits": 66447,
+    "temporal_ready_jobs": 0,
+    "conflicts": 0
+  },
+  "warnings": [
+    "Aucune ligne source n'est supprimée ou fusionnée ; les invalides sont exclus uniquement des statistiques validées.",
+    "Un label sans échec ne prouve pas que des méthodes ont effectivement été exécutées.",
+    "Les répétitions à labels opposés ne prouvent pas à elles seules une instabilité du test.",
+    "Les noms atypiques ou courts ne permettent pas de certifier une identité de classe Java.",
+    "La couverture CI décrit les jobs présents dans les lignes valides ; les statuts de build ne remplacent pas les labels de classes.",
+    "La couverture et les contrôles structurels ne certifient ni la disponibilité temporelle des résultats ni la compatibilité Maven.",
+    "Les classes distinctes sont comptées par projet ; les nombres de jobs agrégés sont des couples (projet, job).",
+    "La mémoire des regroupements dépend d'une partition ; les inventaires de jobs et de noms restent en mémoire par projet. Une partition dépassant 128 Mio est refusée avant chargement."
+  ]
+}

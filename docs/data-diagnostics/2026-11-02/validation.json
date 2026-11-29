@@ -1,0 +1,27 @@
+{
+  "verified_at_utc": "2026-11-02T11:55:25.208682+00:00",
+  "tests": {
+    "count": 327,
+    "seconds": 269.27,
+    "result": "OK",
+    "log": "data/processed/timeout-diagnostics/2026-11-02/tests.log",
+    "log_sha256": "3222d2237f70385f59307253b36001573bf75cf605cb586365b10fa0330df411",
+    "command": ".\\.venv\\Scripts\\python.exe -m unittest discover -s ml/tests -v"
+  },
+  "audit_matches_independent_results": true,
+  "prior_frozen_comparison_evaluations_unchanged": true,
+  "explicit_control_excluded_from_simulator": true,
+  "main_registry_unchanged": true,
+  "snapshot_unchanged": true,
+  "protocol_unchanged": true,
+  "syntax_python_files": 36,
+  "json_files": 3,
+  "local_markdown_links": 104,
+  "git_diff_check": "passed",
+  "code_after_batch_corrections": {
+    "run_maven_capture.py": "b9707de78b78424bdedbd840639dc633b87b91427b442007907f3e982f99305f",
+    "audit_timeout_repeats.py": "e326fcffa0ff0f965d57b5555448a19b31d152ce1881473d75089872b89e5e4b",
+    "evaluate_comparisons.py": "9aaec54c18b931edb1c3ea82afb9d5a33fbb8651514f0acc0bceb15c16db90bf"
+  },
+  "report_sha256": "50568a9ad90d6601f38f705ae48207fdc40708a6d6f21fd0abf7553fbcb8839a"
+}

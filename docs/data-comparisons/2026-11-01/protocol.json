@@ -1,0 +1,468 @@
+{
+  "schema_version": 1,
+  "protocol_id": "littleproxy-five-class-local-comparisons-2026-11-01-v1",
+  "status": "preregistered_before_batch_execution",
+  "preregistered_at_utc": "2026-11-01T12:17:48+00:00",
+  "timestamp_source": "clock.curr_time, horloge UTC locale non certifiée par un tiers",
+  "client_date": "2026-11-01",
+  "client_timezone": "Africa/Casablanca",
+  "project": "adamfisk@LittleProxy",
+  "objective": "Élargir la collecte locale et simuler cinq ordres de classes figés avant chaque Maven ; aucun ordre Surefire imposé et aucun modèle ML.",
+  "results_recorded_in_protocol": false,
+  "maven_executed_to_prepare_protocol": false,
+  "source_checks": {
+    "method": "Lecture seule des objets Git locaux : log --first-parent, ls-tree, show et grep des packages, types et annotations ; diffs pom.xml et chemins.",
+    "bare_repository": "data/raw/rtptorrent/MSR2/repo/adamfisk@LittleProxy",
+    "local_tip": "70edbe1c502d79449fb5ceb9d00cca6a0759d56f",
+    "reachable_descendants_of_tip": 0,
+    "selection_note": "Les trois versions sont antérieures au tip ; aucune version locale référencée après 70edbe1 n'est inventée.",
+    "first_parent_chain_consecutive": true,
+    "annotations_are_executed_results": false,
+    "pom_versions_are_declared_not_effective_dependency_resolution": true
+  },
+  "candidate_classes": [
+    "org.littleshoot.proxy.impl.ProxyUtilsTest",
+    "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+    "org.littleshoot.proxy.StopProxyTest",
+    "org.littleshoot.proxy.DirectRequestTest",
+    "org.littleshoot.proxy.ProxyHeadersTest"
+  ],
+  "selector": "org.littleshoot.proxy.impl.ProxyUtilsTest,org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest,org.littleshoot.proxy.StopProxyTest,org.littleshoot.proxy.DirectRequestTest,org.littleshoot.proxy.ProxyHeadersTest",
+  "random_seed": 20261101,
+  "population": {
+    "unit": "classe dans un run local",
+    "planned_runs": 3,
+    "candidates_per_run": 5,
+    "planned_class_run_pairs": 15,
+    "planned_test_annotations_indicative_by_run": [
+      14,
+      15,
+      15
+    ],
+    "planned_test_annotations_indicative_total": 44,
+    "whole_project_suite": false,
+    "rule": "Cohorte fixe, aucun retrait ou ajout après observation des résultats ; tous les écarts sont rapportés."
+  },
+  "runs": [
+    {
+      "order": 1,
+      "run_id": "lp-20261101-01-dfdb375",
+      "commit_sha": "dfdb37536891062c4d0364f590fd7af878461961",
+      "first_parent_sha": "b92ed54a99cc18125cf074d803aac511ba9216c9",
+      "other_parent_sha": "6e0d253935b0694a23b40580bb72599c279deb08",
+      "comparison_change_base": "b92ed54a99cc18125cf074d803aac511ba9216c9",
+      "first_parent_verified": true,
+      "change_from_first_parent": "Correction de la suppression de sdch/SDCH dans Accept-Encoding, simples ou multiples ; modification de ClientToProxyConnection, ProxyUtils et ProxyUtilsTest.",
+      "changed_paths_from_first_parent": [
+        "src/main/java/org/littleshoot/proxy/impl/ClientToProxyConnection.java",
+        "src/main/java/org/littleshoot/proxy/impl/ProxyUtils.java",
+        "src/test/java/org/littleshoot/proxy/impl/ProxyUtilsTest.java"
+      ],
+      "pom": {
+        "path": "pom.xml",
+        "git_blob": "98e0c0c69383ea428b06984fcfc5469da5ac1f45",
+        "project_version": "1.1.2-SNAPSHOT",
+        "netty_default_version": "4.0.42.Final",
+        "netty_4_1_profile_version_not_activated": "4.1.6.Final"
+      },
+      "class_sources": [
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "path": "src/test/java/org/littleshoot/proxy/impl/ProxyUtilsTest.java",
+          "declared_package": "org.littleshoot.proxy.impl",
+          "top_level_type": "ProxyUtilsTest",
+          "present": true,
+          "git_blob": "867e7d9e5f5dfac35fb749e6ff716344c0ba24fa",
+          "test_annotations_indicative": 7
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "path": "src/test/java/org/littleshoot/proxy/impl/ProxyToServerConnectionUtilsTest.java",
+          "declared_package": "org.littleshoot.proxy.impl",
+          "top_level_type": "ProxyToServerConnectionUtilsTest",
+          "present": true,
+          "git_blob": "f9187fdb008fff294afa7e393999a276f8b04642",
+          "test_annotations_indicative": 1
+        },
+        {
+          "classname": "org.littleshoot.proxy.StopProxyTest",
+          "path": "src/test/java/org/littleshoot/proxy/StopProxyTest.java",
+          "declared_package": "org.littleshoot.proxy",
+          "top_level_type": "StopProxyTest",
+          "present": true,
+          "git_blob": "1a37081b5eae7c96750832aaef5b6d0a68154941",
+          "test_annotations_indicative": 2
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "path": "src/test/java/org/littleshoot/proxy/DirectRequestTest.java",
+          "declared_package": "org.littleshoot.proxy",
+          "top_level_type": "DirectRequestTest",
+          "present": true,
+          "git_blob": "c5324e37c68190eb5942ab2dfd19e8b50f2c64cc",
+          "test_annotations_indicative": 3
+        },
+        {
+          "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+          "path": "src/test/java/org/littleshoot/proxy/ProxyHeadersTest.java",
+          "declared_package": "org.littleshoot.proxy",
+          "top_level_type": "ProxyHeadersTest",
+          "present": true,
+          "git_blob": "7783f2c66cadcdac37fd10d8b1e145dfef33a379",
+          "test_annotations_indicative": 1
+        }
+      ],
+      "test_annotations_indicative_total": 14
+    },
+    {
+      "order": 2,
+      "run_id": "lp-20261101-02-2371cd7",
+      "commit_sha": "2371cd74fb6452d532d0d7dba78482c7d7557eee",
+      "first_parent_sha": "dfdb37536891062c4d0364f590fd7af878461961",
+      "other_parent_sha": "4ab98298795ea60bd58205d6551e63f7e14a4034",
+      "comparison_change_base": "dfdb37536891062c4d0364f590fd7af878461961",
+      "first_parent_verified": true,
+      "change_from_first_parent": "Ajout de withAllowRequestToOriginServer et du contrôle associé ; nouvelle méthode dans DirectRequestTest.",
+      "changed_paths_from_first_parent": [
+        "src/main/java/org/littleshoot/proxy/HttpProxyServerBootstrap.java",
+        "src/main/java/org/littleshoot/proxy/impl/ClientToProxyConnection.java",
+        "src/main/java/org/littleshoot/proxy/impl/DefaultHttpProxyServer.java",
+        "src/test/java/org/littleshoot/proxy/DirectRequestTest.java"
+      ],
+      "pom": {
+        "path": "pom.xml",
+        "git_blob": "98e0c0c69383ea428b06984fcfc5469da5ac1f45",
+        "project_version": "1.1.2-SNAPSHOT",
+        "netty_default_version": "4.0.42.Final",
+        "netty_4_1_profile_version_not_activated": "4.1.6.Final"
+      },
+      "class_sources": [
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "path": "src/test/java/org/littleshoot/proxy/impl/ProxyUtilsTest.java",
+          "declared_package": "org.littleshoot.proxy.impl",
+          "top_level_type": "ProxyUtilsTest",
+          "present": true,
+          "git_blob": "867e7d9e5f5dfac35fb749e6ff716344c0ba24fa",
+          "test_annotations_indicative": 7
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "path": "src/test/java/org/littleshoot/proxy/impl/ProxyToServerConnectionUtilsTest.java",
+          "declared_package": "org.littleshoot.proxy.impl",
+          "top_level_type": "ProxyToServerConnectionUtilsTest",
+          "present": true,
+          "git_blob": "f9187fdb008fff294afa7e393999a276f8b04642",
+          "test_annotations_indicative": 1
+        },
+        {
+          "classname": "org.littleshoot.proxy.StopProxyTest",
+          "path": "src/test/java/org/littleshoot/proxy/StopProxyTest.java",
+          "declared_package": "org.littleshoot.proxy",
+          "top_level_type": "StopProxyTest",
+          "present": true,
+          "git_blob": "1a37081b5eae7c96750832aaef5b6d0a68154941",
+          "test_annotations_indicative": 2
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "path": "src/test/java/org/littleshoot/proxy/DirectRequestTest.java",
+          "declared_package": "org.littleshoot.proxy",
+          "top_level_type": "DirectRequestTest",
+          "present": true,
+          "git_blob": "5eeeea1a8501c1f18d07ef6015abc8d02aecedbf",
+          "test_annotations_indicative": 4
+        },
+        {
+          "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+          "path": "src/test/java/org/littleshoot/proxy/ProxyHeadersTest.java",
+          "declared_package": "org.littleshoot.proxy",
+          "top_level_type": "ProxyHeadersTest",
+          "present": true,
+          "git_blob": "7783f2c66cadcdac37fd10d8b1e145dfef33a379",
+          "test_annotations_indicative": 1
+        }
+      ],
+      "test_annotations_indicative_total": 15
+    },
+    {
+      "order": 3,
+      "run_id": "lp-20261101-03-43ee962",
+      "commit_sha": "43ee962b0bb8f107409943670d49def683c2c082",
+      "first_parent_sha": "2371cd74fb6452d532d0d7dba78482c7d7557eee",
+      "other_parent_sha": "a01674b68a8317589117a4a8d05a0ac6a44bdc1d",
+      "comparison_change_base": "2371cd74fb6452d532d0d7dba78482c7d7557eee",
+      "first_parent_verified": true,
+      "change_from_first_parent": "Netty par défaut passe de 4.0.42.Final à 4.0.44.Final ; le profil non activé netty-4.1 passe de 4.1.6.Final à 4.1.8.Final. ProxyHeadersTest retire l'attente Transfer-Encoding: identity liée à l'ancien comportement Netty.",
+      "changed_paths_from_first_parent": [
+        "pom.xml",
+        "src/test/java/org/littleshoot/proxy/ProxyHeadersTest.java"
+      ],
+      "pom": {
+        "path": "pom.xml",
+        "git_blob": "713c65e6ce1df48fd4cb8d821ff98babc45901d4",
+        "project_version": "1.1.2-SNAPSHOT",
+        "netty_default_version": "4.0.44.Final",
+        "netty_4_1_profile_version_not_activated": "4.1.8.Final"
+      },
+      "class_sources": [
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "path": "src/test/java/org/littleshoot/proxy/impl/ProxyUtilsTest.java",
+          "declared_package": "org.littleshoot.proxy.impl",
+          "top_level_type": "ProxyUtilsTest",
+          "present": true,
+          "git_blob": "867e7d9e5f5dfac35fb749e6ff716344c0ba24fa",
+          "test_annotations_indicative": 7
+        },
+        {
+          "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "path": "src/test/java/org/littleshoot/proxy/impl/ProxyToServerConnectionUtilsTest.java",
+          "declared_package": "org.littleshoot.proxy.impl",
+          "top_level_type": "ProxyToServerConnectionUtilsTest",
+          "present": true,
+          "git_blob": "f9187fdb008fff294afa7e393999a276f8b04642",
+          "test_annotations_indicative": 1
+        },
+        {
+          "classname": "org.littleshoot.proxy.StopProxyTest",
+          "path": "src/test/java/org/littleshoot/proxy/StopProxyTest.java",
+          "declared_package": "org.littleshoot.proxy",
+          "top_level_type": "StopProxyTest",
+          "present": true,
+          "git_blob": "1a37081b5eae7c96750832aaef5b6d0a68154941",
+          "test_annotations_indicative": 2
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "path": "src/test/java/org/littleshoot/proxy/DirectRequestTest.java",
+          "declared_package": "org.littleshoot.proxy",
+          "top_level_type": "DirectRequestTest",
+          "present": true,
+          "git_blob": "5eeeea1a8501c1f18d07ef6015abc8d02aecedbf",
+          "test_annotations_indicative": 4
+        },
+        {
+          "classname": "org.littleshoot.proxy.ProxyHeadersTest",
+          "path": "src/test/java/org/littleshoot/proxy/ProxyHeadersTest.java",
+          "declared_package": "org.littleshoot.proxy",
+          "top_level_type": "ProxyHeadersTest",
+          "present": true,
+          "git_blob": "40c85f17e221363c3d1ecdd6473f57ea1b1e2416",
+          "test_annotations_indicative": 1
+        }
+      ],
+      "test_annotations_indicative_total": 15
+    }
+  ],
+  "declared_pom_configuration": {
+    "coordinates": "org.littleshoot:littleproxy:1.1.2-SNAPSHOT",
+    "java_source": "1.7",
+    "java_target": "1.7",
+    "minimum_maven_declared": "3.0.4",
+    "modules_declared": [],
+    "compiler_plugin": "3.6.0",
+    "surefire_plugin": "2.19.1",
+    "surefire_arg_line": "-Xmx1g -XX:MaxPermSize=256m",
+    "explicitly_activated_profiles": [],
+    "profiles_not_to_activate_for_this_batch": [
+      "release",
+      "netty-4.1"
+    ],
+    "dependencies_common_to_three_versions": {
+      "com.google.guava:guava": "18.0",
+      "commons-cli:commons-cli": "1.3.1",
+      "org.apache.commons:commons-lang3": "3.4",
+      "junit:junit": "4.12",
+      "org.hamcrest:hamcrest-core": "1.3",
+      "org.hamcrest:hamcrest-library": "1.3",
+      "org.eclipse.jetty:jetty-server": "8.1.17.v20150415",
+      "org.mockito:mockito-core": "2.3.0",
+      "org.mock-server:mockserver-netty": "3.10.4",
+      "org.seleniumhq.selenium:selenium-java": "2.53.1",
+      "log4j:log4j": "1.2.17",
+      "org.apache.httpcomponents:httpclient": "4.5.2",
+      "com.barchart.udt:barchart-udt-bundle": "2.3.0",
+      "org.littleshoot:dnssec4j": "0.1.6",
+      "dnsjava:dnsjava": "2.1.7",
+      "org.slf4j:slf4j-log4j12": "1.7.21",
+      "org.slf4j:slf4j-api": "1.7.21",
+      "org.apache.commons:commons-exec": "1.3"
+    },
+    "note": "Netty est géré par la propriété de chaque version. Ces valeurs sont celles du POM lu ; aucune résolution Maven effective n'a été lancée pour ce protocole."
+  },
+  "execution": {
+    "repository": "data/processed/workspaces/2026-11-01/LittleProxy",
+    "registry": "data/processed/prospective.sqlite",
+    "output_dir": "data/processed/maven-runs/2026-11-01",
+    "same_repository_path_as_existing_history": false,
+    "timeout_seconds": 300,
+    "java_home": "data/processed/tools/temurin8/jdk8u504-b01",
+    "jdk_version": "8.0.504+1",
+    "jdk_archive_sha256": "ea43d46ede95b51e44a12c66711706cddc762e0a766c54bccea18954e902b2aa",
+    "maven_version_planned": "3.9.10",
+    "java_max_heap_mb": 512,
+    "heap_delivery": "JAVA_TOOL_OPTIONS enfant, options existantes préservées, environnement parent inchangé",
+    "heap_limit_caveat": "Le POM conserve un -Xmx1g explicite pour Surefire ; l'option d'environnement 512 ne certifie pas à elle seule le plafond effectif de chaque JVM forkée.",
+    "record_decision": true,
+    "change_base_rule": "Premier parent complet du commit cible, indiqué dans runs[].comparison_change_base",
+    "comparison_seed": 20261101,
+    "baseline_ordering_applied_to_surefire": false,
+    "model_used": false,
+    "ci_attestation": false,
+    "required_sequence": [
+      "Vérifier la préservation des quatre captures et de la décision préexistantes ; ne jamais modifier le checkout de l'ancien dossier du 31 octobre.",
+      "Créer un clone de travail d'expérience séparé sous data/processed/workspaces/2026-11-01/LittleProxy, sans modifier les données brutes.",
+      "Pour chaque version, préparer le checkout exact puis nettoyer uniquement target/ du nouveau clone, après archivage vérifié des XML et absence de processus/run actif, avant begin ; ne modifier ni POM ni sources.",
+      "Appeler le runner avec les cinq noms qualifiés, record-decision, change-base, comparison-seed, délai et option heap.",
+      "Valider et commiter la décision, ses variables, le diff et les cinq ordres avant le marqueur executor puis avant Maven.",
+      "Après arrêt, collecter les XML et conserver journaux, provenance, heures UTC et empreintes.",
+      "Après les trois tentatives, conserver le nouveau clone, les bases, XML archivés et journaux ; l'ancien clone du 31 octobre est resté à son HEAD initial."
+    ],
+    "new_isolated_repository": true,
+    "same_repository_path_for_three_batch_runs": true,
+    "experiment_history_start": "Sans historique au nouveau chemin ; au plus 0, 1 puis 2 groupes antérieurs admissibles par classe, selon les résultats réellement collectés."
+  },
+  "preservation": {
+    "expected_existing_runs_before_batch": 4,
+    "expected_existing_decisions_before_batch": 1,
+    "counts_source": "État existant déclaré lors de la définition de ce lot ; recoupement avant/après à effectuer par l'exécution principale.",
+    "preserve_existing_runs_and_decisions": true,
+    "no_reinitialization_of_existing_registry": true,
+    "no_retroactive_decision_insertion": true,
+    "no_rewriting_historical_ci_dates": true,
+    "preserve_raw_data_and_git_archive": true,
+    "no_test_fault_injection": true,
+    "no_pom_or_test_source_changes": true,
+    "stale_xml_rule": "Après sauvegarde et vérification des preuves XML précédentes et absence de run/processus actif, nettoyer seulement target/ du nouveau clone avant begin pour forcer une compilation propre et éviter les rapports périmés. Ne jamais nettoyer les archives du collecteur, les journaux ou l'ancien clone. finish reste conservateur : une collecte refusée n'est pas maquillée en succès.",
+    "interruption_rule": "Arrêt non confirmé : run actif et manual_cleanup_required ; aucun XML partiel importé ; pas de nouvelle tentative concurrente.",
+    "original_working_repository": "data/processed/workspaces/2026-10-31/LittleProxy",
+    "original_working_head_must_remain": "70edbe1c502d79449fb5ceb9d00cca6a0759d56f",
+    "original_working_copy_must_not_be_checked_out": true
+  },
+  "history": {
+    "policy_version": "prospective-class-history-v1",
+    "same_project": true,
+    "same_exact_repository_path": true,
+    "cutoff": "begun_at du run cible, horodatage réel non fourni arbitrairement",
+    "comparison": "observed_available_at strictement antérieur au cutoff, égalité exclue",
+    "source_states": [
+      "finished_with_reports"
+    ],
+    "current_run_excluded": true,
+    "eligible_class_group": "Une seule observation de la classe dans le run historique, avec au moins une méthode déclarée non ignorée ; répétitions et groupes entièrement ignorés restent exclus avec motif.",
+    "duration_meaning": "Somme des durées XML des testcases connues, distincte de la durée Maven et du temps de CI.",
+    "no_history_values": {
+      "history_count": 0,
+      "failed_history_count": 0,
+      "failure_rate": null,
+      "mean_duration_seconds": null
+    },
+    "local_vs_git_chronology": "Les trois anciennes versions sont rejouées dans l'ordre de leurs premiers parents, dans un nouveau clone d'expérience. Les quatre captures préexistantes de commits Git plus récents restent préservées mais exclues de cet historique par le chemin différent. Les dates réelles de collecte sont celles de novembre 2026 : aucun backtest certifié ni job Travis de 2017 n'est reconstitué.",
+    "preexisting_runs_are_history_sources": false,
+    "preexisting_history_exclusion_reason": "Le nouveau chemin de dépôt diffère du chemin des quatre captures antérieures ; le filtre same-exact-repository-path de la politique v1 les exclut, même si elles restent dans le registre.",
+    "maximum_eligible_groups_per_class_before_each_run": [
+      0,
+      1,
+      2
+    ],
+    "expected_counts_require_admissible_prior_class_groups": true
+  },
+  "baselines": [
+    {
+      "name": "selector_declared",
+      "definition": "Ordre exact de candidate_classes, sans prétendre être l'ordre Surefire observé."
+    },
+    {
+      "name": "random_seeded",
+      "definition": "Tri croissant des classes par SHA-256 du JSON canonique [20261101, classname], encodé UTF-8 ; ex aequo par position du sélecteur.",
+      "canonical_json": "json.dumps([seed, classname], ensure_ascii=False, sort_keys=True, separators=(',', ':'), allow_nan=False)",
+      "global_rng_used": false
+    },
+    {
+      "name": "history_failure_first",
+      "definition": "Classes ayant au moins un échec historique admissible d'abord (failed_history_count > 0), puis les autres ; aucune priorité supplémentaire selon le nombre ou la récence.",
+      "ties": "Ordre du sélecteur."
+    },
+    {
+      "name": "short_history_duration_first",
+      "definition": "mean_duration_seconds connue croissante, puis durées inconnues NULL.",
+      "ties": "Ordre du sélecteur."
+    },
+    {
+      "name": "changed_name_proximity_first",
+      "definition": "Score maximal de Jaccard entre les ensembles de tokens du nom simple de la classe et de chaque basename Java modifié, tri décroissant.",
+      "source": "Diff exact premier parent -> commit cible, fichiers Java de production ET de test ; renommages représentés suppression+ajout.",
+      "normalization": "Retirer .java côté fichier puis le suffixe terminal Test ou Tests des deux côtés ; appliquer la regex des tokens, mettre en minuscules et dédupliquer.",
+      "token_regex": "[A-Z]+(?=[A-Z][a-z]|[^A-Za-z]|$)|[A-Z]?[a-z]+|[0-9]+",
+      "jaccard": "taille(intersection)/taille(union), score 0 si aucun fichier Java pertinent ou aucun token partagé",
+      "ties": "Ordre du sélecteur.",
+      "limitation": "Heuristique de nom, incluant les tests modifiés eux-mêmes ; aucune preuve de dépendance, de couverture ou de causalité."
+    }
+  ],
+  "comparison_plan": {
+    "policy_version": "local-comparison-plan-v1",
+    "diff_options": [
+      "--no-ext-diff",
+      "--no-textconv",
+      "--no-renames",
+      "--diff-algorithm=myers"
+    ],
+    "all_orders_frozen_before_process_start": true,
+    "feature_snapshot_includes_history_lineage": true
+  },
+  "evaluation": {
+    "policy_version": "recorded-class-order-simulation-v1",
+    "population": "Exactement les cinq classes déclarées, dans chacun des trois run_id préenregistrés ; aucun sous-ensemble choisi après lecture des issues.",
+    "requires_valid_preexecution_plan_and_supervised_chronology": true,
+    "outcome": "Échec de classe si failures > 0 ou errors > 0 ; code de sortie Maven conservé séparément.",
+    "coverage_required": "Run finished_with_reports, chaque classe présente exactement une fois, pas de classe inattendue, au moins une méthode déclarée non ignorée par classe.",
+    "invalid_coverage": "Statut non évaluable, métriques globales absentes/NULL et motifs missing/unexpected/repeated/all_skipped conservés ; ne pas réduire silencieusement la population.",
+    "metrics": [
+      {
+        "name": "recall_at_k",
+        "k": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "definition": "Nombre de classes échouées parmi les k premières de l'ordre simulé / nombre total de classes échouées dans la cohorte du run.",
+        "without_failed_class": null
+      },
+      {
+        "name": "first_failing_class_rank",
+        "definition": "Premier rang 1-based d'une classe échouée dans l'ordre simulé.",
+        "without_failed_class": null
+      },
+      {
+        "name": "reported_duration_prefix_to_first_failure_seconds",
+        "definition": "Somme finie des durées XML des classes jusqu'à la première classe échouée incluse, seulement si toutes les durées du préfixe sont connues.",
+        "without_failed_class": null,
+        "wall_clock_gain": false
+      }
+    ],
+    "apfd": null,
+    "apfd_reason": "Aucune correspondance vers des fautes distinctes ; ne pas assimiler classes échouées et bugs.",
+    "report_all_planned_runs_including_failures_and_aborts": true,
+    "no_outcome_based_baseline_tuning": true,
+    "no_best_order_claim_without_defined_evidence": true,
+    "actual_execution_order_measured": false,
+    "training_enabled": false,
+    "trained_model_evaluated": false
+  },
+  "limitations": [
+    "Nouveaux lancements locaux d'anciens codes en 2026, pas anciennes exécutions Travis ni fins CI reconstituées.",
+    "Trois versions et cinq classes ne constituent pas un jeu d'entraînement validé ni une preuve de généralisation.",
+    "Les méthodes statiquement comptées ne sont pas des résultats observés ; XML et rapports décideront des compteurs réels.",
+    "Les classes ajoutées démarrent des proxys/MockServer locaux et des threads, avec ressources et temps de démarrage ; trafic HTTP explicite loopback, pas certification de tout accès réseau des dépendances.",
+    "Les téléchargements Maven, compilation, fixtures, forks et cache froid/chaud empêchent de lire les durées comme un gain TestRank.",
+    "Les cinq permutations sont simulées après réception des issues à partir d'ordres figés avant Maven ; elles ne changent pas l'ordre réel de Surefire.",
+    "Zéro échec observé n'est pas une réussite prédictive ; les métriques de détection correspondantes restent NULL.",
+    "Un futur jeu temporel doit définir sa population, ses dates de disponibilité et ses séparations en regroupant les mêmes commits ; ce petit lot n'autorise aucune annonce de train/test validés.",
+    "L'absence initiale d'historique est un cold start de variables, pas un cache Maven froid. Le cache de dépendances peut rester partagé et chaud, même avec target/ nettoyé entre versions."
+  ],
+  "amendments": "Après lancement, conserver ces deux fichiers de préenregistrement et documenter tout écart dans un bilan séparé et daté, sans réécrire le plan d'après les résultats.",
+  "preregistration_revision_note": "Avant le premier Maven du lot : isolation du dépôt d'expérience dans un nouveau chemin le 1er novembre, pour exclure l'historique des quatre captures préexistantes. Cohorte, commits, run_id et graine inchangés."
+}

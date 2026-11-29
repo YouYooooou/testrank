@@ -1,0 +1,133 @@
+{
+  "verified_at_utc": "2026-11-08T12:01:49.363452+00:00",
+  "method": "Independent stdlib SQL/hash/interval-overlap graph connected components; no production imports or fitting",
+  "input_sha256": {
+    "snapshot": "b7ed922f35c33829e863a899ba9a2632ab8fc03efb5f041b946eb281a3db1c44",
+    "protocol": "734177629703bdebe3db8d29dca79b6925cfc037de22ac92b049f16747d27abe",
+    "result": "019a2f1e8b86d1707a41e01d1d8368d79ae1f9f9b7c1f21a4aeebb36d2797c40",
+    "qualification": "171b2038f2d7a1c1e4227d1bd353e8fdd558a9b9b7bf21be41c61cd30af1f190"
+  },
+  "support": {
+    "train": {
+      "rows": 10,
+      "groups": 2,
+      "runs": 2,
+      "components": 2,
+      "positive_rows": 2,
+      "negative_rows": 8,
+      "positive_groups": 2,
+      "projects": [
+        "adamfisk@LittleProxy"
+      ]
+    },
+    "validation": {
+      "rows": 5,
+      "groups": 1,
+      "runs": 1,
+      "components": 1,
+      "positive_rows": 1,
+      "negative_rows": 4,
+      "positive_groups": 1,
+      "projects": [
+        "adamfisk@LittleProxy"
+      ]
+    },
+    "test": {
+      "rows": 114,
+      "groups": 5,
+      "runs": 8,
+      "components": 1,
+      "positive_rows": 1,
+      "negative_rows": 113,
+      "positive_groups": 1,
+      "projects": [
+        "neuland@jade4j"
+      ]
+    }
+  },
+  "allocation": {
+    "train": 2,
+    "validation": 1,
+    "test": 1
+  },
+  "component_bounds_ns": [
+    {
+      "start_ns": 1793535900731889900,
+      "end_ns": 1793536032235217000,
+      "group_keys": [
+        "503633a5ee7fb57c545191ff170584b036823b76e20901b2095409717e180363"
+      ],
+      "component_id": 0,
+      "partition": "train"
+    },
+    {
+      "start_ns": 1793536177091654900,
+      "end_ns": 1793536222208398000,
+      "group_keys": [
+        "d782c9c6ecd50e7baae1d612973c21fb2b94f98f199d51ebe63a8953f913b428"
+      ],
+      "component_id": 1,
+      "partition": "train"
+    },
+    {
+      "start_ns": 1793536315264647000,
+      "end_ns": 1793536375716425000,
+      "group_keys": [
+        "12d99470b1362fa0f0e542ded0122237e17b3257b17b98183ea3df5d262c2ef4"
+      ],
+      "component_id": 2,
+      "partition": "validation"
+    },
+    {
+      "start_ns": 1793812741821066000,
+      "end_ns": 1794137474742953000,
+      "group_keys": [
+        "8f70a3b3a0f4d029f52e8d9c32e942a5767c194af2c9dbaeff83d976c3d6f697",
+        "4600ade28616b5e479640f9d85148a2925140735e908fee7861f3c1e211f8cb6",
+        "71fd8bacbd385105ea47da5cc76c0cafe772d7ad432e38f120a21b73b7c0bea8",
+        "fff2bbee3432888fb6716942d6be201e8661d06143fb008f0b04dfbe2aed43da",
+        "b8675bfcc102d404a5fe0a662b84a34f5d7edb70a990d842a914637f41ee1ce8"
+      ],
+      "component_id": 3,
+      "partition": "test"
+    }
+  ],
+  "boundaries": [
+    {
+      "before": "train",
+      "after": "validation",
+      "earlier_last_available_ns": 1793536222208398000,
+      "later_first_cutoff_ns": 1793536315264647000,
+      "strictly_before": true
+    },
+    {
+      "before": "validation",
+      "after": "test",
+      "earlier_last_available_ns": 1793536375716425000,
+      "later_first_cutoff_ns": 1793812741821066000,
+      "strictly_before": true
+    }
+  ],
+  "assigned_rows": 129,
+  "excluded_rows": 11,
+  "preserved_feature_vectors": 129,
+  "contributing_history_edges_verified": 234,
+  "same_partition_history_edges": 224,
+  "legacy_supervised_sources": [
+    "lp-20261101-01-dfdb375",
+    "lp-20261101-02-2371cd7"
+  ],
+  "support_failures": [
+    "train:insufficient_groups",
+    "validation:insufficient_groups",
+    "validation:insufficient_positive_groups",
+    "test:insufficient_positive_groups"
+  ],
+  "snapshot_and_result_unchanged": true,
+  "training_ready": false,
+  "limits": [
+    "This is retrospective preparation with progressive history, not a blind holdout.",
+    "The input qualification and XML attestations come from the separately verified Nov 8 collection.",
+    "No model training, tuning, predictive metric or CI speedup is tested here."
+  ]
+}

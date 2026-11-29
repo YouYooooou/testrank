@@ -1,0 +1,2000 @@
+{
+  "schema_version": 1,
+  "kind": "static_source_review_not_collection_protocol",
+  "reviewed_at_utc": "2026-11-04T10:58:58.668616+00:00",
+  "client_date": "2026-11-04",
+  "project": "neuland@jade4j",
+  "archive": "data/raw/rtptorrent/MSR2/repo/neuland@jade4j",
+  "source_reads": {
+    "method": "immutable commit, root-tree and selected blob objects individually rehashed with their Git SHA-1 headers; path mappings read with ls-tree; raw-content SHA-256 recorded",
+    "git_version": "git version 2.48.1.windows.1",
+    "base_arguments": [
+      "git",
+      "--no-optional-locks",
+      "--no-replace-objects",
+      "-c",
+      "protocol.allow=never",
+      "--git-dir=data/raw/rtptorrent/MSR2/repo/neuland@jade4j"
+    ],
+    "child_environment_overrides": {
+      "GIT_NO_REPLACE_OBJECTS": "1",
+      "GIT_NO_LAZY_FETCH": "1",
+      "GIT_ALLOW_PROTOCOL": "",
+      "GIT_TERMINAL_PROMPT": "0"
+    },
+    "network_protocols_allowed": [],
+    "read_commands": [
+      [
+        "cat-file",
+        "-t",
+        "12a7ee75382229da9019c878e821189a73c56a3f"
+      ],
+      [
+        "cat-file",
+        "commit",
+        "12a7ee75382229da9019c878e821189a73c56a3f"
+      ],
+      [
+        "ls-tree",
+        "-r",
+        "-z",
+        "--full-tree",
+        "12a7ee75382229da9019c878e821189a73c56a3f"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "873a157e22fc8b2c3877fe151c38d6877bd71196"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "873a157e22fc8b2c3877fe151c38d6877bd71196"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "cdad8ae81e153f11d5e38345934dd9122bf81333"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "cdad8ae81e153f11d5e38345934dd9122bf81333"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "bb4e5746ee5a735b406c1273cba222bd33a83951"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "bb4e5746ee5a735b406c1273cba222bd33a83951"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "b7ee7d8ab22382e6b91305eda10c7370486e003b"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "b7ee7d8ab22382e6b91305eda10c7370486e003b"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "05779b2d47c872d26da0609d120933e43010bbf2"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "05779b2d47c872d26da0609d120933e43010bbf2"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "6b6064af30a7515df769d6499e94010e72aaaeca"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "6b6064af30a7515df769d6499e94010e72aaaeca"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "2dfc5fbb2c684d6243450316a0c679baa9e4facc"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "2dfc5fbb2c684d6243450316a0c679baa9e4facc"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "985646a342e2791d4f54ffc4d9ddf59359fc011f"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "985646a342e2791d4f54ffc4d9ddf59359fc011f"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "5ec464dce5a6850cce9d764d65a463a42ca90be2"
+      ],
+      [
+        "cat-file",
+        "commit",
+        "5ec464dce5a6850cce9d764d65a463a42ca90be2"
+      ],
+      [
+        "ls-tree",
+        "-r",
+        "-z",
+        "--full-tree",
+        "5ec464dce5a6850cce9d764d65a463a42ca90be2"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "873a157e22fc8b2c3877fe151c38d6877bd71196"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "873a157e22fc8b2c3877fe151c38d6877bd71196"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "cdad8ae81e153f11d5e38345934dd9122bf81333"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "cdad8ae81e153f11d5e38345934dd9122bf81333"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "bb4e5746ee5a735b406c1273cba222bd33a83951"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "bb4e5746ee5a735b406c1273cba222bd33a83951"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "b7ee7d8ab22382e6b91305eda10c7370486e003b"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "b7ee7d8ab22382e6b91305eda10c7370486e003b"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "05779b2d47c872d26da0609d120933e43010bbf2"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "05779b2d47c872d26da0609d120933e43010bbf2"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "6b6064af30a7515df769d6499e94010e72aaaeca"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "6b6064af30a7515df769d6499e94010e72aaaeca"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "2dfc5fbb2c684d6243450316a0c679baa9e4facc"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "2dfc5fbb2c684d6243450316a0c679baa9e4facc"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "985646a342e2791d4f54ffc4d9ddf59359fc011f"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "985646a342e2791d4f54ffc4d9ddf59359fc011f"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "bb914e57b23e0fd5485f5b971a711fe103839335"
+      ],
+      [
+        "cat-file",
+        "commit",
+        "bb914e57b23e0fd5485f5b971a711fe103839335"
+      ],
+      [
+        "ls-tree",
+        "-r",
+        "-z",
+        "--full-tree",
+        "bb914e57b23e0fd5485f5b971a711fe103839335"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "7abd4dc4b04a433f14546e476ecec79f90d6d114"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "7abd4dc4b04a433f14546e476ecec79f90d6d114"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "cdad8ae81e153f11d5e38345934dd9122bf81333"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "cdad8ae81e153f11d5e38345934dd9122bf81333"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "bb4e5746ee5a735b406c1273cba222bd33a83951"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "bb4e5746ee5a735b406c1273cba222bd33a83951"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "b7ee7d8ab22382e6b91305eda10c7370486e003b"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "b7ee7d8ab22382e6b91305eda10c7370486e003b"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "05779b2d47c872d26da0609d120933e43010bbf2"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "05779b2d47c872d26da0609d120933e43010bbf2"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "6b6064af30a7515df769d6499e94010e72aaaeca"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "6b6064af30a7515df769d6499e94010e72aaaeca"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "2dfc5fbb2c684d6243450316a0c679baa9e4facc"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "2dfc5fbb2c684d6243450316a0c679baa9e4facc"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "985646a342e2791d4f54ffc4d9ddf59359fc011f"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "985646a342e2791d4f54ffc4d9ddf59359fc011f"
+      ],
+      [
+        "--version"
+      ],
+      [
+        "ls-tree",
+        "-r",
+        "-z",
+        "--full-tree",
+        "12a7ee75382229da9019c878e821189a73c56a3f"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "12a7ee75382229da9019c878e821189a73c56a3f"
+      ],
+      [
+        "cat-file",
+        "commit",
+        "12a7ee75382229da9019c878e821189a73c56a3f"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "b7fb486827566ab40801e33c2d898636f6b0734e"
+      ],
+      [
+        "cat-file",
+        "tree",
+        "b7fb486827566ab40801e33c2d898636f6b0734e"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "873a157e22fc8b2c3877fe151c38d6877bd71196"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "873a157e22fc8b2c3877fe151c38d6877bd71196"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "985646a342e2791d4f54ffc4d9ddf59359fc011f"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "985646a342e2791d4f54ffc4d9ddf59359fc011f"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "cdad8ae81e153f11d5e38345934dd9122bf81333"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "cdad8ae81e153f11d5e38345934dd9122bf81333"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "bb4e5746ee5a735b406c1273cba222bd33a83951"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "bb4e5746ee5a735b406c1273cba222bd33a83951"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "b7ee7d8ab22382e6b91305eda10c7370486e003b"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "b7ee7d8ab22382e6b91305eda10c7370486e003b"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "05779b2d47c872d26da0609d120933e43010bbf2"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "05779b2d47c872d26da0609d120933e43010bbf2"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "6b6064af30a7515df769d6499e94010e72aaaeca"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "6b6064af30a7515df769d6499e94010e72aaaeca"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "2dfc5fbb2c684d6243450316a0c679baa9e4facc"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "2dfc5fbb2c684d6243450316a0c679baa9e4facc"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "d033e9bce05186b62d6f1a074e6e73dfb2ce6ce3"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "d033e9bce05186b62d6f1a074e6e73dfb2ce6ce3"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "ef280b5d651f4b6ca684a561c30d638ea6756a4c"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "ef280b5d651f4b6ca684a561c30d638ea6756a4c"
+      ],
+      [
+        "ls-tree",
+        "-r",
+        "-z",
+        "--full-tree",
+        "5ec464dce5a6850cce9d764d65a463a42ca90be2"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "5ec464dce5a6850cce9d764d65a463a42ca90be2"
+      ],
+      [
+        "cat-file",
+        "commit",
+        "5ec464dce5a6850cce9d764d65a463a42ca90be2"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "c2261ddc2ebcbff43aa7fdc813f0ed36ed9e157e"
+      ],
+      [
+        "cat-file",
+        "tree",
+        "c2261ddc2ebcbff43aa7fdc813f0ed36ed9e157e"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "873a157e22fc8b2c3877fe151c38d6877bd71196"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "873a157e22fc8b2c3877fe151c38d6877bd71196"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "985646a342e2791d4f54ffc4d9ddf59359fc011f"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "985646a342e2791d4f54ffc4d9ddf59359fc011f"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "cdad8ae81e153f11d5e38345934dd9122bf81333"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "cdad8ae81e153f11d5e38345934dd9122bf81333"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "bb4e5746ee5a735b406c1273cba222bd33a83951"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "bb4e5746ee5a735b406c1273cba222bd33a83951"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "b7ee7d8ab22382e6b91305eda10c7370486e003b"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "b7ee7d8ab22382e6b91305eda10c7370486e003b"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "05779b2d47c872d26da0609d120933e43010bbf2"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "05779b2d47c872d26da0609d120933e43010bbf2"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "6b6064af30a7515df769d6499e94010e72aaaeca"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "6b6064af30a7515df769d6499e94010e72aaaeca"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "2dfc5fbb2c684d6243450316a0c679baa9e4facc"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "2dfc5fbb2c684d6243450316a0c679baa9e4facc"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "d033e9bce05186b62d6f1a074e6e73dfb2ce6ce3"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "d033e9bce05186b62d6f1a074e6e73dfb2ce6ce3"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "ef280b5d651f4b6ca684a561c30d638ea6756a4c"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "ef280b5d651f4b6ca684a561c30d638ea6756a4c"
+      ],
+      [
+        "ls-tree",
+        "-r",
+        "-z",
+        "--full-tree",
+        "bb914e57b23e0fd5485f5b971a711fe103839335"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "bb914e57b23e0fd5485f5b971a711fe103839335"
+      ],
+      [
+        "cat-file",
+        "commit",
+        "bb914e57b23e0fd5485f5b971a711fe103839335"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "ad874caaeae3784bfae82f7aebb310d7a0fc5882"
+      ],
+      [
+        "cat-file",
+        "tree",
+        "ad874caaeae3784bfae82f7aebb310d7a0fc5882"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "7abd4dc4b04a433f14546e476ecec79f90d6d114"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "7abd4dc4b04a433f14546e476ecec79f90d6d114"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "985646a342e2791d4f54ffc4d9ddf59359fc011f"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "985646a342e2791d4f54ffc4d9ddf59359fc011f"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "cdad8ae81e153f11d5e38345934dd9122bf81333"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "cdad8ae81e153f11d5e38345934dd9122bf81333"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "bb4e5746ee5a735b406c1273cba222bd33a83951"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "bb4e5746ee5a735b406c1273cba222bd33a83951"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "b7ee7d8ab22382e6b91305eda10c7370486e003b"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "b7ee7d8ab22382e6b91305eda10c7370486e003b"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "05779b2d47c872d26da0609d120933e43010bbf2"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "05779b2d47c872d26da0609d120933e43010bbf2"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "6b6064af30a7515df769d6499e94010e72aaaeca"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "6b6064af30a7515df769d6499e94010e72aaaeca"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "2dfc5fbb2c684d6243450316a0c679baa9e4facc"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "2dfc5fbb2c684d6243450316a0c679baa9e4facc"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "d033e9bce05186b62d6f1a074e6e73dfb2ce6ce3"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "d033e9bce05186b62d6f1a074e6e73dfb2ce6ce3"
+      ],
+      [
+        "cat-file",
+        "-t",
+        "ef280b5d651f4b6ca684a561c30d638ea6756a4c"
+      ],
+      [
+        "cat-file",
+        "blob",
+        "ef280b5d651f4b6ca684a561c30d638ea6756a4c"
+      ]
+    ]
+  },
+  "commits": [
+    {
+      "commit_sha": "12a7ee75382229da9019c878e821189a73c56a3f",
+      "git_tree_sha": "b7fb486827566ab40801e33c2d898636f6b0734e",
+      "parent_shas": [
+        "b1b95a403c12d41ead35e9c050d1336f313d6dbc"
+      ],
+      "first_parent_sha": "b1b95a403c12d41ead35e9c050d1336f313d6dbc",
+      "git_commit_object_sha256": "3db8db0ba2576ce88c12922c076d32c1acc58da2850e55ced0a05f29e7a2fa4d",
+      "pom": {
+        "path": "pom.xml",
+        "blob_sha": "873a157e22fc8b2c3877fe151c38d6877bd71196",
+        "content_sha256": "7f23fb005aaa3dd42bf656f22e05276f18ec38b069ff7616486efe207cfd21e9",
+        "bytes": 8954,
+        "group_id": "de.neuland-bfi",
+        "artifact_id": "jade4j",
+        "version": "1.2.8-SNAPSHOT",
+        "packaging": "jar",
+        "parent": {
+          "group_id": "org.sonatype.oss",
+          "artifact_id": "oss-parent",
+          "version": "7"
+        },
+        "declared_maven_prerequisite": "2.2.1",
+        "modules": [],
+        "root_pom_paths": [
+          "pom.xml"
+        ],
+        "plugins": [
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-compiler-plugin",
+            "version": "3.7.0",
+            "configuration": {
+              "source": "1.6",
+              "target": "1.6"
+            },
+            "executions": []
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-surefire-plugin",
+            "version": "2.20.1",
+            "configuration": {},
+            "executions": []
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-source-plugin",
+            "version": "3.0.1",
+            "configuration": {},
+            "executions": [
+              {
+                "id": "attach-sources",
+                "phase_declared": null,
+                "goals": [
+                  "jar-no-fork"
+                ]
+              }
+            ]
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-javadoc-plugin",
+            "version": "2.10.4",
+            "configuration": {},
+            "executions": [
+              {
+                "id": "attach-javadocs",
+                "phase_declared": null,
+                "goals": [
+                  "jar"
+                ]
+              }
+            ]
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-deploy-plugin",
+            "version": "2.8.2",
+            "configuration": {},
+            "executions": [
+              {
+                "id": "deploy",
+                "phase_declared": "deploy",
+                "goals": [
+                  "deploy"
+                ]
+              }
+            ]
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-clean-plugin",
+            "version": "3.0.0",
+            "configuration": {},
+            "executions": []
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-install-plugin",
+            "version": "2.5.2",
+            "configuration": {},
+            "executions": []
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-jar-plugin",
+            "version": "3.0.2",
+            "configuration": {},
+            "executions": []
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-resources-plugin",
+            "version": "3.0.2",
+            "configuration": {},
+            "executions": []
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-site-plugin",
+            "version": "3.6",
+            "configuration": {},
+            "executions": []
+          }
+        ],
+        "plugin_management": [
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-release-plugin",
+            "version": "2.5.3",
+            "configuration": {
+              "mavenExecutorId": "forked-path",
+              "useReleaseProfile": "false",
+              "arguments": "${arguments} -Psonatype-oss-release"
+            },
+            "executions": []
+          }
+        ],
+        "profiles": [
+          {
+            "id": "release-sign-artifacts",
+            "activation_property": {
+              "name": "performRelease",
+              "value": "true"
+            },
+            "modules": [],
+            "plugins": [
+              {
+                "group_id": "org.apache.maven.plugins",
+                "artifact_id": "maven-gpg-plugin",
+                "version": "1.6",
+                "configuration": {},
+                "executions": [
+                  {
+                    "id": "sign-artifacts",
+                    "phase_declared": "verify",
+                    "goals": [
+                      "sign"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "root_repositories": [],
+        "root_plugin_repositories": [],
+        "dependencies": [
+          {
+            "group_id": "org.apache.commons",
+            "artifact_id": "commons-jexl",
+            "version": "2.1.1",
+            "scope": "compile",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "commons-collections",
+            "artifact_id": "commons-collections",
+            "version": "3.2.2",
+            "scope": "compile",
+            "declared_jar_in_local_cache": true
+          },
+          {
+            "group_id": "commons-io",
+            "artifact_id": "commons-io",
+            "version": "2.4",
+            "scope": "compile",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "org.apache.commons",
+            "artifact_id": "commons-lang3",
+            "version": "3.4",
+            "scope": "compile",
+            "declared_jar_in_local_cache": true
+          },
+          {
+            "group_id": "com.googlecode.concurrentlinkedhashmap",
+            "artifact_id": "concurrentlinkedhashmap-lru",
+            "version": "1.4.2",
+            "scope": "compile",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "com.vladsch.flexmark",
+            "artifact_id": "flexmark-all",
+            "version": "0.28.2",
+            "scope": "compile",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "org.hamcrest",
+            "artifact_id": "hamcrest-all",
+            "version": "1.3",
+            "scope": "test",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "org.assertj",
+            "artifact_id": "assertj-core",
+            "version": "1.7.1",
+            "scope": "test",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "com.google.code.gson",
+            "artifact_id": "gson",
+            "version": "2.5",
+            "scope": "test",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "junit",
+            "artifact_id": "junit",
+            "version": "4.12",
+            "scope": "test",
+            "declared_jar_in_local_cache": true
+          }
+        ],
+        "declared_license_names": [
+          "MIT License"
+        ]
+      },
+      "travis": {
+        "path": ".travis.yml",
+        "blob_sha": "985646a342e2791d4f54ffc4d9ddf59359fc011f",
+        "content_sha256": "e30a2a192ad775ad3190263b6a7a35f02455b90da64346767d3f6ebbffb388a4",
+        "content": "language: java\n\ndist: trusty\nsudo: required\njdk:\n  - oraclejdk9\n  - oraclejdk8\n  - openjdk8\n  - openjdk7\n",
+        "meaning": "declared CI matrix only; no historical execution certified"
+      },
+      "mvn_configuration_paths": [],
+      "submodule_paths": [],
+      "selected_classes": [
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "path": "src/test/java/de/neuland/jade4j/util/ArgumentSplitterTest.java",
+          "blob_sha": "cdad8ae81e153f11d5e38345934dd9122bf81333",
+          "content_sha256": "6c123288a2c6d47be06fffbd4650a1133d84ec58c6cc05fe6dd03aa9ea4d3dfb",
+          "bytes": 4161,
+          "package": "de.neuland.jade4j.util",
+          "declaration_line": 13,
+          "direct_test_methods": [
+            "testSplit",
+            "shouldRecognizeNumberOfParametersWhenUsingDoubleQuotesAndSingleQuotes",
+            "shouldRecognizeDoubleQuotedParameterWhenUsingDoubleQuotesAndSingleQuotes",
+            "shouldRecognizeSingleQuotedParametersWhenUsingDoubleQuotesAndSingleQuotes",
+            "shouldRecognizeBlocksInCurlyBraces"
+          ],
+          "direct_test_method_count": 5,
+          "extends_declared": false,
+          "before_after_annotations": [],
+          "observed_execution": false
+        },
+        {
+          "classname": "de.neuland.jade4j.util.JadeEscapeTest",
+          "path": "src/test/java/de/neuland/jade4j/util/JadeEscapeTest.java",
+          "blob_sha": "bb4e5746ee5a735b406c1273cba222bd33a83951",
+          "content_sha256": "f3072251765017c0c45e93827f4dc134a84933f9b33cdc241bdea46c52df0d69",
+          "bytes": 247,
+          "package": "de.neuland.jade4j.util",
+          "declaration_line": 7,
+          "direct_test_methods": [
+            "testEscape"
+          ],
+          "direct_test_method_count": 1,
+          "extends_declared": false,
+          "before_after_annotations": [],
+          "observed_execution": false
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+          "path": "src/test/java/de/neuland/jade4j/parser/expression/BooleanUtilTest.java",
+          "blob_sha": "b7ee7d8ab22382e6b91305eda10c7370486e003b",
+          "content_sha256": "93cdfa5e5904b5f8ed37f04a1cc16112e9713706991c7b663ae4a4ea9460c243",
+          "bytes": 1139,
+          "package": "de.neuland.jade4j.parser.expression",
+          "declaration_line": 14,
+          "direct_test_methods": [
+            "convert"
+          ],
+          "direct_test_method_count": 1,
+          "extends_declared": false,
+          "before_after_annotations": [],
+          "observed_execution": false
+        }
+      ],
+      "selected_implementation_files": [
+        {
+          "path": "src/main/java/de/neuland/jade4j/util/ArgumentSplitter.java",
+          "blob_sha": "05779b2d47c872d26da0609d120933e43010bbf2",
+          "content_sha256": "a9316223edbd5641058e2e9dbda7f9e66dafcb8f3c0200fca7bf1d7b6028daea",
+          "bytes": 2374
+        },
+        {
+          "path": "src/main/java/de/neuland/jade4j/util/JadeEscape.java",
+          "blob_sha": "6b6064af30a7515df769d6499e94010e72aaaeca",
+          "content_sha256": "3a6d0a83aebba74317d0baca154286f0b30b17c6aee394edfaed1dadc1378b5f",
+          "bytes": 1134
+        },
+        {
+          "path": "src/main/java/de/neuland/jade4j/expression/BooleanUtil.java",
+          "blob_sha": "2dfc5fbb2c684d6243450316a0c679baa9e4facc",
+          "content_sha256": "0185cf239b80342dcfbcb6a8c6f0164bada5d2a8a268bde02ce4491f431ee0ab",
+          "bytes": 865
+        },
+        {
+          "path": "src/main/java/de/neuland/jade4j/util/StringReplacer.java",
+          "blob_sha": "d033e9bce05186b62d6f1a074e6e73dfb2ce6ce3",
+          "content_sha256": "03f9f2922fc972ceed8ba2f3b64b9d39e3dd7e805227e6698f12a2de540c81fc",
+          "bytes": 517
+        },
+        {
+          "path": "src/main/java/de/neuland/jade4j/util/StringReplacerCallback.java",
+          "blob_sha": "ef280b5d651f4b6ca684a561c30d638ea6756a4c",
+          "content_sha256": "9cdcf0130669a32d3784bfa7200e584d2855535b3204e56ffffaab5e081f6cfa",
+          "bytes": 148
+        }
+      ],
+      "static_expected_test_method_annotations": 7
+    },
+    {
+      "commit_sha": "5ec464dce5a6850cce9d764d65a463a42ca90be2",
+      "git_tree_sha": "c2261ddc2ebcbff43aa7fdc813f0ed36ed9e157e",
+      "parent_shas": [
+        "12a7ee75382229da9019c878e821189a73c56a3f"
+      ],
+      "first_parent_sha": "12a7ee75382229da9019c878e821189a73c56a3f",
+      "git_commit_object_sha256": "58fddf3c442f481f72e05c3b632cdf8993bee8a4972a9440874aa69019e0a112",
+      "pom": {
+        "path": "pom.xml",
+        "blob_sha": "873a157e22fc8b2c3877fe151c38d6877bd71196",
+        "content_sha256": "7f23fb005aaa3dd42bf656f22e05276f18ec38b069ff7616486efe207cfd21e9",
+        "bytes": 8954,
+        "group_id": "de.neuland-bfi",
+        "artifact_id": "jade4j",
+        "version": "1.2.8-SNAPSHOT",
+        "packaging": "jar",
+        "parent": {
+          "group_id": "org.sonatype.oss",
+          "artifact_id": "oss-parent",
+          "version": "7"
+        },
+        "declared_maven_prerequisite": "2.2.1",
+        "modules": [],
+        "root_pom_paths": [
+          "pom.xml"
+        ],
+        "plugins": [
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-compiler-plugin",
+            "version": "3.7.0",
+            "configuration": {
+              "source": "1.6",
+              "target": "1.6"
+            },
+            "executions": []
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-surefire-plugin",
+            "version": "2.20.1",
+            "configuration": {},
+            "executions": []
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-source-plugin",
+            "version": "3.0.1",
+            "configuration": {},
+            "executions": [
+              {
+                "id": "attach-sources",
+                "phase_declared": null,
+                "goals": [
+                  "jar-no-fork"
+                ]
+              }
+            ]
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-javadoc-plugin",
+            "version": "2.10.4",
+            "configuration": {},
+            "executions": [
+              {
+                "id": "attach-javadocs",
+                "phase_declared": null,
+                "goals": [
+                  "jar"
+                ]
+              }
+            ]
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-deploy-plugin",
+            "version": "2.8.2",
+            "configuration": {},
+            "executions": [
+              {
+                "id": "deploy",
+                "phase_declared": "deploy",
+                "goals": [
+                  "deploy"
+                ]
+              }
+            ]
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-clean-plugin",
+            "version": "3.0.0",
+            "configuration": {},
+            "executions": []
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-install-plugin",
+            "version": "2.5.2",
+            "configuration": {},
+            "executions": []
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-jar-plugin",
+            "version": "3.0.2",
+            "configuration": {},
+            "executions": []
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-resources-plugin",
+            "version": "3.0.2",
+            "configuration": {},
+            "executions": []
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-site-plugin",
+            "version": "3.6",
+            "configuration": {},
+            "executions": []
+          }
+        ],
+        "plugin_management": [
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-release-plugin",
+            "version": "2.5.3",
+            "configuration": {
+              "mavenExecutorId": "forked-path",
+              "useReleaseProfile": "false",
+              "arguments": "${arguments} -Psonatype-oss-release"
+            },
+            "executions": []
+          }
+        ],
+        "profiles": [
+          {
+            "id": "release-sign-artifacts",
+            "activation_property": {
+              "name": "performRelease",
+              "value": "true"
+            },
+            "modules": [],
+            "plugins": [
+              {
+                "group_id": "org.apache.maven.plugins",
+                "artifact_id": "maven-gpg-plugin",
+                "version": "1.6",
+                "configuration": {},
+                "executions": [
+                  {
+                    "id": "sign-artifacts",
+                    "phase_declared": "verify",
+                    "goals": [
+                      "sign"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "root_repositories": [],
+        "root_plugin_repositories": [],
+        "dependencies": [
+          {
+            "group_id": "org.apache.commons",
+            "artifact_id": "commons-jexl",
+            "version": "2.1.1",
+            "scope": "compile",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "commons-collections",
+            "artifact_id": "commons-collections",
+            "version": "3.2.2",
+            "scope": "compile",
+            "declared_jar_in_local_cache": true
+          },
+          {
+            "group_id": "commons-io",
+            "artifact_id": "commons-io",
+            "version": "2.4",
+            "scope": "compile",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "org.apache.commons",
+            "artifact_id": "commons-lang3",
+            "version": "3.4",
+            "scope": "compile",
+            "declared_jar_in_local_cache": true
+          },
+          {
+            "group_id": "com.googlecode.concurrentlinkedhashmap",
+            "artifact_id": "concurrentlinkedhashmap-lru",
+            "version": "1.4.2",
+            "scope": "compile",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "com.vladsch.flexmark",
+            "artifact_id": "flexmark-all",
+            "version": "0.28.2",
+            "scope": "compile",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "org.hamcrest",
+            "artifact_id": "hamcrest-all",
+            "version": "1.3",
+            "scope": "test",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "org.assertj",
+            "artifact_id": "assertj-core",
+            "version": "1.7.1",
+            "scope": "test",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "com.google.code.gson",
+            "artifact_id": "gson",
+            "version": "2.5",
+            "scope": "test",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "junit",
+            "artifact_id": "junit",
+            "version": "4.12",
+            "scope": "test",
+            "declared_jar_in_local_cache": true
+          }
+        ],
+        "declared_license_names": [
+          "MIT License"
+        ]
+      },
+      "travis": {
+        "path": ".travis.yml",
+        "blob_sha": "985646a342e2791d4f54ffc4d9ddf59359fc011f",
+        "content_sha256": "e30a2a192ad775ad3190263b6a7a35f02455b90da64346767d3f6ebbffb388a4",
+        "content": "language: java\n\ndist: trusty\nsudo: required\njdk:\n  - oraclejdk9\n  - oraclejdk8\n  - openjdk8\n  - openjdk7\n",
+        "meaning": "declared CI matrix only; no historical execution certified"
+      },
+      "mvn_configuration_paths": [],
+      "submodule_paths": [],
+      "selected_classes": [
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "path": "src/test/java/de/neuland/jade4j/util/ArgumentSplitterTest.java",
+          "blob_sha": "cdad8ae81e153f11d5e38345934dd9122bf81333",
+          "content_sha256": "6c123288a2c6d47be06fffbd4650a1133d84ec58c6cc05fe6dd03aa9ea4d3dfb",
+          "bytes": 4161,
+          "package": "de.neuland.jade4j.util",
+          "declaration_line": 13,
+          "direct_test_methods": [
+            "testSplit",
+            "shouldRecognizeNumberOfParametersWhenUsingDoubleQuotesAndSingleQuotes",
+            "shouldRecognizeDoubleQuotedParameterWhenUsingDoubleQuotesAndSingleQuotes",
+            "shouldRecognizeSingleQuotedParametersWhenUsingDoubleQuotesAndSingleQuotes",
+            "shouldRecognizeBlocksInCurlyBraces"
+          ],
+          "direct_test_method_count": 5,
+          "extends_declared": false,
+          "before_after_annotations": [],
+          "observed_execution": false
+        },
+        {
+          "classname": "de.neuland.jade4j.util.JadeEscapeTest",
+          "path": "src/test/java/de/neuland/jade4j/util/JadeEscapeTest.java",
+          "blob_sha": "bb4e5746ee5a735b406c1273cba222bd33a83951",
+          "content_sha256": "f3072251765017c0c45e93827f4dc134a84933f9b33cdc241bdea46c52df0d69",
+          "bytes": 247,
+          "package": "de.neuland.jade4j.util",
+          "declaration_line": 7,
+          "direct_test_methods": [
+            "testEscape"
+          ],
+          "direct_test_method_count": 1,
+          "extends_declared": false,
+          "before_after_annotations": [],
+          "observed_execution": false
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+          "path": "src/test/java/de/neuland/jade4j/parser/expression/BooleanUtilTest.java",
+          "blob_sha": "b7ee7d8ab22382e6b91305eda10c7370486e003b",
+          "content_sha256": "93cdfa5e5904b5f8ed37f04a1cc16112e9713706991c7b663ae4a4ea9460c243",
+          "bytes": 1139,
+          "package": "de.neuland.jade4j.parser.expression",
+          "declaration_line": 14,
+          "direct_test_methods": [
+            "convert"
+          ],
+          "direct_test_method_count": 1,
+          "extends_declared": false,
+          "before_after_annotations": [],
+          "observed_execution": false
+        }
+      ],
+      "selected_implementation_files": [
+        {
+          "path": "src/main/java/de/neuland/jade4j/util/ArgumentSplitter.java",
+          "blob_sha": "05779b2d47c872d26da0609d120933e43010bbf2",
+          "content_sha256": "a9316223edbd5641058e2e9dbda7f9e66dafcb8f3c0200fca7bf1d7b6028daea",
+          "bytes": 2374
+        },
+        {
+          "path": "src/main/java/de/neuland/jade4j/util/JadeEscape.java",
+          "blob_sha": "6b6064af30a7515df769d6499e94010e72aaaeca",
+          "content_sha256": "3a6d0a83aebba74317d0baca154286f0b30b17c6aee394edfaed1dadc1378b5f",
+          "bytes": 1134
+        },
+        {
+          "path": "src/main/java/de/neuland/jade4j/expression/BooleanUtil.java",
+          "blob_sha": "2dfc5fbb2c684d6243450316a0c679baa9e4facc",
+          "content_sha256": "0185cf239b80342dcfbcb6a8c6f0164bada5d2a8a268bde02ce4491f431ee0ab",
+          "bytes": 865
+        },
+        {
+          "path": "src/main/java/de/neuland/jade4j/util/StringReplacer.java",
+          "blob_sha": "d033e9bce05186b62d6f1a074e6e73dfb2ce6ce3",
+          "content_sha256": "03f9f2922fc972ceed8ba2f3b64b9d39e3dd7e805227e6698f12a2de540c81fc",
+          "bytes": 517
+        },
+        {
+          "path": "src/main/java/de/neuland/jade4j/util/StringReplacerCallback.java",
+          "blob_sha": "ef280b5d651f4b6ca684a561c30d638ea6756a4c",
+          "content_sha256": "9cdcf0130669a32d3784bfa7200e584d2855535b3204e56ffffaab5e081f6cfa",
+          "bytes": 148
+        }
+      ],
+      "static_expected_test_method_annotations": 7
+    },
+    {
+      "commit_sha": "bb914e57b23e0fd5485f5b971a711fe103839335",
+      "git_tree_sha": "ad874caaeae3784bfae82f7aebb310d7a0fc5882",
+      "parent_shas": [
+        "5ec464dce5a6850cce9d764d65a463a42ca90be2"
+      ],
+      "first_parent_sha": "5ec464dce5a6850cce9d764d65a463a42ca90be2",
+      "git_commit_object_sha256": "4838c8a2426eebe6e68d5d8f7775c1ae492d0d7013e6c0c9224bd889cf98cf79",
+      "pom": {
+        "path": "pom.xml",
+        "blob_sha": "7abd4dc4b04a433f14546e476ecec79f90d6d114",
+        "content_sha256": "d1fee289aead04e5138f6f03177a0504664d3db13fb5185420fee45414ab4a59",
+        "bytes": 8954,
+        "group_id": "de.neuland-bfi",
+        "artifact_id": "jade4j",
+        "version": "1.3.0-SNAPSHOT",
+        "packaging": "jar",
+        "parent": {
+          "group_id": "org.sonatype.oss",
+          "artifact_id": "oss-parent",
+          "version": "7"
+        },
+        "declared_maven_prerequisite": "2.2.1",
+        "modules": [],
+        "root_pom_paths": [
+          "pom.xml"
+        ],
+        "plugins": [
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-compiler-plugin",
+            "version": "3.7.0",
+            "configuration": {
+              "source": "1.6",
+              "target": "1.6"
+            },
+            "executions": []
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-surefire-plugin",
+            "version": "2.20.1",
+            "configuration": {},
+            "executions": []
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-source-plugin",
+            "version": "3.0.1",
+            "configuration": {},
+            "executions": [
+              {
+                "id": "attach-sources",
+                "phase_declared": null,
+                "goals": [
+                  "jar-no-fork"
+                ]
+              }
+            ]
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-javadoc-plugin",
+            "version": "2.10.4",
+            "configuration": {},
+            "executions": [
+              {
+                "id": "attach-javadocs",
+                "phase_declared": null,
+                "goals": [
+                  "jar"
+                ]
+              }
+            ]
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-deploy-plugin",
+            "version": "2.8.2",
+            "configuration": {},
+            "executions": [
+              {
+                "id": "deploy",
+                "phase_declared": "deploy",
+                "goals": [
+                  "deploy"
+                ]
+              }
+            ]
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-clean-plugin",
+            "version": "3.0.0",
+            "configuration": {},
+            "executions": []
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-install-plugin",
+            "version": "2.5.2",
+            "configuration": {},
+            "executions": []
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-jar-plugin",
+            "version": "3.0.2",
+            "configuration": {},
+            "executions": []
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-resources-plugin",
+            "version": "3.0.2",
+            "configuration": {},
+            "executions": []
+          },
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-site-plugin",
+            "version": "3.6",
+            "configuration": {},
+            "executions": []
+          }
+        ],
+        "plugin_management": [
+          {
+            "group_id": "org.apache.maven.plugins",
+            "artifact_id": "maven-release-plugin",
+            "version": "2.5.3",
+            "configuration": {
+              "mavenExecutorId": "forked-path",
+              "useReleaseProfile": "false",
+              "arguments": "${arguments} -Psonatype-oss-release"
+            },
+            "executions": []
+          }
+        ],
+        "profiles": [
+          {
+            "id": "release-sign-artifacts",
+            "activation_property": {
+              "name": "performRelease",
+              "value": "true"
+            },
+            "modules": [],
+            "plugins": [
+              {
+                "group_id": "org.apache.maven.plugins",
+                "artifact_id": "maven-gpg-plugin",
+                "version": "1.6",
+                "configuration": {},
+                "executions": [
+                  {
+                    "id": "sign-artifacts",
+                    "phase_declared": "verify",
+                    "goals": [
+                      "sign"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "root_repositories": [],
+        "root_plugin_repositories": [],
+        "dependencies": [
+          {
+            "group_id": "org.apache.commons",
+            "artifact_id": "commons-jexl",
+            "version": "2.1.1",
+            "scope": "compile",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "commons-collections",
+            "artifact_id": "commons-collections",
+            "version": "3.2.2",
+            "scope": "compile",
+            "declared_jar_in_local_cache": true
+          },
+          {
+            "group_id": "commons-io",
+            "artifact_id": "commons-io",
+            "version": "2.4",
+            "scope": "compile",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "org.apache.commons",
+            "artifact_id": "commons-lang3",
+            "version": "3.4",
+            "scope": "compile",
+            "declared_jar_in_local_cache": true
+          },
+          {
+            "group_id": "com.googlecode.concurrentlinkedhashmap",
+            "artifact_id": "concurrentlinkedhashmap-lru",
+            "version": "1.4.2",
+            "scope": "compile",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "com.vladsch.flexmark",
+            "artifact_id": "flexmark-all",
+            "version": "0.28.2",
+            "scope": "compile",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "org.hamcrest",
+            "artifact_id": "hamcrest-all",
+            "version": "1.3",
+            "scope": "test",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "org.assertj",
+            "artifact_id": "assertj-core",
+            "version": "1.7.1",
+            "scope": "test",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "com.google.code.gson",
+            "artifact_id": "gson",
+            "version": "2.5",
+            "scope": "test",
+            "declared_jar_in_local_cache": false
+          },
+          {
+            "group_id": "junit",
+            "artifact_id": "junit",
+            "version": "4.12",
+            "scope": "test",
+            "declared_jar_in_local_cache": true
+          }
+        ],
+        "declared_license_names": [
+          "MIT License"
+        ]
+      },
+      "travis": {
+        "path": ".travis.yml",
+        "blob_sha": "985646a342e2791d4f54ffc4d9ddf59359fc011f",
+        "content_sha256": "e30a2a192ad775ad3190263b6a7a35f02455b90da64346767d3f6ebbffb388a4",
+        "content": "language: java\n\ndist: trusty\nsudo: required\njdk:\n  - oraclejdk9\n  - oraclejdk8\n  - openjdk8\n  - openjdk7\n",
+        "meaning": "declared CI matrix only; no historical execution certified"
+      },
+      "mvn_configuration_paths": [],
+      "submodule_paths": [],
+      "selected_classes": [
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "path": "src/test/java/de/neuland/jade4j/util/ArgumentSplitterTest.java",
+          "blob_sha": "cdad8ae81e153f11d5e38345934dd9122bf81333",
+          "content_sha256": "6c123288a2c6d47be06fffbd4650a1133d84ec58c6cc05fe6dd03aa9ea4d3dfb",
+          "bytes": 4161,
+          "package": "de.neuland.jade4j.util",
+          "declaration_line": 13,
+          "direct_test_methods": [
+            "testSplit",
+            "shouldRecognizeNumberOfParametersWhenUsingDoubleQuotesAndSingleQuotes",
+            "shouldRecognizeDoubleQuotedParameterWhenUsingDoubleQuotesAndSingleQuotes",
+            "shouldRecognizeSingleQuotedParametersWhenUsingDoubleQuotesAndSingleQuotes",
+            "shouldRecognizeBlocksInCurlyBraces"
+          ],
+          "direct_test_method_count": 5,
+          "extends_declared": false,
+          "before_after_annotations": [],
+          "observed_execution": false
+        },
+        {
+          "classname": "de.neuland.jade4j.util.JadeEscapeTest",
+          "path": "src/test/java/de/neuland/jade4j/util/JadeEscapeTest.java",
+          "blob_sha": "bb4e5746ee5a735b406c1273cba222bd33a83951",
+          "content_sha256": "f3072251765017c0c45e93827f4dc134a84933f9b33cdc241bdea46c52df0d69",
+          "bytes": 247,
+          "package": "de.neuland.jade4j.util",
+          "declaration_line": 7,
+          "direct_test_methods": [
+            "testEscape"
+          ],
+          "direct_test_method_count": 1,
+          "extends_declared": false,
+          "before_after_annotations": [],
+          "observed_execution": false
+        },
+        {
+          "classname": "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+          "path": "src/test/java/de/neuland/jade4j/parser/expression/BooleanUtilTest.java",
+          "blob_sha": "b7ee7d8ab22382e6b91305eda10c7370486e003b",
+          "content_sha256": "93cdfa5e5904b5f8ed37f04a1cc16112e9713706991c7b663ae4a4ea9460c243",
+          "bytes": 1139,
+          "package": "de.neuland.jade4j.parser.expression",
+          "declaration_line": 14,
+          "direct_test_methods": [
+            "convert"
+          ],
+          "direct_test_method_count": 1,
+          "extends_declared": false,
+          "before_after_annotations": [],
+          "observed_execution": false
+        }
+      ],
+      "selected_implementation_files": [
+        {
+          "path": "src/main/java/de/neuland/jade4j/util/ArgumentSplitter.java",
+          "blob_sha": "05779b2d47c872d26da0609d120933e43010bbf2",
+          "content_sha256": "a9316223edbd5641058e2e9dbda7f9e66dafcb8f3c0200fca7bf1d7b6028daea",
+          "bytes": 2374
+        },
+        {
+          "path": "src/main/java/de/neuland/jade4j/util/JadeEscape.java",
+          "blob_sha": "6b6064af30a7515df769d6499e94010e72aaaeca",
+          "content_sha256": "3a6d0a83aebba74317d0baca154286f0b30b17c6aee394edfaed1dadc1378b5f",
+          "bytes": 1134
+        },
+        {
+          "path": "src/main/java/de/neuland/jade4j/expression/BooleanUtil.java",
+          "blob_sha": "2dfc5fbb2c684d6243450316a0c679baa9e4facc",
+          "content_sha256": "0185cf239b80342dcfbcb6a8c6f0164bada5d2a8a268bde02ce4491f431ee0ab",
+          "bytes": 865
+        },
+        {
+          "path": "src/main/java/de/neuland/jade4j/util/StringReplacer.java",
+          "blob_sha": "d033e9bce05186b62d6f1a074e6e73dfb2ce6ce3",
+          "content_sha256": "03f9f2922fc972ceed8ba2f3b64b9d39e3dd7e805227e6698f12a2de540c81fc",
+          "bytes": 517
+        },
+        {
+          "path": "src/main/java/de/neuland/jade4j/util/StringReplacerCallback.java",
+          "blob_sha": "ef280b5d651f4b6ca684a561c30d638ea6756a4c",
+          "content_sha256": "9cdcf0130669a32d3784bfa7200e584d2855535b3204e56ffffaab5e081f6cfa",
+          "bytes": 148
+        }
+      ],
+      "static_expected_test_method_annotations": 7
+    }
+  ],
+  "local_cached_parent": {
+    "coordinate": "org.sonatype.oss:oss-parent:7",
+    "present_in_local_cache": true,
+    "effective_model_resolved": false,
+    "cache_path": "~/.m2/repository/org/sonatype/oss/oss-parent/7/oss-parent-7.pom",
+    "content_sha256": "b51f8867c92b6a722499557fc3a1fdea77bdf9ef574722fe90ce436a29559454",
+    "bytes": 4824,
+    "repositories": [
+      {
+        "id": "sonatype-nexus-snapshots",
+        "url": "https://oss.sonatype.org/content/repositories/snapshots",
+        "releases_enabled_declared": "false",
+        "snapshots_enabled_declared": "true"
+      }
+    ],
+    "plugin_repositories": [],
+    "profile_ids": [
+      "sonatype-oss-release"
+    ],
+    "root_build_plugins": [
+      {
+        "group_id": "org.apache.maven.plugins",
+        "artifact_id": "maven-enforcer-plugin",
+        "version": "1.0",
+        "executions": [
+          {
+            "id": "enforce-maven",
+            "phase_declared": null,
+            "goals": [
+              "enforce"
+            ],
+            "require_maven_version": "(,2.1.0),(2.1.0,2.2.0),(2.2.0,)",
+            "message": "Maven 2.1.0 and 2.2.0 produce incorrect GPG signatures and checksums respectively."
+          }
+        ]
+      }
+    ],
+    "profile_activations": [
+      {
+        "id": "sonatype-oss-release",
+        "activation_declared": false
+      }
+    ]
+  },
+  "plugin_cache_inventory": [
+    {
+      "artifact_id": "maven-compiler-plugin",
+      "version": "3.7.0",
+      "declared_jar_in_local_cache": false
+    },
+    {
+      "artifact_id": "maven-surefire-plugin",
+      "version": "2.20.1",
+      "declared_jar_in_local_cache": false
+    },
+    {
+      "artifact_id": "maven-resources-plugin",
+      "version": "3.0.2",
+      "declared_jar_in_local_cache": true
+    },
+    {
+      "artifact_id": "maven-source-plugin",
+      "version": "3.0.1",
+      "declared_jar_in_local_cache": false
+    },
+    {
+      "artifact_id": "maven-javadoc-plugin",
+      "version": "2.10.4",
+      "declared_jar_in_local_cache": false
+    },
+    {
+      "artifact_id": "maven-enforcer-plugin",
+      "version": "1.0",
+      "origin": "cached parent oss-parent:7",
+      "declared_jar_in_local_cache": false
+    }
+  ],
+  "candidate_runtime": {
+    "jdk": "JDK 8 candidate: project requests source/target 1.6; not compiled in this review",
+    "maven": "Maven 3.9.10 available from prior LittleProxy captures; compatibility not certified here",
+    "maven_prerequisite_declared": "2.2.1 is a POM declaration, not a tested minimum",
+    "java_21_compatibility_certified": false
+  },
+  "lifecycle_for_test": {
+    "classification": "static expectation, not a resolved effective execution plan",
+    "expected_default_jar_bindings": [
+      {
+        "phase": "validate",
+        "goal": "maven-enforcer-plugin:1.0:enforce",
+        "origin": "inherited from cached oss-parent:7; expected implicit phase"
+      },
+      {
+        "phase": "process-resources",
+        "goal": "maven-resources-plugin:3.0.2:resources"
+      },
+      {
+        "phase": "compile",
+        "goal": "maven-compiler-plugin:3.7.0:compile"
+      },
+      {
+        "phase": "process-test-resources",
+        "goal": "maven-resources-plugin:3.0.2:testResources"
+      },
+      {
+        "phase": "test-compile",
+        "goal": "maven-compiler-plugin:3.7.0:testCompile"
+      },
+      {
+        "phase": "test",
+        "goal": "maven-surefire-plugin:2.20.1:test"
+      }
+    ],
+    "root_extra_executions_explicitly_bound_before_or_at_test": [],
+    "root_implicit_phase_executions": [
+      {
+        "plugin": "maven-source-plugin:3.0.1",
+        "goal": "jar-no-fork",
+        "phase_declared": null,
+        "note": "normally bound to package by the plugin; descriptor absent locally and no effective plan resolved"
+      },
+      {
+        "plugin": "maven-javadoc-plugin:2.10.4",
+        "goal": "jar",
+        "phase_declared": null,
+        "note": "normally bound to package by the plugin; descriptor absent locally and no effective plan resolved"
+      }
+    ],
+    "later_explicit_bindings": [
+      "maven-deploy-plugin:deploy at deploy",
+      "maven-gpg-plugin:sign at verify only with performRelease=true"
+    ],
+    "full_test_compilation_expected": true,
+    "cached_parent_implicit_pre_test_execution": {
+      "plugin": "org.apache.maven.plugins:maven-enforcer-plugin:1.0",
+      "execution_id": "enforce-maven",
+      "goal": "enforce",
+      "phase_declared": null,
+      "expected_default_phase": "validate",
+      "descriptor_inspected": false,
+      "require_maven_version": "(,2.1.0),(2.1.0,2.2.0),(2.2.0,)",
+      "meaning": "cached parent adds a pre-test Enforcer execution; this is not an effective-model or execution certification"
+    }
+  },
+  "readiness": {
+    "maven_invocations_during_review": 0,
+    "checkout_created_during_review": false,
+    "source_or_pom_modified": false,
+    "effective_pom_resolved": false,
+    "dependency_resolution_verified": false,
+    "network_reachability_verified": false,
+    "license_certified": false,
+    "test_results_certified": false,
+    "historical_ci_reproduction_certified": false,
+    "training_enabled": false
+  },
+  "limits": [
+    "Three selected test sources are byte-identical across these commits; this checks transportability, not predictive diversity.",
+    "Static method annotations predict at most 7 methods per run; XML will determine actual outcomes and counts.",
+    "A selective -Dtest does not avoid compilation of the other project test sources.",
+    "The local cache check covers declared JAR paths only; no transitive closure or effective model is certified.",
+    "The root POM declares no repositories; a cached oss-parent:7 enables a Sonatype snapshots repository; Maven settings, mirrors, super-POM and active inherited profiles remain unresolved.",
+    "Remote endpoints may be unavailable or redirected; no network contact or repository availability claim is made.",
+    "Declared dependencies are release versions; the project SNAPSHOT version alone does not make these dependencies snapshots.",
+    "The POM declares MIT License; this is not a legal audit of source files, dependencies or the RTPTorrent archive.",
+    "Git commit dates and author identities are not availability timestamps for future test results."
+  ],
+  "git_object_inventory": [
+    {
+      "git_object_id": "05779b2d47c872d26da0609d120933e43010bbf2",
+      "object_type": "blob",
+      "bytes": 2374,
+      "content_sha256": "a9316223edbd5641058e2e9dbda7f9e66dafcb8f3c0200fca7bf1d7b6028daea"
+    },
+    {
+      "git_object_id": "12a7ee75382229da9019c878e821189a73c56a3f",
+      "object_type": "commit",
+      "bytes": 277,
+      "content_sha256": "3db8db0ba2576ce88c12922c076d32c1acc58da2850e55ced0a05f29e7a2fa4d"
+    },
+    {
+      "git_object_id": "2dfc5fbb2c684d6243450316a0c679baa9e4facc",
+      "object_type": "blob",
+      "bytes": 865,
+      "content_sha256": "0185cf239b80342dcfbcb6a8c6f0164bada5d2a8a268bde02ce4491f431ee0ab"
+    },
+    {
+      "git_object_id": "5ec464dce5a6850cce9d764d65a463a42ca90be2",
+      "object_type": "commit",
+      "bytes": 276,
+      "content_sha256": "58fddf3c442f481f72e05c3b632cdf8993bee8a4972a9440874aa69019e0a112"
+    },
+    {
+      "git_object_id": "6b6064af30a7515df769d6499e94010e72aaaeca",
+      "object_type": "blob",
+      "bytes": 1134,
+      "content_sha256": "3a6d0a83aebba74317d0baca154286f0b30b17c6aee394edfaed1dadc1378b5f"
+    },
+    {
+      "git_object_id": "7abd4dc4b04a433f14546e476ecec79f90d6d114",
+      "object_type": "blob",
+      "bytes": 8954,
+      "content_sha256": "d1fee289aead04e5138f6f03177a0504664d3db13fb5185420fee45414ab4a59"
+    },
+    {
+      "git_object_id": "873a157e22fc8b2c3877fe151c38d6877bd71196",
+      "object_type": "blob",
+      "bytes": 8954,
+      "content_sha256": "7f23fb005aaa3dd42bf656f22e05276f18ec38b069ff7616486efe207cfd21e9"
+    },
+    {
+      "git_object_id": "985646a342e2791d4f54ffc4d9ddf59359fc011f",
+      "object_type": "blob",
+      "bytes": 105,
+      "content_sha256": "e30a2a192ad775ad3190263b6a7a35f02455b90da64346767d3f6ebbffb388a4"
+    },
+    {
+      "git_object_id": "ad874caaeae3784bfae82f7aebb310d7a0fc5882",
+      "object_type": "tree",
+      "bytes": 294,
+      "content_sha256": "b9933a3c533c1a6586d1de8faca1d42a1a46fb4954f40c484e1a17bf9572d476"
+    },
+    {
+      "git_object_id": "b7ee7d8ab22382e6b91305eda10c7370486e003b",
+      "object_type": "blob",
+      "bytes": 1139,
+      "content_sha256": "93cdfa5e5904b5f8ed37f04a1cc16112e9713706991c7b663ae4a4ea9460c243"
+    },
+    {
+      "git_object_id": "b7fb486827566ab40801e33c2d898636f6b0734e",
+      "object_type": "tree",
+      "bytes": 294,
+      "content_sha256": "9afa4ddac18cdbf0fdc771f9c3ac9e69ac270a375ba974d18a81f059e00dfda8"
+    },
+    {
+      "git_object_id": "bb4e5746ee5a735b406c1273cba222bd33a83951",
+      "object_type": "blob",
+      "bytes": 247,
+      "content_sha256": "f3072251765017c0c45e93827f4dc134a84933f9b33cdc241bdea46c52df0d69"
+    },
+    {
+      "git_object_id": "bb914e57b23e0fd5485f5b971a711fe103839335",
+      "object_type": "commit",
+      "bytes": 276,
+      "content_sha256": "4838c8a2426eebe6e68d5d8f7775c1ae492d0d7013e6c0c9224bd889cf98cf79"
+    },
+    {
+      "git_object_id": "c2261ddc2ebcbff43aa7fdc813f0ed36ed9e157e",
+      "object_type": "tree",
+      "bytes": 294,
+      "content_sha256": "6b63e5a89e339c45c6cd20b98ae4fd2d5fcfe607de558c6060d191004488acb3"
+    },
+    {
+      "git_object_id": "cdad8ae81e153f11d5e38345934dd9122bf81333",
+      "object_type": "blob",
+      "bytes": 4161,
+      "content_sha256": "6c123288a2c6d47be06fffbd4650a1133d84ec58c6cc05fe6dd03aa9ea4d3dfb"
+    },
+    {
+      "git_object_id": "d033e9bce05186b62d6f1a074e6e73dfb2ce6ce3",
+      "object_type": "blob",
+      "bytes": 517,
+      "content_sha256": "03f9f2922fc972ceed8ba2f3b64b9d39e3dd7e805227e6698f12a2de540c81fc"
+    },
+    {
+      "git_object_id": "ef280b5d651f4b6ca684a561c30d638ea6756a4c",
+      "object_type": "blob",
+      "bytes": 148,
+      "content_sha256": "9cdcf0130669a32d3784bfa7200e584d2855535b3204e56ffffaab5e081f6cfa"
+    }
+  ],
+  "review_completed_at_utc": "2026-11-04T11:01:51.802033+00:00"
+}

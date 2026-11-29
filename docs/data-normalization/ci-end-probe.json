@@ -1,0 +1,576 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-10-24T17:46:01Z",
+  "objective": "Probe explicit CI end timestamps for three LittleProxy builds, without importing dates.",
+  "project": "adamfisk@LittleProxy",
+  "repository_slug_expected": "adamfisk/LittleProxy",
+  "local_metadata_source": "data/processed/ci-metadata.sqlite",
+  "local_database_access": "SQLite URI mode=ro",
+  "selection": {
+    "population": "Distinct builds with conflict=0 and a non-null minimum started_at for adamfisk@LittleProxy; chronological order, then integer build ID.",
+    "distinct_clean_builds": 271,
+    "builds_with_start": 271,
+    "median_index_zero_based": 135,
+    "samples": [
+      {
+        "selection": "oldest",
+        "build_id": "1053608",
+        "started_at": "2012-04-10T01:37:30+00:00",
+        "represented_jobs": 1
+      },
+      {
+        "selection": "median",
+        "build_id": "11687985",
+        "started_at": "2013-09-23T13:10:31+00:00",
+        "represented_jobs": 1
+      },
+      {
+        "selection": "newest",
+        "build_id": "150456525",
+        "started_at": "2016-08-07T18:04:04+00:00",
+        "represented_jobs": 3
+      }
+    ]
+  },
+  "documentation": [
+    {
+      "url": "https://developer.travis-ci.com/resource/build",
+      "accessed_on_utc": "2026-10-24",
+      "supports": "V3 GET /build/{build.id}; build attributes include id, repository, started_at and finished_at."
+    },
+    {
+      "url": "https://developer.travis-ci.com/resource/repository",
+      "accessed_on_utc": "2026-10-24",
+      "supports": "Repository slug represents owner/name."
+    },
+    {
+      "url": "https://docs.travis-ci.com/api/",
+      "accessed_on_utc": "2026-10-24",
+      "supports": "Historical reference distinguishes public .org and .com hosts and documents explicit finished_at; duration may differ from finish minus start."
+    }
+  ],
+  "authentication": "None; public read-only requests.",
+  "request_header_limitation": "Web requests have no inspectable caller headers. Direct urllib requests explicitly sent Travis-API-Version: 3, Accept: application/json and User-Agent: TestRank-ci-end-probe/1.0.",
+  "acceptance_policy": {
+    "build_id": "Returned build ID must equal requested build ID.",
+    "repository": "Returned repository slug must equal adamfisk/LittleProxy (case-insensitive).",
+    "finished_at": "Must be an explicit timezone-qualified CI end timestamp, coherent with the build start. No calculation from duration or commit dates.",
+    "scope": "Build end and job end are distinct facts; neither is imported during this probe."
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://api.travis-ci.org/build/1053608",
+      "build_id_requested": "1053608",
+      "repository_slug_expected": "adamfisk/LittleProxy",
+      "tool": "web.open",
+      "observed_at_utc": "2026-10-24T17:31:39Z",
+      "access_classification": "tool_access_failure_unspecified",
+      "tool_message": "URL https://api.travis-ci.org/build/1053608 is not accessible via this tool.",
+      "http_status": null,
+      "response_headers": null,
+      "api_payload": null,
+      "returned_build_id": null,
+      "returned_repository_slug": null,
+      "returned_finished_at": null,
+      "build_id_check": "not_possible_without_api_payload",
+      "repository_slug_check": "not_possible_without_api_payload",
+      "accepted_finished_at": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.travis-ci.org/build/11687985",
+      "build_id_requested": "11687985",
+      "repository_slug_expected": "adamfisk/LittleProxy",
+      "tool": "web.open",
+      "observed_at_utc": "2026-10-24T17:31:39Z",
+      "access_classification": "tool_access_failure_unspecified",
+      "tool_message": "URL https://api.travis-ci.org/build/11687985 is not accessible via this tool.",
+      "http_status": null,
+      "response_headers": null,
+      "api_payload": null,
+      "returned_build_id": null,
+      "returned_repository_slug": null,
+      "returned_finished_at": null,
+      "build_id_check": "not_possible_without_api_payload",
+      "repository_slug_check": "not_possible_without_api_payload",
+      "accepted_finished_at": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.travis-ci.org/build/150456525",
+      "build_id_requested": "150456525",
+      "repository_slug_expected": "adamfisk/LittleProxy",
+      "tool": "web.open",
+      "observed_at_utc": "2026-10-24T17:31:39Z",
+      "access_classification": "tool_access_failure_unspecified",
+      "tool_message": "URL https://api.travis-ci.org/build/150456525 is not accessible via this tool.",
+      "http_status": null,
+      "response_headers": null,
+      "api_payload": null,
+      "returned_build_id": null,
+      "returned_repository_slug": null,
+      "returned_finished_at": null,
+      "build_id_check": "not_possible_without_api_payload",
+      "repository_slug_check": "not_possible_without_api_payload",
+      "accepted_finished_at": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.travis-ci.com/build/1053608",
+      "build_id_requested": "1053608",
+      "repository_slug_expected": "adamfisk/LittleProxy",
+      "tool": "web.open",
+      "observed_at_utc": "2026-10-24T17:31:46Z",
+      "access_classification": "tool_access_failure_unspecified",
+      "tool_message": "URL https://api.travis-ci.com/build/1053608 is not accessible via this tool.",
+      "http_status": null,
+      "response_headers": null,
+      "api_payload": null,
+      "returned_build_id": null,
+      "returned_repository_slug": null,
+      "returned_finished_at": null,
+      "build_id_check": "not_possible_without_api_payload",
+      "repository_slug_check": "not_possible_without_api_payload",
+      "accepted_finished_at": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.travis-ci.com/build/11687985",
+      "build_id_requested": "11687985",
+      "repository_slug_expected": "adamfisk/LittleProxy",
+      "tool": "web.open",
+      "observed_at_utc": "2026-10-24T17:31:46Z",
+      "access_classification": "tool_access_failure_unspecified",
+      "tool_message": "URL https://api.travis-ci.com/build/11687985 is not accessible via this tool.",
+      "http_status": null,
+      "response_headers": null,
+      "api_payload": null,
+      "returned_build_id": null,
+      "returned_repository_slug": null,
+      "returned_finished_at": null,
+      "build_id_check": "not_possible_without_api_payload",
+      "repository_slug_check": "not_possible_without_api_payload",
+      "accepted_finished_at": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.travis-ci.com/build/150456525",
+      "build_id_requested": "150456525",
+      "repository_slug_expected": "adamfisk/LittleProxy",
+      "tool": "web.open",
+      "observed_at_utc": "2026-10-24T17:31:46Z",
+      "access_classification": "tool_access_failure_unspecified",
+      "tool_message": "URL https://api.travis-ci.com/build/150456525 is not accessible via this tool.",
+      "http_status": null,
+      "response_headers": null,
+      "api_payload": null,
+      "returned_build_id": null,
+      "returned_repository_slug": null,
+      "returned_finished_at": null,
+      "build_id_check": "not_possible_without_api_payload",
+      "repository_slug_check": "not_possible_without_api_payload",
+      "accepted_finished_at": null
+    }
+  ],
+  "summary": {
+    "samples": 3,
+    "unique_api_urls": 12,
+    "http_responses_observed": 12,
+    "http_status_counts": {
+      "404": 12
+    },
+    "http_responses_by_api_family": {
+      "V3": {
+        "404": 6
+      },
+      "V2.1": {
+        "404": 6
+      }
+    },
+    "accepted_explicit_finishes": 0,
+    "api_identity_checks_completed": 0,
+    "accepted_dates": [],
+    "conclusion": "The twelve tested public V3 and documented V2.1 build endpoints returned HTTP 404 for the same three sampled builds. No CI end timestamp or build/repository identity was verified. These observations do not establish universal unavailability, deletion, or sufficient access to all historical Travis data.",
+    "database_modified": false
+  },
+  "limits": [
+    "The preliminary web-tool failure and sandbox WinError 10051 are distinct from the twelve HTTP 404 responses subsequently observed with authorized direct requests.",
+    "HTTP 404 for a tested endpoint does not prove deletion or absence from every Travis source. The V3 .com body explicitly says build not found (or insufficient access).",
+    "The historical .org and current .com services may use different build namespaces; numeric equality alone is insufficient without repository verification.",
+    "No returned build object, repository slug or end timestamp was available for identity checks.",
+    "Only three selected builds were probed without authentication, using V3 and the documented historical V2.1 media type. No bulk collection or universal unavailability conclusion follows.",
+    "The literal older V2 .2+json media type was not tested: the official historical reference now prescribes .2.1+json.",
+    "Existing start dates are local metadata used for sampling, not newly verified API timestamps.",
+    "Request timestamps record actual starts; V2.1 also records actual completion timestamps. Each direct socket operation had a 10-second timeout."
+  ],
+  "request_scope": {
+    "unique_api_urls": 12,
+    "web_v3_url_open_attempts": 6,
+    "direct_v3_sandbox_attempts": 6,
+    "direct_v3_authorized_retry_attempts": 6,
+    "direct_v2_1_authorized_attempts": 6,
+    "max_workers": 3,
+    "timeout_seconds_per_socket": 10,
+    "max_response_bytes_read_per_attempt": 8193,
+    "response_excerpt_limit_characters": 300,
+    "scope_note": "Three builds only; V3 /build/{id} and documented V2.1 /builds/{id} on .org and .com. V3 was retried after sandbox network errors; V2.1 used the authorized network directly because that sandbox restriction was already observed."
+  },
+  "direct_http_attempts": {
+    "sandbox": {
+      "permission_mode": "use_default",
+      "requests": [
+        {
+          "url": "https://api.travis-ci.org/build/1053608",
+          "method": "GET",
+          "headers_sent": {
+            "User-Agent": "TestRank-ci-end-probe/1.0",
+            "Accept": "application/json",
+            "Travis-API-Version": "3"
+          },
+          "access_classification": "transport_error",
+          "http_status": null,
+          "error_type": "URLError",
+          "error_message": "<urlopen error [WinError 10051] Une op�ration a �t� tent�e sur un r�seau impossible � atteindre>",
+          "request_started_at_utc": "2026-10-24T17:34:05.638387+00:00"
+        },
+        {
+          "url": "https://api.travis-ci.org/build/11687985",
+          "method": "GET",
+          "headers_sent": {
+            "User-Agent": "TestRank-ci-end-probe/1.0",
+            "Accept": "application/json",
+            "Travis-API-Version": "3"
+          },
+          "access_classification": "transport_error",
+          "http_status": null,
+          "error_type": "URLError",
+          "error_message": "<urlopen error [WinError 10051] Une op�ration a �t� tent�e sur un r�seau impossible � atteindre>",
+          "request_started_at_utc": "2026-10-24T17:34:05.655039+00:00"
+        },
+        {
+          "url": "https://api.travis-ci.org/build/150456525",
+          "method": "GET",
+          "headers_sent": {
+            "User-Agent": "TestRank-ci-end-probe/1.0",
+            "Accept": "application/json",
+            "Travis-API-Version": "3"
+          },
+          "access_classification": "transport_error",
+          "http_status": null,
+          "error_type": "URLError",
+          "error_message": "<urlopen error [WinError 10051] Une op�ration a �t� tent�e sur un r�seau impossible � atteindre>",
+          "request_started_at_utc": "2026-10-24T17:34:05.655039+00:00"
+        },
+        {
+          "url": "https://api.travis-ci.com/build/1053608",
+          "method": "GET",
+          "headers_sent": {
+            "User-Agent": "TestRank-ci-end-probe/1.0",
+            "Accept": "application/json",
+            "Travis-API-Version": "3"
+          },
+          "access_classification": "transport_error",
+          "http_status": null,
+          "error_type": "URLError",
+          "error_message": "<urlopen error [WinError 10051] Une op�ration a �t� tent�e sur un r�seau impossible � atteindre>",
+          "request_started_at_utc": "2026-10-24T17:34:06.088205+00:00"
+        },
+        {
+          "url": "https://api.travis-ci.com/build/11687985",
+          "method": "GET",
+          "headers_sent": {
+            "User-Agent": "TestRank-ci-end-probe/1.0",
+            "Accept": "application/json",
+            "Travis-API-Version": "3"
+          },
+          "access_classification": "transport_error",
+          "http_status": null,
+          "error_type": "URLError",
+          "error_message": "<urlopen error [WinError 10051] Une op�ration a �t� tent�e sur un r�seau impossible � atteindre>",
+          "request_started_at_utc": "2026-10-24T17:34:06.088205+00:00"
+        },
+        {
+          "url": "https://api.travis-ci.com/build/150456525",
+          "method": "GET",
+          "headers_sent": {
+            "User-Agent": "TestRank-ci-end-probe/1.0",
+            "Accept": "application/json",
+            "Travis-API-Version": "3"
+          },
+          "access_classification": "transport_error",
+          "http_status": null,
+          "error_type": "URLError",
+          "error_message": "<urlopen error [WinError 10051] Une op�ration a �t� tent�e sur un r�seau impossible � atteindre>",
+          "request_started_at_utc": "2026-10-24T17:34:06.138268+00:00"
+        }
+      ],
+      "result": "Network unreachable: WinError 10051; no HTTP response exposed."
+    },
+    "authorized_retry": {
+      "permission_mode": "require_escalated",
+      "approval_outcome": "authorized_and_executed",
+      "requests": [
+        {
+          "url": "https://api.travis-ci.org/build/1053608",
+          "method": "GET",
+          "headers_sent": {
+            "User-Agent": "TestRank-ci-end-probe/1.0",
+            "Accept": "application/json",
+            "Travis-API-Version": "3"
+          },
+          "access_classification": "http_response",
+          "http_status": 404,
+          "final_url": "https://api.travis-ci.org/build/1053608",
+          "content_type": "application/json",
+          "body_limit_bytes": 8192,
+          "body_truncated": false,
+          "bounded_body_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+          "body_excerpt": "{}\n",
+          "request_started_at_utc": "2026-10-24T17:34:30.284265+00:00"
+        },
+        {
+          "url": "https://api.travis-ci.org/build/11687985",
+          "method": "GET",
+          "headers_sent": {
+            "User-Agent": "TestRank-ci-end-probe/1.0",
+            "Accept": "application/json",
+            "Travis-API-Version": "3"
+          },
+          "access_classification": "http_response",
+          "http_status": 404,
+          "final_url": "https://api.travis-ci.org/build/11687985",
+          "content_type": "application/json",
+          "body_limit_bytes": 8192,
+          "body_truncated": false,
+          "bounded_body_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+          "body_excerpt": "{}\n",
+          "request_started_at_utc": "2026-10-24T17:34:30.286352+00:00"
+        },
+        {
+          "url": "https://api.travis-ci.org/build/150456525",
+          "method": "GET",
+          "headers_sent": {
+            "User-Agent": "TestRank-ci-end-probe/1.0",
+            "Accept": "application/json",
+            "Travis-API-Version": "3"
+          },
+          "access_classification": "http_response",
+          "http_status": 404,
+          "final_url": "https://api.travis-ci.org/build/150456525",
+          "content_type": "application/json",
+          "body_limit_bytes": 8192,
+          "body_truncated": false,
+          "bounded_body_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+          "body_excerpt": "{}\n",
+          "request_started_at_utc": "2026-10-24T17:34:30.287266+00:00"
+        },
+        {
+          "url": "https://api.travis-ci.com/build/1053608",
+          "method": "GET",
+          "headers_sent": {
+            "User-Agent": "TestRank-ci-end-probe/1.0",
+            "Accept": "application/json",
+            "Travis-API-Version": "3"
+          },
+          "access_classification": "http_response",
+          "http_status": 404,
+          "final_url": "https://api.travis-ci.com/build/1053608",
+          "content_type": "application/json",
+          "body_limit_bytes": 8192,
+          "body_truncated": false,
+          "bounded_body_sha256": "b30819690c875a82e1793b15d94b5e971dcedb473874e554f3b6ec9a6c2b0cb9",
+          "body_excerpt": "{\n  \"@type\": \"error\",\n  \"error_type\": \"not_found\",\n  \"error_message\": \"build not found (or insufficient access)\",\n  \"resource_type\": \"build\"\n}",
+          "request_started_at_utc": "2026-10-24T17:34:31.118859+00:00"
+        },
+        {
+          "url": "https://api.travis-ci.com/build/11687985",
+          "method": "GET",
+          "headers_sent": {
+            "User-Agent": "TestRank-ci-end-probe/1.0",
+            "Accept": "application/json",
+            "Travis-API-Version": "3"
+          },
+          "access_classification": "http_response",
+          "http_status": 404,
+          "final_url": "https://api.travis-ci.com/build/11687985",
+          "content_type": "application/json",
+          "body_limit_bytes": 8192,
+          "body_truncated": false,
+          "bounded_body_sha256": "b30819690c875a82e1793b15d94b5e971dcedb473874e554f3b6ec9a6c2b0cb9",
+          "body_excerpt": "{\n  \"@type\": \"error\",\n  \"error_type\": \"not_found\",\n  \"error_message\": \"build not found (or insufficient access)\",\n  \"resource_type\": \"build\"\n}",
+          "request_started_at_utc": "2026-10-24T17:34:31.151100+00:00"
+        },
+        {
+          "url": "https://api.travis-ci.com/build/150456525",
+          "method": "GET",
+          "headers_sent": {
+            "User-Agent": "TestRank-ci-end-probe/1.0",
+            "Accept": "application/json",
+            "Travis-API-Version": "3"
+          },
+          "access_classification": "http_response",
+          "http_status": 404,
+          "final_url": "https://api.travis-ci.com/build/150456525",
+          "content_type": "application/json",
+          "body_limit_bytes": 8192,
+          "body_truncated": false,
+          "bounded_body_sha256": "b30819690c875a82e1793b15d94b5e971dcedb473874e554f3b6ec9a6c2b0cb9",
+          "body_excerpt": "{\n  \"@type\": \"error\",\n  \"error_type\": \"not_found\",\n  \"error_message\": \"build not found (or insufficient access)\",\n  \"resource_type\": \"build\"\n}",
+          "request_started_at_utc": "2026-10-24T17:34:31.152106+00:00"
+        }
+      ],
+      "result": "Six observed HTTP 404 responses; no build payload or finished_at."
+    },
+    "api_family": "V3"
+  },
+  "direct_http_attempts_v2_1": {
+    "api_family": "V2.1",
+    "documentation_url": "https://docs.travis-ci.com/api/",
+    "media_type_note": "The official current historical API reference prescribes application/vnd.travis-ci.2.1+json and documents GET /builds/{build.id}. It describes V2.1 as the same API data as V2 with differences in HTTP status handling. The literal older .2+json media type was not used.",
+    "permission_mode": "require_escalated",
+    "approval_outcome": "authorized_and_executed",
+    "network_stage": "Direct authorized network; no repeat of the already-known sandbox network error.",
+    "requests": [
+      {
+        "url": "https://api.travis-ci.org/builds/1053608",
+        "method": "GET",
+        "api_family": "V2.1",
+        "request_started_at_utc": "2026-10-24T17:44:59.160477+00:00",
+        "headers_sent": {
+          "User-Agent": "TestRank-ci-end-probe/1.0",
+          "Accept": "application/vnd.travis-ci.2.1+json"
+        },
+        "accepted_finished_at": null,
+        "build_id_check": "not_possible_without_build_payload",
+        "repository_slug_check": "not_possible_without_repository_payload",
+        "timestamp_check": "not_possible_without_explicit_timestamps",
+        "access_classification": "http_response",
+        "http_status": 404,
+        "final_url": "https://api.travis-ci.org/builds/1053608",
+        "content_type": "application/json",
+        "body_limit_bytes": 8192,
+        "body_truncated": false,
+        "bounded_body_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "body_excerpt": "{}\n",
+        "request_completed_at_utc": "2026-10-24T17:45:00.138611+00:00"
+      },
+      {
+        "url": "https://api.travis-ci.org/builds/11687985",
+        "method": "GET",
+        "api_family": "V2.1",
+        "request_started_at_utc": "2026-10-24T17:44:59.163472+00:00",
+        "headers_sent": {
+          "User-Agent": "TestRank-ci-end-probe/1.0",
+          "Accept": "application/vnd.travis-ci.2.1+json"
+        },
+        "accepted_finished_at": null,
+        "build_id_check": "not_possible_without_build_payload",
+        "repository_slug_check": "not_possible_without_repository_payload",
+        "timestamp_check": "not_possible_without_explicit_timestamps",
+        "access_classification": "http_response",
+        "http_status": 404,
+        "final_url": "https://api.travis-ci.org/builds/11687985",
+        "content_type": "application/json",
+        "body_limit_bytes": 8192,
+        "body_truncated": false,
+        "bounded_body_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "body_excerpt": "{}\n",
+        "request_completed_at_utc": "2026-10-24T17:45:00.107252+00:00"
+      },
+      {
+        "url": "https://api.travis-ci.org/builds/150456525",
+        "method": "GET",
+        "api_family": "V2.1",
+        "request_started_at_utc": "2026-10-24T17:44:59.163472+00:00",
+        "headers_sent": {
+          "User-Agent": "TestRank-ci-end-probe/1.0",
+          "Accept": "application/vnd.travis-ci.2.1+json"
+        },
+        "accepted_finished_at": null,
+        "build_id_check": "not_possible_without_build_payload",
+        "repository_slug_check": "not_possible_without_repository_payload",
+        "timestamp_check": "not_possible_without_explicit_timestamps",
+        "access_classification": "http_response",
+        "http_status": 404,
+        "final_url": "https://api.travis-ci.org/builds/150456525",
+        "content_type": "application/json",
+        "body_limit_bytes": 8192,
+        "body_truncated": false,
+        "bounded_body_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "body_excerpt": "{}\n",
+        "request_completed_at_utc": "2026-10-24T17:45:00.140721+00:00"
+      },
+      {
+        "url": "https://api.travis-ci.com/builds/1053608",
+        "method": "GET",
+        "api_family": "V2.1",
+        "request_started_at_utc": "2026-10-24T17:45:00.107252+00:00",
+        "headers_sent": {
+          "User-Agent": "TestRank-ci-end-probe/1.0",
+          "Accept": "application/vnd.travis-ci.2.1+json"
+        },
+        "accepted_finished_at": null,
+        "build_id_check": "not_possible_without_build_payload",
+        "repository_slug_check": "not_possible_without_repository_payload",
+        "timestamp_check": "not_possible_without_explicit_timestamps",
+        "access_classification": "http_response",
+        "http_status": 404,
+        "final_url": "https://api.travis-ci.com/builds/1053608",
+        "content_type": "application/json",
+        "body_limit_bytes": 8192,
+        "body_truncated": false,
+        "bounded_body_sha256": "1c24dfc95ed3ede1cb30a1c3ebfa3d86f5231cd3d0f5b7160faeef448235b2f1",
+        "body_excerpt": "{\"file\":\"not found\"}",
+        "request_completed_at_utc": "2026-10-24T17:45:00.981681+00:00"
+      },
+      {
+        "url": "https://api.travis-ci.com/builds/11687985",
+        "method": "GET",
+        "api_family": "V2.1",
+        "request_started_at_utc": "2026-10-24T17:45:00.138611+00:00",
+        "headers_sent": {
+          "User-Agent": "TestRank-ci-end-probe/1.0",
+          "Accept": "application/vnd.travis-ci.2.1+json"
+        },
+        "accepted_finished_at": null,
+        "build_id_check": "not_possible_without_build_payload",
+        "repository_slug_check": "not_possible_without_repository_payload",
+        "timestamp_check": "not_possible_without_explicit_timestamps",
+        "access_classification": "http_response",
+        "http_status": 404,
+        "final_url": "https://api.travis-ci.com/builds/11687985",
+        "content_type": "application/json",
+        "body_limit_bytes": 8192,
+        "body_truncated": false,
+        "bounded_body_sha256": "1c24dfc95ed3ede1cb30a1c3ebfa3d86f5231cd3d0f5b7160faeef448235b2f1",
+        "body_excerpt": "{\"file\":\"not found\"}",
+        "request_completed_at_utc": "2026-10-24T17:45:00.982684+00:00"
+      },
+      {
+        "url": "https://api.travis-ci.com/builds/150456525",
+        "method": "GET",
+        "api_family": "V2.1",
+        "request_started_at_utc": "2026-10-24T17:45:00.140721+00:00",
+        "headers_sent": {
+          "User-Agent": "TestRank-ci-end-probe/1.0",
+          "Accept": "application/vnd.travis-ci.2.1+json"
+        },
+        "accepted_finished_at": null,
+        "build_id_check": "not_possible_without_build_payload",
+        "repository_slug_check": "not_possible_without_repository_payload",
+        "timestamp_check": "not_possible_without_explicit_timestamps",
+        "access_classification": "http_response",
+        "http_status": 404,
+        "final_url": "https://api.travis-ci.com/builds/150456525",
+        "content_type": "application/json",
+        "body_limit_bytes": 8192,
+        "body_truncated": false,
+        "bounded_body_sha256": "1c24dfc95ed3ede1cb30a1c3ebfa3d86f5231cd3d0f5b7160faeef448235b2f1",
+        "body_excerpt": "{\"file\":\"not found\"}",
+        "request_completed_at_utc": "2026-10-24T17:45:00.998530+00:00"
+      }
+    ],
+    "result": "Six observed HTTP 404 responses: .org body {} and .com body {\"file\":\"not found\"}. No build payload or finished_at."
+  }
+}

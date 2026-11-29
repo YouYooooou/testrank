@@ -1,0 +1,176 @@
+{
+  "verified": true,
+  "method": "read-only independent stdlib SQL/XML/hash/rank calculations",
+  "old_rows_preserved": {
+    "runs": 26,
+    "run_reports": 262,
+    "observations": 262,
+    "provenance": 104,
+    "decisions": 23
+  },
+  "snapshot_rows": {
+    "runs": 30,
+    "run_reports": 266,
+    "observations": 266,
+    "provenance": 120,
+    "decisions": 27
+  },
+  "snapshot_sha256": "a30404b5d7081c3ba48b0fde3ec8383943491478b6bdde042de37be9fff7147a",
+  "protocol_sha256": "8b530db83892c03ba5066618d8562c5a0551b6dfa2f551547fa78411b9727d3b",
+  "results_json_recomputed": true,
+  "attempts": 4,
+  "reports_checked": 4,
+  "reported_cases_checked": 16,
+  "complete_populations": 2,
+  "captures_with_detection_metrics": 1,
+  "runs": [
+    {
+      "run_id": "LittleProxy-followup-20261112-01-7062538",
+      "reason": null,
+      "orders": {
+        "changed_name_proximity_first": {
+          "rank": 1,
+          "rank_fraction": 0.5,
+          "recall_at_budget": 1.0
+        },
+        "history_failure_first": {
+          "rank": 2,
+          "rank_fraction": 1.0,
+          "recall_at_budget": 0.0
+        },
+        "random_seeded": {
+          "rank": 1,
+          "rank_fraction": 0.5,
+          "recall_at_budget": 1.0
+        },
+        "selector_declared": {
+          "rank": 2,
+          "rank_fraction": 1.0,
+          "recall_at_budget": 0.0
+        },
+        "short_history_duration_first": {
+          "rank": 2,
+          "rank_fraction": 1.0,
+          "recall_at_budget": 0.0
+        }
+      }
+    },
+    {
+      "run_id": "jade4j-followup-20261112-02-24eb359",
+      "reason": "run_not_finished_with_reports",
+      "orders": {}
+    },
+    {
+      "run_id": "LittleProxy-followup-20261112-03-faba98f",
+      "reason": null,
+      "orders": {
+        "changed_name_proximity_first": {
+          "rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "history_failure_first": {
+          "rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "random_seeded": {
+          "rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "selector_declared": {
+          "rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        },
+        "short_history_duration_first": {
+          "rank": null,
+          "rank_fraction": null,
+          "recall_at_budget": null
+        }
+      }
+    },
+    {
+      "run_id": "jade4j-followup-20261112-04-20f39c5",
+      "reason": "run_not_finished_with_reports",
+      "orders": {}
+    }
+  ],
+  "jade_retry": {
+    "results_available": true,
+    "verified": true,
+    "protocol_sha256": "c8a6bd7001e13be9a514a7f51298a9ff14c9638148e3793ff7a0e3942b9d0271",
+    "snapshot_sha256": "f4854aa43e94bb272054f7a7882fa357e00c920ec8eafb3f5b00a61efcea98e0",
+    "initial_rows_preserved": {
+      "runs": 30,
+      "run_reports": 266,
+      "observations": 266,
+      "provenance": 120,
+      "decisions": 27
+    },
+    "snapshot_rows": {
+      "runs": 32,
+      "run_reports": 266,
+      "observations": 266,
+      "provenance": 128,
+      "decisions": 29
+    },
+    "counts_checked": {
+      "reports": 0,
+      "reported_cases": 0,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "runs": [
+      {
+        "run_id": "jade4j-followup-20261112-02-24eb359-retry",
+        "head": "24eb359abfbd9c5bd1281f225583e326d28e6afb",
+        "capture_status": "collected",
+        "maven_exit": 1,
+        "report_count": 0,
+        "status": "not_evaluable",
+        "reason": "run_not_finished_with_reports",
+        "outcomes": null,
+        "recall_budget": 1,
+        "ranks": {},
+        "recall_at_budget": {}
+      },
+      {
+        "run_id": "jade4j-followup-20261112-04-20f39c5-retry",
+        "head": "20f39c575255aa1a02b7397cabbbab1ebd7c5700",
+        "capture_status": "collected",
+        "maven_exit": 1,
+        "report_count": 0,
+        "status": "not_evaluable",
+        "reason": "run_not_finished_with_reports",
+        "outcomes": null,
+        "recall_budget": 1,
+        "ranks": {},
+        "recall_at_budget": {}
+      }
+    ]
+  },
+  "model_trained": false,
+  "orders_applied": false,
+  "junit_diagnostic": {
+    "log_hashes_verified": true,
+    "case_counts": [
+      11,
+      11
+    ],
+    "failure_counts": [
+      1,
+      0
+    ],
+    "registry_used": false
+  },
+  "active_registry_counts": {
+    "runs": 32,
+    "observations": 266,
+    "reported_cases": 1378
+  },
+  "verified_at_utc": "2026-11-12T15:34:30.428978+00:00",
+  "report_sha256": "1a3bda19bc2912d03fac5107095d606a8fba9143a7736744bea80b9cc623e1ca"
+}

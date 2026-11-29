@@ -1,0 +1,31 @@
+{
+  "source": {
+    "metadata_filename": "final-2017-01-25.csv.gz",
+    "metadata_sha256": "d04ad99ddfb2220ca8d7e7fdae63820a853d2b4a022705d46550691471fee0dc",
+    "start_field": "gh_build_started_at",
+    "finish_field": null,
+    "commit_field": "tr_original_commit",
+    "timezone": "UTC; timezone-less TravisTorrent values interpreted using documented UTC convention"
+  },
+  "counters": {
+    "metadata_rows": 3881992
+  },
+  "totals": {
+    "invalid_raw_id_rows": 0,
+    "raw_jobs": 110126,
+    "baseline_jobs_mapped": 6198,
+    "metadata_jobs_mapped": 30924,
+    "jobs_with_build": 33676,
+    "jobs_with_start": 30924,
+    "jobs_with_finish": 0,
+    "temporal_ready_jobs": 0,
+    "conflicts": 0,
+    "builds": 24335,
+    "passed_builds": 14075,
+    "failed_builds": 5543,
+    "jobs_with_commits": 66447
+  },
+  "projects_with_direct_metadata": 9,
+  "membership_only_additional_jobs": 0,
+  "note": "Full archive audit: all3881992 rows,9of20 projectslugs present, no additional coverage via tr_jobs JSON lists."
+}

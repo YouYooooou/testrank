@@ -1,0 +1,396 @@
+{
+  "schema_version": 1,
+  "verified_at": "2026-10-31T00:28:51.000416+00:00",
+  "kind": "new_local_replays_of_archived_code",
+  "live_registry": "data/processed/prospective.sqlite",
+  "immutable_snapshot": {
+    "path": "data/processed/prospective-snapshot-2026-10-31.sqlite",
+    "sha256": "33ce185a8f7f99eb402bf5d6abe0484426ed3b6c734288c9fe1f8f555bf54ec9"
+  },
+  "totals": {
+    "successful_local_runs": 3,
+    "reports": 6,
+    "class_observations": 6,
+    "method_executions": 24,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "runs": [
+    {
+      "run_id": "lp-20261031-01-47bee7b",
+      "head_sha": "47bee7b5e44b9ec514cd55be919aa3512abb74dc",
+      "pom_sha256": "d124e6f659f9765472efbd443808934b8d113f08d4d823def80669e25d4d34c2",
+      "begun_at": "2026-10-31T00:21:37.845381+00:00",
+      "observed_available_at": "2026-10-31T00:24:35.860502+00:00",
+      "exit_code": 0,
+      "reports": [
+        {
+          "report_id": 1,
+          "run_id": "lp-20261031-01-47bee7b",
+          "ordinal": 0,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest.xml",
+          "sha256": "f08bc6e92d391608b8bcd32ab5aab848e88d3cd6d9e405c503c71b0f4752e12d",
+          "bytes": 8220,
+          "source_mtime_ns": 1793406273291513600,
+          "archive_relative_path": "prospective.sqlite.reports/lp-20261031-01-47bee7b/0000-f08bc6e92d391608b8bcd32ab5aab848e88d3cd6d9e405c503c71b0f4752e12d.xml"
+        },
+        {
+          "report_id": 2,
+          "run_id": "lp-20261031-01-47bee7b",
+          "ordinal": 1,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.impl.ProxyUtilsTest.xml",
+          "sha256": "d2db2d2664768524cc4c2f628ada3f4fd3e84590a81bf23a51f7ecd885ccc555",
+          "bytes": 8895,
+          "source_mtime_ns": 1793406273597108900,
+          "archive_relative_path": "prospective.sqlite.reports/lp-20261031-01-47bee7b/0001-d2db2d2664768524cc4c2f628ada3f4fd3e84590a81bf23a51f7ecd885ccc555.xml"
+        }
+      ],
+      "observations": [
+        {
+          "observation_id": 1,
+          "report_id": 1,
+          "suite_index": 0,
+          "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "testcase_count": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "duration_seconds": 2.739
+        },
+        {
+          "observation_id": 2,
+          "report_id": 2,
+          "suite_index": 0,
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testcase_count": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "duration_seconds": 0.29500000000000004
+        }
+      ],
+      "method_executions": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "prior_captured_runs_before_begin": [],
+      "completion_kind": "manual_local_declaration",
+      "executor": {
+        "run_id": "lp-20261031-01-47bee7b",
+        "repository": "data/processed/workspaces/2026-10-31/LittleProxy",
+        "command": [
+          "mvn",
+          "--batch-mode",
+          "--no-transfer-progress",
+          "-Dtest=ProxyUtilsTest,ProxyToServerConnectionUtilsTest",
+          "-DfailIfNoTests=true",
+          "test"
+        ],
+        "java_home": "data/processed/tools/temurin8/jdk8u504-b01",
+        "kind": "supervised_local_bootstrap",
+        "started_at": "2026-10-31T00:21:36.431641+00:00",
+        "pid": 42324,
+        "exit_code": 0,
+        "process_finished_at": "2026-10-31T00:24:34.269974+00:00",
+        "log_sha256": "e0f8484cc0806e6bed94ebaebf5926110765568d0155e411d8f584b1f3805a6e"
+      }
+    },
+    {
+      "run_id": "lp-20261031-02-ac8a466",
+      "head_sha": "ac8a466f6ca9db64efecbc72972502cfe6ec19d5",
+      "pom_sha256": "d124e6f659f9765472efbd443808934b8d113f08d4d823def80669e25d4d34c2",
+      "begun_at": "2026-10-31T00:26:02.141778+00:00",
+      "observed_available_at": "2026-10-31T00:26:19.054264+00:00",
+      "exit_code": 0,
+      "reports": [
+        {
+          "report_id": 3,
+          "run_id": "lp-20261031-02-ac8a466",
+          "ordinal": 0,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest.xml",
+          "sha256": "c37983447e691c60ef23dc8cf2df2fc3c42a4f6b140048e8c5d535a8fc9f5c2d",
+          "bytes": 8326,
+          "source_mtime_ns": 1793406376862042400,
+          "archive_relative_path": "prospective.sqlite.reports/lp-20261031-02-ac8a466/0000-c37983447e691c60ef23dc8cf2df2fc3c42a4f6b140048e8c5d535a8fc9f5c2d.xml"
+        },
+        {
+          "report_id": 4,
+          "run_id": "lp-20261031-02-ac8a466",
+          "ordinal": 1,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.impl.ProxyUtilsTest.xml",
+          "sha256": "41cda62e6c2bae5b8fb42bc90e82e240e73c3c3cbd76d7037188aa631c6cd789",
+          "bytes": 8999,
+          "source_mtime_ns": 1793406377055021500,
+          "archive_relative_path": "prospective.sqlite.reports/lp-20261031-02-ac8a466/0001-41cda62e6c2bae5b8fb42bc90e82e240e73c3c3cbd76d7037188aa631c6cd789.xml"
+        }
+      ],
+      "observations": [
+        {
+          "observation_id": 3,
+          "report_id": 3,
+          "suite_index": 0,
+          "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "testcase_count": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "duration_seconds": 1.63
+        },
+        {
+          "observation_id": 4,
+          "report_id": 4,
+          "suite_index": 0,
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testcase_count": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "duration_seconds": 0.17
+        }
+      ],
+      "method_executions": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "prior_captured_runs_before_begin": [
+        "lp-20261031-01-47bee7b"
+      ],
+      "completion_kind": "manual_local_declaration",
+      "executor": {
+        "kind": "supervised_local_process",
+        "command": [
+          "mvn",
+          "--batch-mode",
+          "--no-transfer-progress",
+          "test",
+          "-DfailIfNoTests=true",
+          "-Dsurefire.failIfNoSpecifiedTests=true",
+          "-Dtest=ProxyUtilsTest,ProxyToServerConnectionUtilsTest"
+        ],
+        "cwd": "data/processed/workspaces/2026-10-31/LittleProxy",
+        "versions": {
+          "maven": {
+            "command": [
+              "mvn",
+              "--version"
+            ],
+            "exit_code": 0,
+            "public_version_lines": [
+              "Apache Maven 3.9.10 (5f519b97e944483d878815739f519b2eade0a91d)",
+              "Java version: 1.8.0_504, vendor: Temurin, runtime: data/processed/tools/temurin8/jdk8u504-b01/jre"
+            ]
+          },
+          "java": {
+            "command": [
+              "data/processed/tools/temurin8/jdk8u504-b01/bin/java.exe",
+              "-version"
+            ],
+            "exit_code": 0,
+            "public_version_lines": [
+              "openjdk version \"1.8.0_504\"",
+              "OpenJDK Runtime Environment (Temurin)(build 1.8.0_504-b01)",
+              "OpenJDK 64-Bit Server VM (Temurin)(build 25.504-b01, mixed mode)"
+            ]
+          }
+        },
+        "java_home": "data/processed/tools/temurin8/jdk8u504-b01",
+        "ci_attestation": false
+      }
+    },
+    {
+      "run_id": "lp-20261031-03-70edbe1",
+      "head_sha": "70edbe1c502d79449fb5ceb9d00cca6a0759d56f",
+      "pom_sha256": "a0aefcb8b62e5f7f23440ad70979ea1922755cdb220cd2030f3535f40619e90e",
+      "begun_at": "2026-10-31T00:27:07.202344+00:00",
+      "observed_available_at": "2026-10-31T00:27:46.962737+00:00",
+      "exit_code": 0,
+      "reports": [
+        {
+          "report_id": 5,
+          "run_id": "lp-20261031-03-70edbe1",
+          "ordinal": 0,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest.xml",
+          "sha256": "4e8be59dbf7dfac6e118d0ac54412dc3e60fc8dbc886d1974f7e8dc3128d309b",
+          "bytes": 8328,
+          "source_mtime_ns": 1793406463076270500,
+          "archive_relative_path": "prospective.sqlite.reports/lp-20261031-03-70edbe1/0000-4e8be59dbf7dfac6e118d0ac54412dc3e60fc8dbc886d1974f7e8dc3128d309b.xml"
+        },
+        {
+          "report_id": 6,
+          "run_id": "lp-20261031-03-70edbe1",
+          "ordinal": 1,
+          "source_relative_path": "target/surefire-reports/TEST-org.littleshoot.proxy.impl.ProxyUtilsTest.xml",
+          "sha256": "2683389137eb14438706f78122cefbe6a94047355c5fdeb9b5fc080985f76c4c",
+          "bytes": 9003,
+          "source_mtime_ns": 1793406463633364300,
+          "archive_relative_path": "prospective.sqlite.reports/lp-20261031-03-70edbe1/0001-2683389137eb14438706f78122cefbe6a94047355c5fdeb9b5fc080985f76c4c.xml"
+        }
+      ],
+      "observations": [
+        {
+          "observation_id": 5,
+          "report_id": 5,
+          "suite_index": 0,
+          "classname": "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "testcase_count": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "duration_seconds": 3.581
+        },
+        {
+          "observation_id": 6,
+          "report_id": 6,
+          "suite_index": 0,
+          "classname": "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testcase_count": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "duration_seconds": 0.534
+        }
+      ],
+      "method_executions": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "prior_captured_runs_before_begin": [
+        "lp-20261031-01-47bee7b",
+        "lp-20261031-02-ac8a466"
+      ],
+      "completion_kind": "manual_local_declaration",
+      "executor": {
+        "kind": "supervised_local_process",
+        "command": [
+          "mvn",
+          "--batch-mode",
+          "--no-transfer-progress",
+          "test",
+          "-DfailIfNoTests=true",
+          "-Dsurefire.failIfNoSpecifiedTests=true",
+          "-Dtest=ProxyUtilsTest,ProxyToServerConnectionUtilsTest"
+        ],
+        "cwd": "data/processed/workspaces/2026-10-31/LittleProxy",
+        "versions": {
+          "maven": {
+            "command": [
+              "mvn",
+              "--version"
+            ],
+            "exit_code": 0,
+            "public_version_lines": [
+              "Apache Maven 3.9.10 (5f519b97e944483d878815739f519b2eade0a91d)",
+              "Java version: 1.8.0_504, vendor: Temurin, runtime: data/processed/tools/temurin8/jdk8u504-b01/jre"
+            ]
+          },
+          "java": {
+            "command": [
+              "data/processed/tools/temurin8/jdk8u504-b01/bin/java.exe",
+              "-version"
+            ],
+            "exit_code": 0,
+            "public_version_lines": [
+              "openjdk version \"1.8.0_504\"",
+              "OpenJDK Runtime Environment (Temurin)(build 1.8.0_504-b01)",
+              "OpenJDK 64-Bit Server VM (Temurin)(build 25.504-b01, mixed mode)"
+            ]
+          }
+        },
+        "java_home": "data/processed/tools/temurin8/jdk8u504-b01",
+        "ci_attestation": false
+      }
+    }
+  ],
+  "checks": {
+    "integrity_and_foreign_keys": true,
+    "raw_xml_hashes_and_counts_recomputed": true,
+    "planned_two_classes_and_eight_methods_per_run": true,
+    "all_outcomes_zero_failure_error_skip": true,
+    "capture_precedes_later_run_beginnings": true,
+    "no_active_run": true,
+    "original_csv_ci_normalized_and_target_databases_unchanged": true,
+    "all_execution_json_log_hashes_and_time_order_verified": true,
+    "original_pom_checkout_content_matches_each_captured_commit": true,
+    "working_tree_clean_after_three_maven_runs": true
+  },
+  "runtime": {
+    "java_home": "data/processed/tools/temurin8/jdk8u504-b01",
+    "version": "8.0.504+1",
+    "archive": "OpenJDK8U-jdk_x64_windows_hotspot_8u504b01.zip",
+    "sha256": "ea43d46ede95b51e44a12c66711706cddc762e0a766c54bccea18954e902b2aa",
+    "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u504-b01/OpenJDK8U-jdk_x64_windows_hotspot_8u504b01.zip",
+    "metadata_url": "https://api.adoptium.net/v3/assets/latest/8/hotspot?architecture=x64&image_type=jdk&os=windows&vendor=eclipse"
+  },
+  "original_travis_ci_jobs_reproduced": false,
+  "predictions_collected": 0,
+  "model_trained": false,
+  "failure_detection_metrics_evaluable": false,
+  "timing_benchmark": false,
+  "execution_artifacts": [
+    {
+      "metadata": "data/processed/maven-runs/2026-10-31/lp-20261031-01-47bee7b/execution.json",
+      "metadata_sha256": "4c62f4aa0cee16e00ffdace7ea1dee065990a20cc79f729c0bb31f5b4ecb304a",
+      "log": "data/processed/maven-runs/2026-10-31/lp-20261031-01-47bee7b/maven.log",
+      "log_sha256": "e0f8484cc0806e6bed94ebaebf5926110765568d0155e411d8f584b1f3805a6e",
+      "process_exit_code": 0,
+      "process_started_at": "2026-10-31T00:21:36.431641+00:00",
+      "process_ended_at": "2026-10-31T00:24:34.269974+00:00"
+    },
+    {
+      "metadata": "data/processed/maven-runs/2026-10-31/lp-20261031-02-ac8a466.json",
+      "metadata_sha256": "2efccbe156e125e7150cb055f133b2ac82fc78c5617a9b2d0819428bac0fb991",
+      "log": "data/processed/maven-runs/2026-10-31/lp-20261031-02-ac8a466.maven.log",
+      "log_sha256": "3338f41e25ad13357d12f24b0bd7043ef84a779aaf8e073870dafd2709dc5ec4",
+      "process_exit_code": 0,
+      "process_started_at": "2026-10-31T00:26:02.165317+00:00",
+      "process_ended_at": "2026-10-31T00:26:17.706904+00:00"
+    },
+    {
+      "metadata": "data/processed/maven-runs/2026-10-31/lp-20261031-03-70edbe1.json",
+      "metadata_sha256": "1adeeaed497cebb1ade288cdc956301bfba6849a21ee993fb174d82cd102538e",
+      "log": "data/processed/maven-runs/2026-10-31/lp-20261031-03-70edbe1.maven.log",
+      "log_sha256": "84dca2363774ed82ce52ae42d46cefd1578ff0de7d5b447ee09373a9ea70174b",
+      "process_exit_code": 0,
+      "process_started_at": "2026-10-31T00:27:07.213619+00:00",
+      "process_ended_at": "2026-10-31T00:27:44.844285+00:00"
+    }
+  ],
+  "pom_checkout_evidence": [
+    {
+      "head_sha": "47bee7b5e44b9ec514cd55be919aa3512abb74dc",
+      "git_blob_content_sha256": "7ce4c7e2455576cecc625b5b3ddb33a92797ee4d83c313a4e26bc70692d64ca7",
+      "checkout_content_sha256": "d124e6f659f9765472efbd443808934b8d113f08d4d823def80669e25d4d34c2",
+      "checkout_crlf_count": 712,
+      "git_blob_crlf_count": 0,
+      "content_equal_after_line_ending_normalization": true
+    },
+    {
+      "head_sha": "ac8a466f6ca9db64efecbc72972502cfe6ec19d5",
+      "git_blob_content_sha256": "7ce4c7e2455576cecc625b5b3ddb33a92797ee4d83c313a4e26bc70692d64ca7",
+      "checkout_content_sha256": "d124e6f659f9765472efbd443808934b8d113f08d4d823def80669e25d4d34c2",
+      "checkout_crlf_count": 712,
+      "git_blob_crlf_count": 0,
+      "content_equal_after_line_ending_normalization": true
+    },
+    {
+      "head_sha": "70edbe1c502d79449fb5ceb9d00cca6a0759d56f",
+      "git_blob_content_sha256": "e2cf3073edff5860fc71ed5971bbc049df5cca080e75e34af6ba6e1f8c215250",
+      "checkout_content_sha256": "a0aefcb8b62e5f7f23440ad70979ea1922755cdb220cd2030f3535f40619e90e",
+      "checkout_crlf_count": 712,
+      "git_blob_crlf_count": 0,
+      "content_equal_after_line_ending_normalization": true
+    }
+  ],
+  "software_validation": {
+    "command": ".venv/Scripts/python.exe -m unittest discover -s ml/tests",
+    "tests_run": 189,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 129.813,
+    "new_supervisor_and_path_cases": 17,
+    "previous_tests_unchanged": true,
+    "windows_parent_and_child_timeout_and_interruption_tests_passed": true,
+    "validated_at": "2026-10-31T00:41:07.913947+00:00"
+  }
+}

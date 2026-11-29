@@ -1,0 +1,692 @@
+{
+  "verified_at_utc": "2026-11-02T11:42:08.992800+00:00",
+  "method": "Independent stdlib SQL/XML/hash/Git/log checks, no business parser/auditor imports",
+  "snapshot_sha256": "4e29dd284eaf3cfdf11a4a23700d945f00d839fda638d6256569f769eb8948b1",
+  "protocol_sha256": "37967198dcce6f6d5c23317ef36d2b23b63f6504af8ba9291a159ec0b3be95e1",
+  "main_registry_sha256": "6dc6e9bb51016c8f85dafde3c3a5b5b806a8b8c6a889ef1e654f70be95754a4f",
+  "main_registry_and_snapshot_unchanged": true,
+  "old_workspaces_unchanged": true,
+  "diagnostic_workspace_clean": true,
+  "executed_code_archived_and_pins_verified": true,
+  "run_count": 5,
+  "reports": 25,
+  "class_observations": 25,
+  "method_executions": 75,
+  "baseline_method_executions": 45,
+  "baseline_status_variation": [
+    {
+      "classname": "org.littleshoot.proxy.DirectRequestTest",
+      "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+      "statuses": [
+        "error",
+        "no_failure_reported",
+        "no_failure_reported"
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "run_id": "lp-diag-20261102-01-baseline",
+      "mode": "baseline",
+      "actual_reported_class_order": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyUtilsTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.StopProxyTest"
+      ],
+      "method_count": 15,
+      "error_count": 1,
+      "exit_code": 1,
+      "direct_methods": [
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+          "status": "error",
+          "duration_seconds": 5.109,
+          "error_type": "org.junit.runners.model.TestTimedOutException",
+          "error_message": "test timed out after 5000 milliseconds",
+          "stack": "org.junit.runners.model.TestTimedOutException: test timed out after 5000 milliseconds\n\tat org.littleshoot.proxy.DirectRequestTest.testAnswerBadRequestInsteadOfEndlessLoop(DirectRequestTest.java:50)\n"
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAnswerFromFilterShouldBeServed",
+          "status": "no_failure_reported",
+          "duration_seconds": 1.758,
+          "error_type": null,
+          "error_message": null,
+          "stack": null
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testHttpsShouldCancelConnection",
+          "status": "no_failure_reported",
+          "duration_seconds": 1.221,
+          "error_type": null,
+          "error_message": null,
+          "stack": null
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAllowRequestToOriginServerWithOverride",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.216,
+          "error_type": null,
+          "error_message": null,
+          "stack": null
+        }
+      ],
+      "all_method_identities": [
+        [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "testAllowRequestToOriginServerWithOverride",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "testAnswerBadRequestInsteadOfEndlessLoop",
+          "error"
+        ],
+        [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "testAnswerFromFilterShouldBeServed",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "testHttpsShouldCancelConnection",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.ProxyHeadersTest",
+          "testProxyRemovesConnectionHeadersFromServer",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.StopProxyTest",
+          "testAbort",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.StopProxyTest",
+          "testStop",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "testParseAddresses",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testAddNewViaHeader",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testAddNewViaHeaderToExistingViaHeader",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testCommaSeparatedHeaderValues",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testIsResponseSelfTerminating",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testParseHostAndPort",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testRemoveSdchEncoding",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testSplitCommaSeparatedHeaderValues",
+          "no_failure_reported"
+        ]
+      ],
+      "decision_sha256": "2d994355fe8b8e09191768d44ad6abb8c7f164a8141bad1e33d56badc7d1f4fb",
+      "process_seconds": 97.145498,
+      "decision_default_order_label_inaccurate_for_control": false
+    },
+    {
+      "run_id": "lp-diag-20261102-02-baseline",
+      "mode": "baseline",
+      "actual_reported_class_order": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyUtilsTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.StopProxyTest"
+      ],
+      "method_count": 15,
+      "error_count": 0,
+      "exit_code": 0,
+      "direct_methods": [
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+          "status": "no_failure_reported",
+          "duration_seconds": 4.805,
+          "error_type": null,
+          "error_message": null,
+          "stack": null
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAnswerFromFilterShouldBeServed",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.101,
+          "error_type": null,
+          "error_message": null,
+          "stack": null
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testHttpsShouldCancelConnection",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.316,
+          "error_type": null,
+          "error_message": null,
+          "stack": null
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAllowRequestToOriginServerWithOverride",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.108,
+          "error_type": null,
+          "error_message": null,
+          "stack": null
+        }
+      ],
+      "all_method_identities": [
+        [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "testAllowRequestToOriginServerWithOverride",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "testAnswerBadRequestInsteadOfEndlessLoop",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "testAnswerFromFilterShouldBeServed",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "testHttpsShouldCancelConnection",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.ProxyHeadersTest",
+          "testProxyRemovesConnectionHeadersFromServer",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.StopProxyTest",
+          "testAbort",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.StopProxyTest",
+          "testStop",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "testParseAddresses",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testAddNewViaHeader",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testAddNewViaHeaderToExistingViaHeader",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testCommaSeparatedHeaderValues",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testIsResponseSelfTerminating",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testParseHostAndPort",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testRemoveSdchEncoding",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testSplitCommaSeparatedHeaderValues",
+          "no_failure_reported"
+        ]
+      ],
+      "decision_sha256": "34e8ca4b99cfe368698887db22892609609d41e61d5be96693db62249655e378",
+      "process_seconds": 37.752935,
+      "decision_default_order_label_inaccurate_for_control": false
+    },
+    {
+      "run_id": "lp-diag-20261102-03-baseline",
+      "mode": "baseline",
+      "actual_reported_class_order": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyUtilsTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.StopProxyTest"
+      ],
+      "method_count": 15,
+      "error_count": 0,
+      "exit_code": 0,
+      "direct_methods": [
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+          "status": "no_failure_reported",
+          "duration_seconds": 4.828,
+          "error_type": null,
+          "error_message": null,
+          "stack": null
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAnswerFromFilterShouldBeServed",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.127,
+          "error_type": null,
+          "error_message": null,
+          "stack": null
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testHttpsShouldCancelConnection",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.366,
+          "error_type": null,
+          "error_message": null,
+          "stack": null
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAllowRequestToOriginServerWithOverride",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.109,
+          "error_type": null,
+          "error_message": null,
+          "stack": null
+        }
+      ],
+      "all_method_identities": [
+        [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "testAllowRequestToOriginServerWithOverride",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "testAnswerBadRequestInsteadOfEndlessLoop",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "testAnswerFromFilterShouldBeServed",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "testHttpsShouldCancelConnection",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.ProxyHeadersTest",
+          "testProxyRemovesConnectionHeadersFromServer",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.StopProxyTest",
+          "testAbort",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.StopProxyTest",
+          "testStop",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "testParseAddresses",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testAddNewViaHeader",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testAddNewViaHeaderToExistingViaHeader",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testCommaSeparatedHeaderValues",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testIsResponseSelfTerminating",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testParseHostAndPort",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testRemoveSdchEncoding",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testSplitCommaSeparatedHeaderValues",
+          "no_failure_reported"
+        ]
+      ],
+      "decision_sha256": "5def2f73fdb10335c70c032adc082ccec48c2a520e43ec2670d480d69a5626d7",
+      "process_seconds": 37.853848,
+      "decision_default_order_label_inaccurate_for_control": false
+    },
+    {
+      "run_id": "lp-diag-20261102-04-fullstack",
+      "mode": "full_stacktrace",
+      "actual_reported_class_order": [
+        "org.littleshoot.proxy.DirectRequestTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyUtilsTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.StopProxyTest"
+      ],
+      "method_count": 15,
+      "error_count": 0,
+      "exit_code": 0,
+      "direct_methods": [
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+          "status": "no_failure_reported",
+          "duration_seconds": 4.759,
+          "error_type": null,
+          "error_message": null,
+          "stack": null
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAnswerFromFilterShouldBeServed",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.109,
+          "error_type": null,
+          "error_message": null,
+          "stack": null
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testHttpsShouldCancelConnection",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.335,
+          "error_type": null,
+          "error_message": null,
+          "stack": null
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAllowRequestToOriginServerWithOverride",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.108,
+          "error_type": null,
+          "error_message": null,
+          "stack": null
+        }
+      ],
+      "all_method_identities": [
+        [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "testAllowRequestToOriginServerWithOverride",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "testAnswerBadRequestInsteadOfEndlessLoop",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "testAnswerFromFilterShouldBeServed",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "testHttpsShouldCancelConnection",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.ProxyHeadersTest",
+          "testProxyRemovesConnectionHeadersFromServer",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.StopProxyTest",
+          "testAbort",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.StopProxyTest",
+          "testStop",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "testParseAddresses",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testAddNewViaHeader",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testAddNewViaHeaderToExistingViaHeader",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testCommaSeparatedHeaderValues",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testIsResponseSelfTerminating",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testParseHostAndPort",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testRemoveSdchEncoding",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testSplitCommaSeparatedHeaderValues",
+          "no_failure_reported"
+        ]
+      ],
+      "decision_sha256": "8a65b9e4ceb7a7a77ea2c8da554b8c3d30a0b0deb6bd70bb00f6146a6a071dfb",
+      "process_seconds": 36.80323,
+      "decision_default_order_label_inaccurate_for_control": false
+    },
+    {
+      "run_id": "lp-diag-20261102-05-reverse",
+      "mode": "order_control",
+      "actual_reported_class_order": [
+        "org.littleshoot.proxy.impl.ProxyUtilsTest",
+        "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+        "org.littleshoot.proxy.StopProxyTest",
+        "org.littleshoot.proxy.ProxyHeadersTest",
+        "org.littleshoot.proxy.DirectRequestTest"
+      ],
+      "method_count": 15,
+      "error_count": 0,
+      "exit_code": 0,
+      "direct_methods": [
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAnswerBadRequestInsteadOfEndlessLoop",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.396,
+          "error_type": null,
+          "error_message": null,
+          "stack": null
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAnswerFromFilterShouldBeServed",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.123,
+          "error_type": null,
+          "error_message": null,
+          "stack": null
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testHttpsShouldCancelConnection",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.33,
+          "error_type": null,
+          "error_message": null,
+          "stack": null
+        },
+        {
+          "classname": "org.littleshoot.proxy.DirectRequestTest",
+          "name": "testAllowRequestToOriginServerWithOverride",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.13,
+          "error_type": null,
+          "error_message": null,
+          "stack": null
+        }
+      ],
+      "all_method_identities": [
+        [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "testAllowRequestToOriginServerWithOverride",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "testAnswerBadRequestInsteadOfEndlessLoop",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "testAnswerFromFilterShouldBeServed",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.DirectRequestTest",
+          "testHttpsShouldCancelConnection",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.ProxyHeadersTest",
+          "testProxyRemovesConnectionHeadersFromServer",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.StopProxyTest",
+          "testAbort",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.StopProxyTest",
+          "testStop",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyToServerConnectionUtilsTest",
+          "testParseAddresses",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testAddNewViaHeader",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testAddNewViaHeaderToExistingViaHeader",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testCommaSeparatedHeaderValues",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testIsResponseSelfTerminating",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testParseHostAndPort",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testRemoveSdchEncoding",
+          "no_failure_reported"
+        ],
+        [
+          "org.littleshoot.proxy.impl.ProxyUtilsTest",
+          "testSplitCommaSeparatedHeaderValues",
+          "no_failure_reported"
+        ]
+      ],
+      "decision_sha256": "f75fecc9fca1675f2a71d799cc7ed870bb1bf68e52458479ca6e0ad13cd56c42",
+      "process_seconds": 40.203419,
+      "decision_default_order_label_inaccurate_for_control": true
+    }
+  ],
+  "root_cause_established": false,
+  "training_or_ranking": false,
+  "deviation": "Run05 journal retains a default no-Surefire-control phrase despite explicit executor/metadata reverse order; immutable evidence retained. Post-batch guard forbids this combination, comparison evaluator excludes such controls."
+}

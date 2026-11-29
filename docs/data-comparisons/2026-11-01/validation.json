@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-11-01T12:46:28.710821+00:00",
+  "python_tests": {
+    "command": ".\\.venv\\Scripts\\python.exe -m unittest discover -s ml/tests -v",
+    "count": 295,
+    "seconds": 404.126,
+    "result": "OK",
+    "log": "data/processed/comparisons/2026-11-01/tests.log",
+    "log_sha256": "206a3ece180626176babd10a69b7e58366e27d868d3d7f54509ce34d63aa0cbe"
+  },
+  "python_syntax_files": 33,
+  "json_files": 3,
+  "local_markdown_links": 91,
+  "git_diff_check": "passed",
+  "snapshot_unchanged": true,
+  "code_matches_verified_after_batch_hashes": true,
+  "report_sha256": "8e01b820e3e7ac54a202af60a542c8ef10264bef5ffa09e7f6010a2ddb5aa5bb"
+}

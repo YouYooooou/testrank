@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "capture_completed_at": "2026-10-26T17:33:58.476458+00:00",
+  "normalized_database_sha256": "9302e4e17c9f65e198ddaee5032dfa41955750c41619684624e312b50bbc1ab4",
+  "previous_targets_sha256": "ced2f3e0be422ff200ce16f2e8c74f112bcded24585c2bfeed2091be1981bdf7",
+  "evidence_sha256": "90cc9d46df7442ecca6f74110fd6dd732bde20d0398562240f27ff1b52f662f9",
+  "all_groups_and_observation_counts_match_normalized_source": true,
+  "all_original_associations_and_commit_relationships_preserved": true,
+  "all_source_matches_link_to_recorded_original_tree_entries": true,
+  "unique_source_blob_sha256_independently_verified": 171,
+  "source_and_previous_targets_unchanged": true,
+  "candidate_labels_by_source_status": {
+    "source_match": 7126,
+    "original_object_missing": 3085,
+    "missing_original_commit": 4515
+  },
+  "source_matched_candidates_by_label": {
+    "0": 6964,
+    "1": 162
+  },
+  "historical_candidates": 0,
+  "training_enabled": false,
+  "ci_database_sha256": "8945c7b93124326db6f0003de22feee9d60642f2f48ee7718dfcaca36bd0939d",
+  "raw_csv_sha256": "4e41b18241133d877951eb32aa796898e6cb167cf6d3740e29996c8763824b95",
+  "ci_database_and_raw_csv_unchanged": true
+}

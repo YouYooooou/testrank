@@ -1,0 +1,117 @@
+.profiles-context {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 19px;
+  border: 1px solid #e1e5f3;
+  border-radius: 10px;
+  background: #f0f2fc;
+  color: #677391;
+  font-size: 14px;
+}
+.profiles-context > .icon { color: #8273bb; }
+.profiles-context p { flex: 1; line-height: 1.7; }
+.profiles-context a { white-space: nowrap; font-weight: 550; }
+.profiles-layout { display: grid; grid-template-columns: minmax(270px, .85fr) minmax(0, 1.5fr); gap: 24px; align-items: start; }
+.managed-profiles { list-style: none; margin: 0; padding: 0; }
+.managed-profile { padding: 21px 24px; border-top: 1px solid #e9edf5; }
+.managed-profile.editing { background: #faf9ff; box-shadow: inset 3px 0 #9790cf; }
+.managed-profile-heading { display: flex; gap: 10px; align-items: flex-start; justify-content: space-between; }
+.managed-profile-heading h3 { font-size: 16px; color: #3c4d69; line-height: 1.6; font-weight: 600; overflow-wrap: anywhere; }
+.managed-profile-heading > .status { font-size: 14px; padding: 3px 7px; flex-shrink: 0; }
+.managed-profile-id { color: #929aab; display: block; margin-top: 4px; font-size: 14px; overflow-wrap: anywhere; }
+.managed-profile > p { font-size: 14px; line-height: 1.75; margin-top: 13px; color: #7a879d; overflow-wrap: anywhere; }
+.managed-profile-metadata { display: flex; flex-wrap: wrap; gap: 6px 15px; font-size: 14px; color: #766d96; margin-top: 13px; overflow-wrap: anywhere; }
+.managed-profile-metadata > span { max-width: 100%; }
+.managed-profile-actions { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: 17px; }
+.managed-profile-actions .button { min-height: 35px; padding: 7px 12px; }
+.delete-link { color: #9e6e60; margin-left: auto; }
+.profile-list-refresh { padding: 14px 24px; font-size: 14px; color: #8b95a8; border-top: 1px solid #edf0f6; }
+.profile-editor-form { padding: 0 24px 24px; }
+.profile-editor-form > fieldset { padding: 0; margin: 0; border: 0; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+.profile-fields-two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.profile-field { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.profile-field > span { color: #4f5e79; font-size: 14px; font-weight: 550; }
+.profile-field input,
+.profile-field textarea { border: 1px solid #dce3ee; border-radius: 7px; color: #40516d; background: #fff; padding: 11px 12px; width: 100%; font: inherit; font-size: 15px; line-height: 1.6; }
+.profile-field input { height: 45px; }
+.profile-field textarea { resize: vertical; min-height: 80px; }
+.profile-field textarea[name="classes"] { font-family: "SFMono-Regular",Consolas,"Liberation Mono",monospace; font-size: 14px; line-height: 1.85; }
+.profile-field input[readonly] { background: #f5f7fb; border-color: #e6eaf2; color: #8390a7; }
+.profile-field input::placeholder,
+.profile-field textarea::placeholder { font-size: 14px; color: #8792a7; }
+.profile-field small { color: #818da4; font-size: 14px; line-height: 1.65; }
+.profile-offline { display: flex; align-items: flex-start; gap: 9px; font-size: 14px; line-height: 1.7; color: #60708b; padding-top: 3px; }
+.profile-offline input { width: 16px; height: 16px; accent-color: #6c5dc1; margin: 4px 0 0; flex-shrink: 0; }
+.profile-verification-note { display: flex; align-items: flex-start; gap: 9px; margin-top: 24px; color: #7a849c; padding: 13px; background: #f7f8fc; border-radius: 7px; }
+.profile-verification-note .icon { width: 17px; height: 17px; flex-shrink: 0; margin-top: 3px; }
+.profile-verification-note p { font-size: 14px; line-height: 1.75; }
+.profile-editor-actions { margin-top: 20px; display: flex; gap: 12px; align-items: center; justify-content: flex-end; flex-wrap: wrap; }
+.profile-editor-form > fieldset:disabled input,
+.profile-editor-form > fieldset:disabled textarea { color: #8892a6; background: #f7f8fc; }
+.profile-success { border: 1px solid #d8e9de; border-radius: 10px; background: #f1f9f4; padding: 17px 20px; display: flex; align-items: flex-start; gap: 13px; color: #4c7e65; }
+.profile-success > .icon { margin-top: 2px; color: #569276; }
+.profile-success > div,
+.profile-success > p { flex: 1; min-width: 0; }
+.profile-success strong { font-size: 16px; font-weight: 550; }
+.profile-success p { font-size: 14px; margin-top: 5px; line-height: 1.75; }
+.profile-success > .button { align-self: center; }
+.profile-notice { padding: 15px 18px; margin-top: -10px; border-radius: 8px; border: 1px solid #eee2c6; background: #fffaed; color: #8c754a; font-size: 14px; line-height: 1.8; }
+.profile-delete-confirm { display: flex; align-items: center; justify-content: space-between; gap: 25px; padding: 22px; border: 1px solid #eedbd2; background: #fff8f3; border-radius: 10px; }
+.profile-delete-confirm h2 { font-size: 17px; color: #8e5f4e; }
+.profile-delete-confirm p { margin-top: 8px; font-size: 14px; line-height: 1.7; color: #9b8172; }
+.profile-delete-actions { display: flex; gap: 10px; flex-shrink: 0; flex-wrap: wrap; }
+.button-danger { background: #a96654; border-color: #a96654; color: white; }
+.button-danger:hover:not(:disabled) { background: #925745; border-color: #925745; }
+.profile-verdict { padding: 20px 24px 23px; border-top: 1px solid #e9edf5; background: #fcfdff; }
+.profile-verdict-heading { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 18px; }
+.profile-verdict-heading > .icon { width: 21px; height: 21px; margin-top: 2px; }
+.profile-verdict-heading.valid > .icon { color: #548f6e; }
+.profile-verdict-heading.invalid > .icon { color: #b68046; }
+.profile-verdict-heading h3 { font-size: 16px; font-weight: 600; color: #52647c; }
+.profile-verdict-heading p { margin-top: 4px; font-size: 14px; color: #8b96a9; }
+.profile-checks { display: flex; flex-direction: column; gap: 16px; list-style: none; margin: 0; padding: 0; }
+.profile-checks li { display: flex; align-items: flex-start; gap: 10px; }
+.profile-check-icon { flex-shrink: 0; margin-top: 3px; }
+.profile-check-icon .icon { height: 17px; width: 17px; }
+.profile-checks li > div { flex: 1; min-width: 0; }
+.profile-checks strong { display: block; font-size: 14px; color: #596982; font-weight: 550; }
+.profile-checks p { margin-top: 4px; color: #8190a6; line-height: 1.75; font-size: 14px; overflow-wrap: anywhere; }
+.profile-check-status { font-size: 14px; white-space: nowrap; margin-top: 1px; }
+.check-ok { color: #4f8a6d; }
+.check-error { color: #a96654; }
+.check-warning { color: #9c7a40; }
+
+@media (max-width: 1150px) {
+  .profiles-layout { grid-template-columns: 1fr; }
+  .managed-profiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .managed-profile:nth-child(even) { border-left: 1px solid #e9edf5; }
+  .profile-delete-confirm { flex-wrap: wrap; gap: 18px; }
+  .profile-delete-actions { margin-left: auto; }
+}
+@media (max-width: 650px) {
+  .profiles-context { flex-wrap: wrap; align-items: flex-start; padding: 15px; gap: 10px; }
+  .profiles-context p { flex-basis: calc(100% - 34px); }
+  .profiles-context a { margin-left: 31px; }
+  .profiles-layout { gap: 20px; }
+  .managed-profiles { grid-template-columns: 1fr; }
+  .managed-profile { padding: 19px; }
+  .managed-profile:nth-child(even) { border-left: 0; }
+  .profile-editor-form { padding: 0 18px 20px; }
+  .profile-fields-two { grid-template-columns: 1fr; gap: 18px; }
+  .profile-field input,
+  .profile-field textarea { font-size: 16px; }
+  .profile-editor-actions { flex-direction: column; align-items: stretch; }
+  .profile-editor-actions .button { min-height: 44px; }
+  .profile-success { padding: 16px; flex-wrap: wrap; gap: 11px; }
+  .profile-success > div,
+  .profile-success > p { flex-basis: calc(100% - 34px); }
+  .profile-success > .button { margin-left: 32px; }
+  .profile-delete-confirm { padding: 18px; }
+  .profile-delete-actions { display: flex; width: 100%; }
+  .profile-delete-actions > .button { flex: 1; white-space: normal; }
+  .profile-verdict { padding: 19px 18px 22px; }
+  .profile-checks li { gap: 8px; flex-wrap: wrap; }
+  .profile-checks li > div { flex-basis: calc(100% - 25px); }
+  .profile-check-status { margin-left: 25px; }
+}

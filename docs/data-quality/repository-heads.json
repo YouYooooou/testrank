@@ -1,0 +1,1883 @@
+{
+  "schema_version": 1,
+  "scope": "archived_repository_heads_only",
+  "observed_on": "2026-10-24",
+  "project_count": 20,
+  "method": {
+    "source": "Local bare Git repositories; no working-tree checkout",
+    "commands": [
+      "git --git-dir=<repository> rev-parse HEAD",
+      "git --git-dir=<repository> ls-tree -r --name-only <head_sha>",
+      "git --git-dir=<repository> show <head_sha>:<manifest_path>"
+    ],
+    "csv_datasets_scanned": false,
+    "builds_or_tests_executed": false,
+    "xml_scope": "Root POM direct modules and profile modules; nested POMs also parsed when no root POM exists"
+  },
+  "category_counts": {
+    "gradle_root_present": 2,
+    "maven_modules_declared": 10,
+    "maven_single_module_indication": 4,
+    "nested_maven_layout": 1,
+    "no_maven_or_gradle_manifest_found": 2,
+    "root_pom_requires_review": 1
+  },
+  "provisional_cross_quality_candidates": [
+    {
+      "project": "brettwooldridge@HikariCP",
+      "status": "Indice Maven mono-module au HEAD ; croiser volume, qualité et historique."
+    },
+    {
+      "project": "adamfisk@LittleProxy",
+      "status": "Indice Maven mono-module au HEAD ; conserver les répétitions divergentes et examiner les noms atypiques."
+    },
+    {
+      "project": "dynjs@dynjs",
+      "status": "Indice Maven mono-module au HEAD ; croiser qualité et nombre de builds contenant des échecs de tests."
+    },
+    {
+      "project": "neuland@jade4j",
+      "status": "Indice Maven mono-module au HEAD ; nombreuses durées nulles à examiner avant les métriques de temps."
+    }
+  ],
+  "candidate_counterexample": {
+    "project": "jsprit@jsprit",
+    "status": "Piste examinée, pas retenue comme indice mono-module au HEAD : cinq modules racine et trois déclarations supplémentaires dans le profil selected-build."
+  },
+  "limitations": [
+    "HEAD archivé ≠ historique RTPTorrent : la présence ou l’absence d’un manifeste ici ne certifie aucun ancien commit du dataset.",
+    "Présence d’un pom.xml ≠ build reproductible : aucun checkout, compilation, téléchargement de dépendances ni exécution de tests n’a été effectué.",
+    "Les modules recensés sont les déclarations XML directes et celles des profils du POM inspecté ; aucun effective-pom ni profil Maven n’a été évalué.",
+    "Les POM imbriqués peuvent être des exemples, ressources, archétypes ou fixtures de tests ; leur nombre n’est pas un nombre de modules actifs.",
+    "Les lignes include de Gradle sont des indices textuels ; aucune configuration Gradle n’a été évaluée.",
+    "Ces indices doivent être croisés avec les labels, répétitions, couverture CI, dates et compatibilité des commits étudiés ; aucune sélection définitive de projets n’est effectuée."
+  ],
+  "projects": [
+    {
+      "project": "adamfisk@LittleProxy",
+      "repository": "data/raw/rtptorrent/MSR2/repo/adamfisk@LittleProxy",
+      "head_sha": "70edbe1c502d79449fb5ceb9d00cca6a0759d56f",
+      "root_files": [
+        ".gitignore",
+        ".travis.yml",
+        "COPYRIGHT.txt",
+        "LICENSE.txt",
+        "Netty_4_Upgrade_Notes.md",
+        "README.md",
+        "Yuml_Class_Diagram.md",
+        "buildSite.bash",
+        "chain_proxy_keystore_1.jks",
+        "deploy.bash",
+        "littleproxy.properties",
+        "littleproxy_cert",
+        "littleproxy_keystore.jks",
+        "perf.bash",
+        "perfServer.bash",
+        "pom.xml",
+        "run.bash",
+        "tagRelease.bash"
+      ],
+      "root_build_files": [
+        "pom.xml"
+      ],
+      "root_pom": {
+        "path": "pom.xml",
+        "artifact_id": "littleproxy",
+        "packaging": "jar",
+        "modules": [],
+        "profile_modules": []
+      },
+      "pom_paths": [
+        "pom.xml"
+      ],
+      "nested_pom_count": 0,
+      "nested_pom_details_when_no_root_pom": [],
+      "root_gradle_files": [],
+      "nested_gradle_paths": [],
+      "root_gradle_settings": [],
+      "indicative_category": "maven_single_module_indication",
+      "indicative_conclusion": "Un seul pom.xml, sans module déclaré : indice favorable à Maven mono-module à ce HEAD, à confirmer sur les commits étudiés."
+    },
+    {
+      "project": "apache@sling",
+      "repository": "data/raw/rtptorrent/MSR2/repo/apache@sling",
+      "head_sha": "0ba22b0c0d8b2b8701bc0906eaad53b349765f8b",
+      "root_files": [
+        "README.md"
+      ],
+      "root_build_files": [],
+      "root_pom": null,
+      "pom_paths": [],
+      "nested_pom_count": 0,
+      "nested_pom_details_when_no_root_pom": [],
+      "root_gradle_files": [],
+      "nested_gradle_paths": [],
+      "root_gradle_settings": [],
+      "indicative_category": "no_maven_or_gradle_manifest_found",
+      "indicative_conclusion": "Aucun pom.xml ni manifeste Gradle racine trouvé ; ce constat au HEAD ne renseigne pas les anciens builds."
+    },
+    {
+      "project": "brettwooldridge@HikariCP",
+      "repository": "data/raw/rtptorrent/MSR2/repo/brettwooldridge@HikariCP",
+      "head_sha": "0d2531a93988449d08010c45d8f84410805b142c",
+      "root_files": [
+        ".editorconfig",
+        ".gitignore",
+        ".travis.yml",
+        "CHANGES",
+        "LICENSE",
+        "README.md",
+        "TODO.md",
+        "codecov.yml",
+        "eclipse.code.format.xml",
+        "logo.png",
+        "pom.xml"
+      ],
+      "root_build_files": [
+        "pom.xml"
+      ],
+      "root_pom": {
+        "path": "pom.xml",
+        "artifact_id": "HikariCP",
+        "packaging": "bundle",
+        "modules": [],
+        "profile_modules": []
+      },
+      "pom_paths": [
+        "pom.xml"
+      ],
+      "nested_pom_count": 0,
+      "nested_pom_details_when_no_root_pom": [],
+      "root_gradle_files": [],
+      "nested_gradle_paths": [],
+      "root_gradle_settings": [],
+      "indicative_category": "maven_single_module_indication",
+      "indicative_conclusion": "Un seul pom.xml, sans module déclaré : indice favorable à Maven mono-module à ce HEAD, à confirmer sur les commits étudiés."
+    },
+    {
+      "project": "CloudifySource@cloudify",
+      "repository": "data/raw/rtptorrent/MSR2/repo/CloudifySource@cloudify",
+      "head_sha": "8d9ccc4196f3f90e58d3b0e028c571b6c3c5c4ed",
+      "root_files": [
+        ".gitattributes",
+        ".gitignore",
+        ".travis.yml",
+        "README.md",
+        "third_party.md"
+      ],
+      "root_build_files": [],
+      "root_pom": null,
+      "pom_paths": [
+        "CLI/pom.xml",
+        "USM/pom.xml",
+        "cloudify/pom.xml",
+        "cloudify/tools/maven-plugins/s3client-maven-plugin/pom.xml",
+        "domain/pom.xml",
+        "dsl-backwards/pom.xml",
+        "dsl/pom.xml",
+        "esc-commands/pom.xml",
+        "esc-config/pom.xml",
+        "esc/pom.xml",
+        "management-space/pom.xml",
+        "rest-client/pom.xml",
+        "restful/pom.xml",
+        "security-ldap/pom.xml",
+        "security/pom.xml",
+        "utility-domain/pom.xml",
+        "version/pom.xml"
+      ],
+      "nested_pom_count": 17,
+      "nested_pom_details_when_no_root_pom": [
+        {
+          "path": "CLI/pom.xml",
+          "artifact_id": "CLI",
+          "packaging": "jar",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "USM/pom.xml",
+          "artifact_id": "USM",
+          "packaging": "jar",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "cloudify/pom.xml",
+          "artifact_id": "cloudify",
+          "packaging": "pom",
+          "modules": [
+            "../CLI",
+            "../esc",
+            "../esc-commands",
+            "../USM",
+            "../security",
+            "../security-ldap",
+            "../restful",
+            "../dsl",
+            "../domain",
+            "../utility-domain",
+            "../rest-client",
+            "../management-space",
+            "../version",
+            "../esc-config",
+            "../dsl-backwards"
+          ],
+          "profile_modules": []
+        },
+        {
+          "path": "cloudify/tools/maven-plugins/s3client-maven-plugin/pom.xml",
+          "artifact_id": "s3client-maven-plugin",
+          "packaging": "maven-plugin",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "domain/pom.xml",
+          "artifact_id": "domain",
+          "packaging": "jar",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "dsl-backwards/pom.xml",
+          "artifact_id": "dsl-backwards",
+          "packaging": "jar",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "dsl/pom.xml",
+          "artifact_id": "dsl",
+          "packaging": "jar",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "esc-commands/pom.xml",
+          "artifact_id": "esc-commands",
+          "packaging": "jar (implicit)",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "esc-config/pom.xml",
+          "artifact_id": "esc-config",
+          "packaging": "jar",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "esc/pom.xml",
+          "artifact_id": "esc",
+          "packaging": "jar",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "management-space/pom.xml",
+          "artifact_id": "management-space",
+          "packaging": "jar",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "rest-client/pom.xml",
+          "artifact_id": "rest-client",
+          "packaging": "jar (implicit)",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "restful/pom.xml",
+          "artifact_id": "restful",
+          "packaging": "war",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "security-ldap/pom.xml",
+          "artifact_id": "security-ldap",
+          "packaging": "jar",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "security/pom.xml",
+          "artifact_id": "security",
+          "packaging": "jar",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "utility-domain/pom.xml",
+          "artifact_id": "utility-domain",
+          "packaging": "jar (implicit)",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "version/pom.xml",
+          "artifact_id": "version",
+          "packaging": "jar",
+          "modules": [],
+          "profile_modules": []
+        }
+      ],
+      "root_gradle_files": [],
+      "nested_gradle_paths": [],
+      "root_gradle_settings": [],
+      "indicative_category": "nested_maven_layout",
+      "indicative_conclusion": "POM absent de la racine mais présent dans des sous-répertoires ; examiner les agrégateurs et l’unité réellement construite."
+    },
+    {
+      "project": "deeplearning4j@deeplearning4j",
+      "repository": "data/raw/rtptorrent/MSR2/repo/deeplearning4j@deeplearning4j",
+      "head_sha": "49955eaafc735d3ce4c9daee182c565ae6f78e49",
+      "root_files": [
+        ".gitignore",
+        "CONTRIBUTING.md",
+        "Jenkinsfile",
+        "LICENSE",
+        "README.md",
+        "change-cuda-versions.sh",
+        "change-scala-versions.sh",
+        "perform-release.sh",
+        "pom.xml"
+      ],
+      "root_build_files": [
+        "pom.xml"
+      ],
+      "root_pom": {
+        "path": "pom.xml",
+        "artifact_id": "deeplearning4j",
+        "packaging": "pom",
+        "modules": [
+          "libnd4j",
+          "nd4j",
+          "datavec",
+          "deeplearning4j",
+          "arbiter",
+          "nd4s",
+          "gym-java-client",
+          "rl4j",
+          "scalnet",
+          "jumpy",
+          "pydatavec",
+          "pydl4j"
+        ],
+        "profile_modules": []
+      },
+      "pom_paths": [
+        "arbiter/arbiter-core/pom.xml",
+        "arbiter/arbiter-deeplearning4j/pom.xml",
+        "arbiter/arbiter-server/pom.xml",
+        "arbiter/arbiter-ui/pom.xml",
+        "arbiter/pom.xml",
+        "datavec/datavec-api/pom.xml",
+        "datavec/datavec-arrow/pom.xml",
+        "datavec/datavec-camel/pom.xml",
+        "datavec/datavec-data/datavec-data-audio/pom.xml",
+        "datavec/datavec-data/datavec-data-codec/pom.xml",
+        "datavec/datavec-data/datavec-data-image/pom.xml",
+        "datavec/datavec-data/datavec-data-nlp/pom.xml",
+        "datavec/datavec-data/pom.xml",
+        "datavec/datavec-excel/pom.xml",
+        "datavec/datavec-geo/pom.xml",
+        "datavec/datavec-hadoop/pom.xml",
+        "datavec/datavec-jdbc/pom.xml",
+        "datavec/datavec-local/pom.xml",
+        "datavec/datavec-perf/pom.xml",
+        "datavec/datavec-python/pom.xml",
+        "datavec/datavec-spark-inference-parent/datavec-spark-inference-client/pom.xml",
+        "datavec/datavec-spark-inference-parent/datavec-spark-inference-model/pom.xml",
+        "datavec/datavec-spark-inference-parent/datavec-spark-inference-server/pom.xml",
+        "datavec/datavec-spark-inference-parent/pom.xml",
+        "datavec/datavec-spark/pom.xml",
+        "datavec/pom.xml",
+        "deeplearning4j/deeplearning4j-common/pom.xml",
+        "deeplearning4j/deeplearning4j-core/pom.xml",
+        "deeplearning4j/deeplearning4j-cuda/pom.xml",
+        "deeplearning4j/deeplearning4j-data/deeplearning4j-datasets/pom.xml",
+        "deeplearning4j/deeplearning4j-data/deeplearning4j-datavec-iterators/pom.xml",
+        "deeplearning4j/deeplearning4j-data/deeplearning4j-utility-iterators/pom.xml",
+        "deeplearning4j/deeplearning4j-data/pom.xml",
+        "deeplearning4j/deeplearning4j-dataimport-solrj/pom.xml",
+        "deeplearning4j/deeplearning4j-graph/pom.xml",
+        "deeplearning4j/deeplearning4j-manifold/deeplearning4j-tsne/pom.xml",
+        "deeplearning4j/deeplearning4j-manifold/pom.xml",
+        "deeplearning4j/deeplearning4j-modelexport-solr/pom.xml",
+        "deeplearning4j/deeplearning4j-modelimport/pom.xml",
+        "deeplearning4j/deeplearning4j-nearestneighbors-parent/deeplearning4j-nearestneighbor-server/pom.xml",
+        "deeplearning4j/deeplearning4j-nearestneighbors-parent/deeplearning4j-nearestneighbors-client/pom.xml",
+        "deeplearning4j/deeplearning4j-nearestneighbors-parent/deeplearning4j-nearestneighbors-model/pom.xml",
+        "deeplearning4j/deeplearning4j-nearestneighbors-parent/nearestneighbor-core/pom.xml",
+        "deeplearning4j/deeplearning4j-nearestneighbors-parent/pom.xml",
+        "deeplearning4j/deeplearning4j-nlp-parent/deeplearning4j-nlp-chinese/pom.xml",
+        "deeplearning4j/deeplearning4j-nlp-parent/deeplearning4j-nlp-japanese/pom.xml",
+        "deeplearning4j/deeplearning4j-nlp-parent/deeplearning4j-nlp-korean/pom.xml",
+        "deeplearning4j/deeplearning4j-nlp-parent/deeplearning4j-nlp-uima/pom.xml",
+        "deeplearning4j/deeplearning4j-nlp-parent/deeplearning4j-nlp/pom.xml",
+        "deeplearning4j/deeplearning4j-nlp-parent/pom.xml",
+        "deeplearning4j/deeplearning4j-nn/pom.xml",
+        "deeplearning4j/deeplearning4j-remote/deeplearning4j-json-server/pom.xml",
+        "deeplearning4j/deeplearning4j-remote/pom.xml",
+        "deeplearning4j/deeplearning4j-scaleout/deeplearning4j-aws/pom.xml",
+        "deeplearning4j/deeplearning4j-scaleout/deeplearning4j-scaleout-parallelwrapper-parameter-server/pom.xml",
+        "deeplearning4j/deeplearning4j-scaleout/deeplearning4j-scaleout-parallelwrapper/pom.xml",
+        "deeplearning4j/deeplearning4j-scaleout/pom.xml",
+        "deeplearning4j/deeplearning4j-scaleout/spark/dl4j-spark-nlp-java8/pom.xml",
+        "deeplearning4j/deeplearning4j-scaleout/spark/dl4j-spark-nlp/pom.xml",
+        "deeplearning4j/deeplearning4j-scaleout/spark/dl4j-spark-parameterserver/pom.xml",
+        "deeplearning4j/deeplearning4j-scaleout/spark/dl4j-spark/pom.xml",
+        "deeplearning4j/deeplearning4j-scaleout/spark/pom.xml",
+        "deeplearning4j/deeplearning4j-ui-parent/deeplearning4j-ui-components/pom.xml",
+        "deeplearning4j/deeplearning4j-ui-parent/deeplearning4j-ui-model/pom.xml",
+        "deeplearning4j/deeplearning4j-ui-parent/deeplearning4j-ui-standalone/pom.xml",
+        "deeplearning4j/deeplearning4j-ui-parent/deeplearning4j-ui/pom.xml",
+        "deeplearning4j/deeplearning4j-ui-parent/deeplearning4j-vertx/pom.xml",
+        "deeplearning4j/deeplearning4j-ui-parent/pom.xml",
+        "deeplearning4j/deeplearning4j-util/pom.xml",
+        "deeplearning4j/deeplearning4j-zoo/pom.xml",
+        "deeplearning4j/dl4j-integration-tests/pom.xml",
+        "deeplearning4j/dl4j-perf/pom.xml",
+        "deeplearning4j/pom.xml",
+        "gym-java-client/pom.xml",
+        "jumpy/pom.xml",
+        "libnd4j/pom.xml",
+        "nd4j/nd4j-backends/nd4j-api-parent/nd4j-api/pom.xml",
+        "nd4j/nd4j-backends/nd4j-api-parent/nd4j-native-api/pom.xml",
+        "nd4j/nd4j-backends/nd4j-api-parent/pom.xml",
+        "nd4j/nd4j-backends/nd4j-backend-impls/nd4j-cuda-platform/pom.xml",
+        "nd4j/nd4j-backends/nd4j-backend-impls/nd4j-cuda/pom.xml",
+        "nd4j/nd4j-backends/nd4j-backend-impls/nd4j-native-platform/pom.xml",
+        "nd4j/nd4j-backends/nd4j-backend-impls/nd4j-native/pom.xml",
+        "nd4j/nd4j-backends/nd4j-backend-impls/pom.xml",
+        "nd4j/nd4j-backends/nd4j-tests-tensorflow/pom.xml",
+        "nd4j/nd4j-backends/nd4j-tests/pom.xml",
+        "nd4j/nd4j-backends/pom.xml",
+        "nd4j/nd4j-buffer/pom.xml",
+        "nd4j/nd4j-common/pom.xml",
+        "nd4j/nd4j-context/pom.xml",
+        "nd4j/nd4j-jdbc/nd4j-jdbc-api/pom.xml",
+        "nd4j/nd4j-jdbc/nd4j-jdbc-hsql/pom.xml",
+        "nd4j/nd4j-jdbc/nd4j-jdbc-mysql/pom.xml",
+        "nd4j/nd4j-jdbc/pom.xml",
+        "nd4j/nd4j-parameter-server-parent/nd4j-parameter-server-client/pom.xml",
+        "nd4j/nd4j-parameter-server-parent/nd4j-parameter-server-node/pom.xml",
+        "nd4j/nd4j-parameter-server-parent/nd4j-parameter-server-rocksdb-storage/pom.xml",
+        "nd4j/nd4j-parameter-server-parent/nd4j-parameter-server-status/pom.xml",
+        "nd4j/nd4j-parameter-server-parent/nd4j-parameter-server/pom.xml",
+        "nd4j/nd4j-parameter-server-parent/nd4j-parameterserver-model/pom.xml",
+        "nd4j/nd4j-parameter-server-parent/pom.xml",
+        "nd4j/nd4j-remote/nd4j-grpc-client/pom.xml",
+        "nd4j/nd4j-remote/nd4j-json-client/pom.xml",
+        "nd4j/nd4j-remote/nd4j-json-server/pom.xml",
+        "nd4j/nd4j-remote/pom.xml",
+        "nd4j/nd4j-serde/nd4j-aeron/pom.xml",
+        "nd4j/nd4j-serde/nd4j-arrow/pom.xml",
+        "nd4j/nd4j-serde/nd4j-camel-routes/nd4j-kafka/pom.xml",
+        "nd4j/nd4j-serde/nd4j-camel-routes/pom.xml",
+        "nd4j/nd4j-serde/nd4j-gson/pom.xml",
+        "nd4j/nd4j-serde/nd4j-jackson/pom.xml",
+        "nd4j/nd4j-serde/nd4j-kryo/pom.xml",
+        "nd4j/nd4j-serde/pom.xml",
+        "nd4j/nd4j-shade/guava/pom.xml",
+        "nd4j/nd4j-shade/jackson/pom.xml",
+        "nd4j/nd4j-shade/pom.xml",
+        "nd4j/nd4j-shade/protobuf/pom.xml",
+        "nd4j/nd4j-tensorflow/pom.xml",
+        "nd4j/nd4j-uberjar/pom.xml",
+        "nd4j/pom.xml",
+        "nd4s/pom.xml",
+        "pom.xml",
+        "pydatavec/pom.xml",
+        "pydl4j/pom.xml",
+        "rl4j/pom.xml",
+        "rl4j/rl4j-ale/pom.xml",
+        "rl4j/rl4j-api/pom.xml",
+        "rl4j/rl4j-core/pom.xml",
+        "rl4j/rl4j-doom/pom.xml",
+        "rl4j/rl4j-gym/pom.xml",
+        "rl4j/rl4j-malmo/pom.xml",
+        "scalnet/pom.xml"
+      ],
+      "nested_pom_count": 131,
+      "nested_pom_details_when_no_root_pom": [],
+      "root_gradle_files": [],
+      "nested_gradle_paths": [],
+      "root_gradle_settings": [],
+      "indicative_category": "maven_modules_declared",
+      "indicative_conclusion": "Maven avec modules déclarés dans le POM racine ou ses profils ; contre-indice au périmètre mono-module à ce HEAD."
+    },
+    {
+      "project": "doanduyhai@Achilles",
+      "repository": "data/raw/rtptorrent/MSR2/repo/doanduyhai@Achilles",
+      "head_sha": "b85a7f9b5e6415000787b833cdb3aa85c01ff660",
+      "root_files": [
+        ".gitignore",
+        ".travis.yml",
+        "LICENSE.txt",
+        "README.markdown",
+        "_config.yml",
+        "pom.xml",
+        "release-instructions.txt"
+      ],
+      "root_build_files": [
+        "pom.xml"
+      ],
+      "root_pom": {
+        "path": "pom.xml",
+        "artifact_id": "achilles",
+        "packaging": "pom",
+        "modules": [
+          "achilles-model",
+          "achilles-common",
+          "achilles-core",
+          "achilles-embedded",
+          "achilles-junit",
+          "achilles-schema-generator",
+          "integration-test-2_1",
+          "integration-test-2_2",
+          "integration-test-3_0",
+          "integration-test-3_2",
+          "integration-test-3_6",
+          "integration-test-3_7",
+          "integration-test-3_8",
+          "integration-test-3_10"
+        ],
+        "profile_modules": [
+          {
+            "profile_id": "DSE",
+            "modules": [
+              "integration-test-DSE_4-8",
+              "integration-test-DSE_5-0-0"
+            ]
+          }
+        ]
+      },
+      "pom_paths": [
+        "achilles-common/pom.xml",
+        "achilles-core/pom.xml",
+        "achilles-embedded/pom.xml",
+        "achilles-junit/pom.xml",
+        "achilles-model/pom.xml",
+        "achilles-schema-generator/pom.xml",
+        "integration-test-2_1/pom.xml",
+        "integration-test-2_2/pom.xml",
+        "integration-test-3_0/pom.xml",
+        "integration-test-3_10/pom.xml",
+        "integration-test-3_2/pom.xml",
+        "integration-test-3_6/pom.xml",
+        "integration-test-3_7/pom.xml",
+        "integration-test-3_8/pom.xml",
+        "integration-test-DSE_4-8/pom.xml",
+        "integration-test-DSE_5-0-0/pom.xml",
+        "pom.xml"
+      ],
+      "nested_pom_count": 16,
+      "nested_pom_details_when_no_root_pom": [],
+      "root_gradle_files": [],
+      "nested_gradle_paths": [],
+      "root_gradle_settings": [],
+      "indicative_category": "maven_modules_declared",
+      "indicative_conclusion": "Maven avec modules déclarés dans le POM racine ou ses profils ; contre-indice au périmètre mono-module à ce HEAD."
+    },
+    {
+      "project": "DSpace@DSpace",
+      "repository": "data/raw/rtptorrent/MSR2/repo/DSpace@DSpace",
+      "head_sha": "6c864d678c95141013214c0248141eca371c17bf",
+      "root_files": [
+        ".dockerignore",
+        ".gitattributes",
+        ".gitignore",
+        ".travis.yml",
+        "Dockerfile.cli.jdk8",
+        "Dockerfile.dependencies",
+        "Dockerfile.jdk8",
+        "Dockerfile.jdk8-test",
+        "LICENSE",
+        "LICENSES_THIRD_PARTY",
+        "LICENSE_HEADER",
+        "NOTICE",
+        "README.md",
+        "checkstyle-suppressions.xml",
+        "checkstyle.xml",
+        "docker-compose-cli.yml",
+        "docker-compose.yml",
+        "pom.xml"
+      ],
+      "root_build_files": [
+        "pom.xml"
+      ],
+      "root_pom": {
+        "path": "pom.xml",
+        "artifact_id": "dspace-parent",
+        "packaging": "pom",
+        "modules": [],
+        "profile_modules": [
+          {
+            "profile_id": "dspace",
+            "modules": [
+              "dspace"
+            ]
+          },
+          {
+            "profile_id": "dspace-api",
+            "modules": [
+              "dspace-api"
+            ]
+          },
+          {
+            "profile_id": "dspace-services",
+            "modules": [
+              "dspace-services"
+            ]
+          },
+          {
+            "profile_id": "dspace-oai",
+            "modules": [
+              "dspace-oai"
+            ]
+          },
+          {
+            "profile_id": "dspace-rdf",
+            "modules": [
+              "dspace-rdf"
+            ]
+          },
+          {
+            "profile_id": "dspace-rest",
+            "modules": [
+              "dspace-rest"
+            ]
+          },
+          {
+            "profile_id": "dspace-sword",
+            "modules": [
+              "dspace-sword"
+            ]
+          },
+          {
+            "profile_id": "dspace-swordv2",
+            "modules": [
+              "dspace-swordv2"
+            ]
+          },
+          {
+            "profile_id": "dspace-server-webapp",
+            "modules": [
+              "dspace-server-webapp"
+            ]
+          },
+          {
+            "profile_id": "release",
+            "modules": [
+              "dspace-api",
+              "dspace-oai",
+              "dspace-rdf",
+              "dspace-rest",
+              "dspace-services",
+              "dspace-sword",
+              "dspace-swordv2",
+              "dspace-server-webapp"
+            ]
+          }
+        ]
+      },
+      "pom_paths": [
+        "dspace-api/pom.xml",
+        "dspace-oai/pom.xml",
+        "dspace-rdf/pom.xml",
+        "dspace-rest/pom.xml",
+        "dspace-server-webapp/pom.xml",
+        "dspace-services/pom.xml",
+        "dspace-sword/pom.xml",
+        "dspace-swordv2/pom.xml",
+        "dspace/modules/additions/pom.xml",
+        "dspace/modules/pom.xml",
+        "dspace/modules/rest/pom.xml",
+        "dspace/modules/server/pom.xml",
+        "dspace/pom.xml",
+        "pom.xml"
+      ],
+      "nested_pom_count": 13,
+      "nested_pom_details_when_no_root_pom": [],
+      "root_gradle_files": [],
+      "nested_gradle_paths": [],
+      "root_gradle_settings": [],
+      "indicative_category": "maven_modules_declared",
+      "indicative_conclusion": "Maven avec modules déclarés dans le POM racine ou ses profils ; contre-indice au périmètre mono-module à ce HEAD."
+    },
+    {
+      "project": "dynjs@dynjs",
+      "repository": "data/raw/rtptorrent/MSR2/repo/dynjs@dynjs",
+      "head_sha": "4bc6715eff8768f8cd92c6a167d621bbfc1e1a91",
+      "root_files": [
+        ".gitignore",
+        ".travis.yml",
+        "LICENSE",
+        "README.markdown",
+        "pom.xml"
+      ],
+      "root_build_files": [
+        "pom.xml"
+      ],
+      "root_pom": {
+        "path": "pom.xml",
+        "artifact_id": "dynjs",
+        "packaging": "jar (implicit)",
+        "modules": [],
+        "profile_modules": []
+      },
+      "pom_paths": [
+        "pom.xml"
+      ],
+      "nested_pom_count": 0,
+      "nested_pom_details_when_no_root_pom": [],
+      "root_gradle_files": [],
+      "nested_gradle_paths": [],
+      "root_gradle_settings": [],
+      "indicative_category": "maven_single_module_indication",
+      "indicative_conclusion": "Un seul pom.xml, sans module déclaré : indice favorable à Maven mono-module à ce HEAD, à confirmer sur les commits étudiés."
+    },
+    {
+      "project": "eclipse@jetty.project",
+      "repository": "data/raw/rtptorrent/MSR2/repo/eclipse@jetty.project",
+      "head_sha": "86e33339166a47f1925af410f9919f93bdaeae23",
+      "root_files": [
+        ".gitattributes",
+        ".gitignore",
+        "CODE_COVERAGE.md",
+        "CONTRIBUTING.md",
+        "Jenkinsfile",
+        "Jmh_Jenkinsfile",
+        "KEYS.txt",
+        "LICENSE",
+        "NOTICE.txt",
+        "README.md",
+        "VERSION.txt",
+        "header-template.txt",
+        "pom.xml"
+      ],
+      "root_build_files": [
+        "pom.xml"
+      ],
+      "root_pom": {
+        "path": "pom.xml",
+        "artifact_id": "jetty-project",
+        "packaging": "pom",
+        "modules": [
+          "build-resources",
+          "jetty-ant",
+          "jetty-util",
+          "jetty-jmx",
+          "jetty-io",
+          "jetty-http",
+          "jetty-http2",
+          "jetty-server",
+          "jetty-xml",
+          "jetty-security",
+          "jetty-openid",
+          "jetty-servlet",
+          "jetty-webapp",
+          "jetty-fcgi",
+          "jetty-websocket",
+          "jetty-servlets",
+          "jetty-util-ajax",
+          "apache-jsp",
+          "apache-jstl",
+          "jetty-maven-plugin",
+          "jetty-jspc-maven-plugin",
+          "jetty-deploy",
+          "jetty-start",
+          "jetty-plus",
+          "jetty-annotations",
+          "jetty-jndi",
+          "jetty-jaas",
+          "jetty-cdi",
+          "jetty-spring",
+          "jetty-client",
+          "jetty-proxy",
+          "jetty-jaspi",
+          "jetty-rewrite",
+          "jetty-nosql",
+          "jetty-infinispan",
+          "jetty-gcloud",
+          "jetty-memcached",
+          "jetty-hazelcast",
+          "jetty-unixsocket",
+          "tests",
+          "examples",
+          "jetty-quickstart",
+          "jetty-distribution",
+          "jetty-runner",
+          "jetty-http-spi",
+          "jetty-osgi",
+          "jetty-alpn",
+          "jetty-home",
+          "jetty-bom",
+          "jetty-documentation"
+        ],
+        "profile_modules": [
+          {
+            "profile_id": "eclipse-release",
+            "modules": [
+              "aggregates/jetty-all"
+            ]
+          },
+          {
+            "profile_id": "ci",
+            "modules": [
+              "aggregates/jetty-all"
+            ]
+          }
+        ]
+      },
+      "pom_paths": [
+        "aggregates/jetty-all/pom.xml",
+        "aggregates/jetty-websocket-all/pom.xml",
+        "apache-jsp/pom.xml",
+        "apache-jstl/pom.xml",
+        "build-resources/pom.xml",
+        "examples/async-rest/async-rest-jar/pom.xml",
+        "examples/async-rest/async-rest-server/pom.xml",
+        "examples/async-rest/async-rest-webapp/pom.xml",
+        "examples/async-rest/pom.xml",
+        "examples/embedded/pom.xml",
+        "examples/pom.xml",
+        "jetty-alpn/jetty-alpn-client/pom.xml",
+        "jetty-alpn/jetty-alpn-conscrypt-client/pom.xml",
+        "jetty-alpn/jetty-alpn-conscrypt-server/pom.xml",
+        "jetty-alpn/jetty-alpn-java-client/pom.xml",
+        "jetty-alpn/jetty-alpn-java-server/pom.xml",
+        "jetty-alpn/jetty-alpn-server/pom.xml",
+        "jetty-alpn/pom.xml",
+        "jetty-annotations/pom.xml",
+        "jetty-ant/pom.xml",
+        "jetty-bom/pom.xml",
+        "jetty-cdi/pom.xml",
+        "jetty-client/pom.xml",
+        "jetty-deploy/pom.xml",
+        "jetty-distribution/pom.xml",
+        "jetty-documentation/pom.xml",
+        "jetty-fcgi/fcgi-client/pom.xml",
+        "jetty-fcgi/fcgi-server/pom.xml",
+        "jetty-fcgi/pom.xml",
+        "jetty-gcloud/jetty-gcloud-session-manager/pom.xml",
+        "jetty-gcloud/pom.xml",
+        "jetty-hazelcast/pom.xml",
+        "jetty-home/pom.xml",
+        "jetty-http-spi/pom.xml",
+        "jetty-http/pom.xml",
+        "jetty-http2/http2-client/pom.xml",
+        "jetty-http2/http2-common/pom.xml",
+        "jetty-http2/http2-hpack/pom.xml",
+        "jetty-http2/http2-http-client-transport/pom.xml",
+        "jetty-http2/http2-server/pom.xml",
+        "jetty-http2/pom.xml",
+        "jetty-infinispan/infinispan-common/pom.xml",
+        "jetty-infinispan/infinispan-embedded-query/pom.xml",
+        "jetty-infinispan/infinispan-embedded/pom.xml",
+        "jetty-infinispan/infinispan-remote-query/pom.xml",
+        "jetty-infinispan/infinispan-remote/pom.xml",
+        "jetty-infinispan/pom.xml",
+        "jetty-io/pom.xml",
+        "jetty-jaas/pom.xml",
+        "jetty-jaspi/pom.xml",
+        "jetty-jmx/pom.xml",
+        "jetty-jndi/pom.xml",
+        "jetty-jspc-maven-plugin/pom.xml",
+        "jetty-jspc-maven-plugin/src/it/package-root/pom.xml",
+        "jetty-jspc-maven-plugin/src/it/simple-jsp-fail/pom.xml",
+        "jetty-jspc-maven-plugin/src/it/simple-jsp/pom.xml",
+        "jetty-maven-plugin/pom.xml",
+        "jetty-maven-plugin/src/it/it-parent-pom/pom.xml",
+        "jetty-maven-plugin/src/it/javax-annotation-api/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-cdi-start-forked/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-maven-plugin-provided-module-dep/api/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-maven-plugin-provided-module-dep/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-maven-plugin-provided-module-dep/web/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-distro-mojo-it/jetty-simple-base/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-distro-mojo-it/jetty-simple-webapp/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-distro-mojo-it/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-forked-mojo-it/jetty-simple-base/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-forked-mojo-it/jetty-simple-webapp/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-forked-mojo-it/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-gwt-it/beer-client/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-gwt-it/beer-server/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-gwt-it/beer-shared/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-gwt-it/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-mojo-it/jetty-simple-base/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-mojo-it/jetty-simple-webapp/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-mojo-it/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-mojo-multi-module-single-war-it/common/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-mojo-multi-module-single-war-it/module/module-api/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-mojo-multi-module-single-war-it/module/module-impl/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-mojo-multi-module-single-war-it/module/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-mojo-multi-module-single-war-it/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-mojo-multi-module-single-war-it/webapp-war/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-war-distro-mojo-it/jetty-simple-base/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-war-distro-mojo-it/jetty-simple-webapp/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-war-distro-mojo-it/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-war-forked-mojo-it/jetty-simple-base/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-war-forked-mojo-it/jetty-simple-webapp/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-war-forked-mojo-it/pom.xml",
+        "jetty-maven-plugin/src/it/jetty-start-war-mojo-it/pom.xml",
+        "jetty-memcached/jetty-memcached-sessions/pom.xml",
+        "jetty-memcached/pom.xml",
+        "jetty-nosql/pom.xml",
+        "jetty-openid/pom.xml",
+        "jetty-osgi/jetty-osgi-alpn/pom.xml",
+        "jetty-osgi/jetty-osgi-boot-jsp/pom.xml",
+        "jetty-osgi/jetty-osgi-boot-warurl/pom.xml",
+        "jetty-osgi/jetty-osgi-boot/pom.xml",
+        "jetty-osgi/jetty-osgi-httpservice/pom.xml",
+        "jetty-osgi/pom.xml",
+        "jetty-osgi/test-jetty-osgi-context/pom.xml",
+        "jetty-osgi/test-jetty-osgi-fragment/pom.xml",
+        "jetty-osgi/test-jetty-osgi-server/pom.xml",
+        "jetty-osgi/test-jetty-osgi-webapp/pom.xml",
+        "jetty-osgi/test-jetty-osgi/pom.xml",
+        "jetty-plus/pom.xml",
+        "jetty-proxy/pom.xml",
+        "jetty-quickstart/pom.xml",
+        "jetty-rewrite/pom.xml",
+        "jetty-runner/pom.xml",
+        "jetty-runner/src/it/test-jar-manifest/pom.xml",
+        "jetty-security/pom.xml",
+        "jetty-server/pom.xml",
+        "jetty-servlet/pom.xml",
+        "jetty-servlets/pom.xml",
+        "jetty-spring/pom.xml",
+        "jetty-start/pom.xml",
+        "jetty-unixsocket/jetty-unixsocket-client/pom.xml",
+        "jetty-unixsocket/jetty-unixsocket-common/pom.xml",
+        "jetty-unixsocket/jetty-unixsocket-server/pom.xml",
+        "jetty-unixsocket/pom.xml",
+        "jetty-util-ajax/pom.xml",
+        "jetty-util/pom.xml",
+        "jetty-webapp/pom.xml",
+        "jetty-websocket/pom.xml",
+        "jetty-websocket/websocket-core/pom.xml",
+        "jetty-websocket/websocket-javax-client/pom.xml",
+        "jetty-websocket/websocket-javax-common/pom.xml",
+        "jetty-websocket/websocket-javax-server/pom.xml",
+        "jetty-websocket/websocket-javax-tests/pom.xml",
+        "jetty-websocket/websocket-jetty-api/pom.xml",
+        "jetty-websocket/websocket-jetty-client/pom.xml",
+        "jetty-websocket/websocket-jetty-common/pom.xml",
+        "jetty-websocket/websocket-jetty-server/pom.xml",
+        "jetty-websocket/websocket-jetty-tests/pom.xml",
+        "jetty-websocket/websocket-servlet/pom.xml",
+        "jetty-xml/pom.xml",
+        "pom.xml",
+        "tests/jetty-http-tools/pom.xml",
+        "tests/jetty-jmh/pom.xml",
+        "tests/pom.xml",
+        "tests/test-distribution/pom.xml",
+        "tests/test-http-client-transport/pom.xml",
+        "tests/test-integration/pom.xml",
+        "tests/test-jmx/jmx-webapp-it/pom.xml",
+        "tests/test-jmx/jmx-webapp/pom.xml",
+        "tests/test-jmx/pom.xml",
+        "tests/test-loginservice/pom.xml",
+        "tests/test-quickstart/pom.xml",
+        "tests/test-sessions/pom.xml",
+        "tests/test-sessions/test-file-sessions/pom.xml",
+        "tests/test-sessions/test-gcloud-sessions/pom.xml",
+        "tests/test-sessions/test-hazelcast-sessions/pom.xml",
+        "tests/test-sessions/test-infinispan-sessions/pom.xml",
+        "tests/test-sessions/test-jdbc-sessions/pom.xml",
+        "tests/test-sessions/test-memcached-sessions/pom.xml",
+        "tests/test-sessions/test-mongodb-sessions/pom.xml",
+        "tests/test-sessions/test-sessions-common/pom.xml",
+        "tests/test-webapps/pom.xml",
+        "tests/test-webapps/test-cdi-common-webapp/pom.xml",
+        "tests/test-webapps/test-felix-webapp/pom.xml",
+        "tests/test-webapps/test-http2-webapp/pom.xml",
+        "tests/test-webapps/test-jaas-webapp/pom.xml",
+        "tests/test-webapps/test-jetty-webapp/pom.xml",
+        "tests/test-webapps/test-jndi-webapp/pom.xml",
+        "tests/test-webapps/test-mock-resources/pom.xml",
+        "tests/test-webapps/test-owb-cdi-webapp/pom.xml",
+        "tests/test-webapps/test-proxy-webapp/pom.xml",
+        "tests/test-webapps/test-servlet-spec/pom.xml",
+        "tests/test-webapps/test-servlet-spec/test-container-initializer/pom.xml",
+        "tests/test-webapps/test-servlet-spec/test-spec-webapp/pom.xml",
+        "tests/test-webapps/test-servlet-spec/test-web-fragment/pom.xml",
+        "tests/test-webapps/test-simple-webapp/pom.xml",
+        "tests/test-webapps/test-webapp-rfc2616/pom.xml",
+        "tests/test-webapps/test-weld-cdi-webapp/pom.xml"
+      ],
+      "nested_pom_count": 173,
+      "nested_pom_details_when_no_root_pom": [],
+      "root_gradle_files": [],
+      "nested_gradle_paths": [],
+      "root_gradle_settings": [],
+      "indicative_category": "maven_modules_declared",
+      "indicative_conclusion": "Maven avec modules déclarés dans le POM racine ou ses profils ; contre-indice au périmètre mono-module à ce HEAD."
+    },
+    {
+      "project": "facebook@buck",
+      "repository": "data/raw/rtptorrent/MSR2/repo/facebook@buck",
+      "head_sha": "70ea3111863ca35b5b44ba12645c88d1be6f6ee8",
+      "root_files": [
+        ".buck-eden-bindmounts",
+        ".buckconfig",
+        ".buckjavaargs",
+        ".buckrelease",
+        ".editorconfig",
+        ".gitattributes",
+        ".gitignore",
+        ".inferconfig",
+        ".travis.yml",
+        "BUCK",
+        "CODE_OF_CONDUCT.md",
+        "CONTRIBUTING.md",
+        "LICENSE",
+        "README.md",
+        "appveyor.yml",
+        "buck-parser-py.iml",
+        "buck.iml",
+        "build.xml",
+        "jitpack.yml",
+        "windows_cxx_support.txt",
+        "windows_failures.txt"
+      ],
+      "root_build_files": [
+        ".buckconfig",
+        "BUCK",
+        "build.xml"
+      ],
+      "root_pom": null,
+      "pom_paths": [],
+      "nested_pom_count": 0,
+      "nested_pom_details_when_no_root_pom": [],
+      "root_gradle_files": [],
+      "nested_gradle_paths": [],
+      "root_gradle_settings": [],
+      "indicative_category": "no_maven_or_gradle_manifest_found",
+      "indicative_conclusion": "Aucun pom.xml ni manifeste Gradle racine trouvé ; ce constat au HEAD ne renseigne pas les anciens builds."
+    },
+    {
+      "project": "Graylog2@graylog2-server",
+      "repository": "data/raw/rtptorrent/MSR2/repo/Graylog2@graylog2-server",
+      "head_sha": "cb33786987e845aed42956bed67a335c2b91471c",
+      "root_files": [
+        ".editorconfig",
+        ".gitignore",
+        ".mailmap",
+        ".travis.yml",
+        "AUTHORS",
+        "CODE_OF_CONDUCT.md",
+        "CONTRIBUTING.md",
+        "COPYING",
+        "README.markdown",
+        "SECURITY.md",
+        "UPGRADING.rst",
+        "manifest.mf",
+        "pom.xml"
+      ],
+      "root_build_files": [
+        "pom.xml"
+      ],
+      "root_pom": {
+        "path": "pom.xml",
+        "artifact_id": "graylog-parent",
+        "packaging": "pom",
+        "modules": [
+          "graylog-project-parent",
+          "graylog-plugin-parent",
+          "graylog-plugin-archetype"
+        ],
+        "profile_modules": []
+      },
+      "pom_paths": [
+        "graylog-plugin-archetype/pom.xml",
+        "graylog-plugin-archetype/src/main/resources/archetype-resources/pom.xml",
+        "graylog-plugin-parent/graylog-plugin-web-parent/pom.xml",
+        "graylog-plugin-parent/pom.xml",
+        "graylog-project-parent/pom.xml",
+        "graylog2-server/pom.xml",
+        "integration-tests/pom.xml",
+        "pom.xml"
+      ],
+      "nested_pom_count": 7,
+      "nested_pom_details_when_no_root_pom": [],
+      "root_gradle_files": [],
+      "nested_gradle_paths": [],
+      "root_gradle_settings": [],
+      "indicative_category": "maven_modules_declared",
+      "indicative_conclusion": "Maven avec modules déclarés dans le POM racine ou ses profils ; contre-indice au périmètre mono-module à ce HEAD."
+    },
+    {
+      "project": "jcabi@jcabi-github",
+      "repository": "data/raw/rtptorrent/MSR2/repo/jcabi@jcabi-github",
+      "head_sha": "8ab3fa408526fcfc2acaf36b19ab020cad57ac25",
+      "root_files": [
+        ".0pdd.yml",
+        ".gitattributes",
+        ".gitignore",
+        ".pdd",
+        ".rultor.yml",
+        ".travis.yml",
+        "LICENSE.txt",
+        "README.md",
+        "appveyor.yml",
+        "pom.xml"
+      ],
+      "root_build_files": [
+        "pom.xml"
+      ],
+      "root_pom": {
+        "path": "pom.xml",
+        "artifact_id": "jcabi-github",
+        "packaging": "jar",
+        "modules": [],
+        "profile_modules": []
+      },
+      "pom_paths": [
+        "examples/search-repos/pom.xml",
+        "pom.xml",
+        "src/it/basic-usage/pom.xml",
+        "src/it/fat-jar/pom.xml"
+      ],
+      "nested_pom_count": 3,
+      "nested_pom_details_when_no_root_pom": [],
+      "root_gradle_files": [],
+      "nested_gradle_paths": [],
+      "root_gradle_settings": [],
+      "indicative_category": "root_pom_requires_review",
+      "indicative_conclusion": "POM racine sans module déclaré mais autres manifestes présents ; distinguer exemples, tests d’intégration et véritables modules avant de conclure."
+    },
+    {
+      "project": "jOOQ@jOOQ",
+      "repository": "data/raw/rtptorrent/MSR2/repo/jOOQ@jOOQ",
+      "head_sha": "6bdaee9d4285c3f14ad4336138f8d73a968fcafa",
+      "root_files": [
+        ".gitignore",
+        ".travis.yml",
+        "CONTRIBUTING.md",
+        "LICENSE",
+        "README.md",
+        "authors.txt",
+        "pom.xml"
+      ],
+      "root_build_files": [
+        "pom.xml"
+      ],
+      "root_pom": {
+        "path": "pom.xml",
+        "artifact_id": "jooq-parent",
+        "packaging": "pom",
+        "modules": [
+          "jOOQ",
+          "jOOQ-checker",
+          "jOOQ-meta",
+          "jOOQ-meta-extensions",
+          "jOOQ-codegen",
+          "jOOQ-codegen-maven",
+          "jOOQ-scala_2.13",
+          "jOOQ-xtend"
+        ],
+        "profile_modules": [
+          {
+            "profile_id": "all-modules",
+            "modules": [
+              "jOOQ-examples"
+            ]
+          }
+        ]
+      },
+      "pom_paths": [
+        "jOOQ-checker/pom.xml",
+        "jOOQ-codegen-maven/pom.xml",
+        "jOOQ-codegen/pom.xml",
+        "jOOQ-examples/jOOQ-academy/pom.xml",
+        "jOOQ-examples/jOOQ-checker-framework-example/pom.xml",
+        "jOOQ-examples/jOOQ-flyway-ddl-example/pom.xml",
+        "jOOQ-examples/jOOQ-flyway-example/pom.xml",
+        "jOOQ-examples/jOOQ-javaee-example/pom.xml",
+        "jOOQ-examples/jOOQ-javafx-example/pom.xml",
+        "jOOQ-examples/jOOQ-jpa-example-entities/pom.xml",
+        "jOOQ-examples/jOOQ-jpa-example/pom.xml",
+        "jOOQ-examples/jOOQ-kotlin-example/pom.xml",
+        "jOOQ-examples/jOOQ-oracle-example/pom.xml",
+        "jOOQ-examples/jOOQ-spark-chart-example/pom.xml",
+        "jOOQ-examples/jOOQ-spark-example/pom.xml",
+        "jOOQ-examples/jOOQ-spring-boot-example/pom.xml",
+        "jOOQ-examples/jOOQ-spring-example/pom.xml",
+        "jOOQ-examples/jOOQ-spring-guice-example/pom.xml",
+        "jOOQ-examples/pom.xml",
+        "jOOQ-meta-extensions/pom.xml",
+        "jOOQ-meta/pom.xml",
+        "jOOQ-scala_2.13/pom.xml",
+        "jOOQ-xtend/pom.xml",
+        "jOOQ/pom.xml",
+        "pom.xml"
+      ],
+      "nested_pom_count": 24,
+      "nested_pom_details_when_no_root_pom": [],
+      "root_gradle_files": [],
+      "nested_gradle_paths": [],
+      "root_gradle_settings": [],
+      "indicative_category": "maven_modules_declared",
+      "indicative_conclusion": "Maven avec modules déclarés dans le POM racine ou ses profils ; contre-indice au périmètre mono-module à ce HEAD."
+    },
+    {
+      "project": "jsprit@jsprit",
+      "repository": "data/raw/rtptorrent/MSR2/repo/jsprit@jsprit",
+      "head_sha": "74c3c6839bf64b6bbd73814397b06137be386a79",
+      "root_files": [
+        ".editorconfig",
+        ".gitignore",
+        ".travis.settings.xml",
+        ".travis.yml",
+        "CHANGELOG.md",
+        "CONTRIBUTORS.md",
+        "LICENSE.md",
+        "NOTICE.md",
+        "README.md",
+        "WHATS_NEW.md",
+        "pom.xml"
+      ],
+      "root_build_files": [
+        "pom.xml"
+      ],
+      "root_pom": {
+        "path": "pom.xml",
+        "artifact_id": "jsprit",
+        "packaging": "pom",
+        "modules": [
+          "jsprit-core",
+          "jsprit-analysis",
+          "jsprit-io",
+          "jsprit-examples",
+          "jsprit-instances"
+        ],
+        "profile_modules": [
+          {
+            "profile_id": "selected-build",
+            "modules": [
+              "jsprit-core",
+              "jsprit-io",
+              "jsprit-analysis"
+            ]
+          }
+        ]
+      },
+      "pom_paths": [
+        "jsprit-analysis/pom.xml",
+        "jsprit-core/pom.xml",
+        "jsprit-examples/pom.xml",
+        "jsprit-instances/pom.xml",
+        "jsprit-io/pom.xml",
+        "pom.xml"
+      ],
+      "nested_pom_count": 5,
+      "nested_pom_details_when_no_root_pom": [],
+      "root_gradle_files": [],
+      "nested_gradle_paths": [],
+      "root_gradle_settings": [],
+      "indicative_category": "maven_modules_declared",
+      "indicative_conclusion": "Maven avec modules déclarés dans le POM racine ou ses profils ; contre-indice au périmètre mono-module à ce HEAD."
+    },
+    {
+      "project": "julianhyde@optiq",
+      "repository": "data/raw/rtptorrent/MSR2/repo/julianhyde@optiq",
+      "head_sha": "d44bdfb4525646027006aba95d05a6f8100afd2a",
+      "root_files": [
+        ".gitattributes",
+        ".gitignore",
+        ".travis.yml",
+        "HISTORY.md",
+        "HOWTO.md",
+        "INCUBATOR_PROPOSAL.md",
+        "LICENSE",
+        "MODEL.md",
+        "NOTICE",
+        "README-old.md",
+        "README.md",
+        "REFERENCE.md",
+        "pom.xml",
+        "sqlline",
+        "sqlline.bat"
+      ],
+      "root_build_files": [
+        "pom.xml"
+      ],
+      "root_pom": {
+        "path": "pom.xml",
+        "artifact_id": "optiq-parent",
+        "packaging": "pom",
+        "modules": [
+          "avatica",
+          "core",
+          "mongodb",
+          "plus",
+          "spark",
+          "splunk",
+          "ubenchmark"
+        ],
+        "profile_modules": []
+      },
+      "pom_paths": [
+        "avatica/pom.xml",
+        "core/pom.xml",
+        "mongodb/pom.xml",
+        "plus/pom.xml",
+        "pom.xml",
+        "spark/pom.xml",
+        "splunk/pom.xml",
+        "ubenchmark/pom.xml"
+      ],
+      "nested_pom_count": 7,
+      "nested_pom_details_when_no_root_pom": [],
+      "root_gradle_files": [],
+      "nested_gradle_paths": [],
+      "root_gradle_settings": [],
+      "indicative_category": "maven_modules_declared",
+      "indicative_conclusion": "Maven avec modules déclarés dans le POM racine ou ses profils ; contre-indice au périmètre mono-module à ce HEAD."
+    },
+    {
+      "project": "l0rdn1kk0n@wicket-bootstrap",
+      "repository": "data/raw/rtptorrent/MSR2/repo/l0rdn1kk0n@wicket-bootstrap",
+      "head_sha": "bf03385e4335109ea04a8f524a6d89382c6ee5fd",
+      "root_files": [
+        ".editorconfig",
+        ".gitignore",
+        ".travis.yml",
+        "README.md",
+        "UPGRADING.md",
+        "pom.xml"
+      ],
+      "root_build_files": [
+        "pom.xml"
+      ],
+      "root_pom": {
+        "path": "pom.xml",
+        "artifact_id": "bootstrap-parent",
+        "packaging": "pom",
+        "modules": [
+          "bootstrap-core",
+          "bootstrap-extensions",
+          "bootstrap-themes",
+          "bootstrap-less",
+          "bootstrap-samples",
+          "bootstrap-common-tests"
+        ],
+        "profile_modules": []
+      },
+      "pom_paths": [
+        "bootstrap-common-tests/pom.xml",
+        "bootstrap-core/pom.xml",
+        "bootstrap-extensions/pom.xml",
+        "bootstrap-less/pom.xml",
+        "bootstrap-samples/pom.xml",
+        "bootstrap-themes/pom.xml",
+        "pom.xml"
+      ],
+      "nested_pom_count": 6,
+      "nested_pom_details_when_no_root_pom": [],
+      "root_gradle_files": [],
+      "nested_gradle_paths": [],
+      "root_gradle_settings": [],
+      "indicative_category": "maven_modules_declared",
+      "indicative_conclusion": "Maven avec modules déclarés dans le POM racine ou ses profils ; contre-indice au périmètre mono-module à ce HEAD."
+    },
+    {
+      "project": "neuland@jade4j",
+      "repository": "data/raw/rtptorrent/MSR2/repo/neuland@jade4j",
+      "head_sha": "5ce00de9e59bfad83feb90ceba88a6939f8373c5",
+      "root_files": [
+        ".gitignore",
+        ".travis.yml",
+        "History.md",
+        "LICENSE",
+        "README.md",
+        "mvn-release.sh",
+        "pom.xml"
+      ],
+      "root_build_files": [
+        "pom.xml"
+      ],
+      "root_pom": {
+        "path": "pom.xml",
+        "artifact_id": "jade4j",
+        "packaging": "jar",
+        "modules": [],
+        "profile_modules": []
+      },
+      "pom_paths": [
+        "pom.xml"
+      ],
+      "nested_pom_count": 0,
+      "nested_pom_details_when_no_root_pom": [],
+      "root_gradle_files": [],
+      "nested_gradle_paths": [],
+      "root_gradle_settings": [],
+      "indicative_category": "maven_single_module_indication",
+      "indicative_conclusion": "Un seul pom.xml, sans module déclaré : indice favorable à Maven mono-module à ce HEAD, à confirmer sur les commits étudiés."
+    },
+    {
+      "project": "SonarSource@sonarqube",
+      "repository": "data/raw/rtptorrent/MSR2/repo/SonarSource@sonarqube",
+      "head_sha": "f7ff7387c54343e3d817edd70b51752b59a17038",
+      "root_files": [
+        ".cirrus.yml",
+        ".dockerignore",
+        ".gitignore",
+        ".travis.yml",
+        "HEADER",
+        "LICENSE.txt",
+        "NOTICE.txt",
+        "README.md",
+        "build.gradle",
+        "build.sh",
+        "debug-server.sh",
+        "enable-organizations.sh",
+        "gradle.properties",
+        "gradlew",
+        "gradlew.bat",
+        "logs.sh",
+        "settings.gradle",
+        "start.sh",
+        "stop.sh",
+        "travis.sh"
+      ],
+      "root_build_files": [
+        "build.gradle",
+        "gradlew",
+        "gradlew.bat",
+        "settings.gradle"
+      ],
+      "root_pom": null,
+      "pom_paths": [
+        "server/sonar-ce/src/test/plugins/pom.xml",
+        "server/sonar-ce/src/test/plugins/sonar-test-plugin/pom.xml",
+        "server/sonar-ce/src/test/plugins/sonar-test2-plugin/pom.xml",
+        "server/sonar-webserver-api/src/test/projects/fake-report-plugin/pom.xml",
+        "server/sonar-webserver-api/src/test/projects/fake-sqale-plugin/pom.xml",
+        "server/sonar-webserver-api/src/test/projects/fake-views-plugin/pom.xml",
+        "server/sonar-webserver-api/src/test/projects/pom.xml",
+        "server/sonar-webserver-api/src/test/projects/test-base-plugin-v2/pom.xml",
+        "server/sonar-webserver-api/src/test/projects/test-base-plugin/pom.xml",
+        "server/sonar-webserver-api/src/test/projects/test-extend-plugin/pom.xml",
+        "server/sonar-webserver-api/src/test/projects/test-libs-plugin/pom.xml",
+        "server/sonar-webserver-api/src/test/projects/test-require-plugin/pom.xml",
+        "server/sonar-webserver-api/src/test/projects/test-requirenew-plugin/pom.xml",
+        "sonar-core/src/test/projects/base-plugin/pom.xml",
+        "sonar-core/src/test/projects/dependent-plugin/pom.xml",
+        "sonar-core/src/test/projects/pom.xml",
+        "sonar-scanner-engine/src/test/resources/org/sonar/scanner/scan/ProjectReactorBuilderTest/multi-module-pom-in-root/module1/pom.xml",
+        "sonar-scanner-engine/src/test/resources/org/sonar/scanner/scan/ProjectReactorBuilderTest/multi-module-pom-in-root/pom.xml"
+      ],
+      "nested_pom_count": 18,
+      "nested_pom_details_when_no_root_pom": [
+        {
+          "path": "server/sonar-ce/src/test/plugins/pom.xml",
+          "artifact_id": "parent",
+          "packaging": "pom",
+          "modules": [
+            "test-base-plugin"
+          ],
+          "profile_modules": []
+        },
+        {
+          "path": "server/sonar-ce/src/test/plugins/sonar-test-plugin/pom.xml",
+          "artifact_id": "sonar-test-plugin",
+          "packaging": "sonar-plugin",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "server/sonar-ce/src/test/plugins/sonar-test2-plugin/pom.xml",
+          "artifact_id": "sonar-test2-plugin",
+          "packaging": "sonar-plugin",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "server/sonar-webserver-api/src/test/projects/fake-report-plugin/pom.xml",
+          "artifact_id": "fake-report-plugin",
+          "packaging": "sonar-plugin",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "server/sonar-webserver-api/src/test/projects/fake-sqale-plugin/pom.xml",
+          "artifact_id": "fake-sqale-plugin",
+          "packaging": "sonar-plugin",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "server/sonar-webserver-api/src/test/projects/fake-views-plugin/pom.xml",
+          "artifact_id": "fake-views-plugin",
+          "packaging": "sonar-plugin",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "server/sonar-webserver-api/src/test/projects/pom.xml",
+          "artifact_id": "parent",
+          "packaging": "pom",
+          "modules": [
+            "test-base-plugin",
+            "test-base-plugin-v2",
+            "test-core-plugin",
+            "test-extend-plugin",
+            "test-libs-plugin",
+            "test-require-plugin",
+            "test-requirenew-plugin",
+            "fake-report-plugin",
+            "fake-sqale-plugin",
+            "fake-views-plugin"
+          ],
+          "profile_modules": []
+        },
+        {
+          "path": "server/sonar-webserver-api/src/test/projects/test-base-plugin-v2/pom.xml",
+          "artifact_id": "test-base-plugin",
+          "packaging": "sonar-plugin",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "server/sonar-webserver-api/src/test/projects/test-base-plugin/pom.xml",
+          "artifact_id": "test-base-plugin",
+          "packaging": "sonar-plugin",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "server/sonar-webserver-api/src/test/projects/test-extend-plugin/pom.xml",
+          "artifact_id": "test-extend-plugin",
+          "packaging": "sonar-plugin",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "server/sonar-webserver-api/src/test/projects/test-libs-plugin/pom.xml",
+          "artifact_id": "test-libs-plugin",
+          "packaging": "sonar-plugin",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "server/sonar-webserver-api/src/test/projects/test-require-plugin/pom.xml",
+          "artifact_id": "test-require-plugin",
+          "packaging": "sonar-plugin",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "server/sonar-webserver-api/src/test/projects/test-requirenew-plugin/pom.xml",
+          "artifact_id": "test-requirenew-plugin",
+          "packaging": "sonar-plugin",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "sonar-core/src/test/projects/base-plugin/pom.xml",
+          "artifact_id": "base-plugin",
+          "packaging": "sonar-plugin",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "sonar-core/src/test/projects/dependent-plugin/pom.xml",
+          "artifact_id": "dependent-plugin",
+          "packaging": "sonar-plugin",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "sonar-core/src/test/projects/pom.xml",
+          "artifact_id": "parent",
+          "packaging": "pom",
+          "modules": [
+            "base-plugin",
+            "dependent-plugin"
+          ],
+          "profile_modules": []
+        },
+        {
+          "path": "sonar-scanner-engine/src/test/resources/org/sonar/scanner/scan/ProjectReactorBuilderTest/multi-module-pom-in-root/module1/pom.xml",
+          "artifact_id": null,
+          "packaging": "jar (implicit)",
+          "modules": [],
+          "profile_modules": []
+        },
+        {
+          "path": "sonar-scanner-engine/src/test/resources/org/sonar/scanner/scan/ProjectReactorBuilderTest/multi-module-pom-in-root/pom.xml",
+          "artifact_id": null,
+          "packaging": "jar (implicit)",
+          "modules": [],
+          "profile_modules": []
+        }
+      ],
+      "root_gradle_files": [
+        "build.gradle",
+        "gradlew",
+        "gradlew.bat",
+        "settings.gradle"
+      ],
+      "nested_gradle_paths": [
+        "plugins/build.gradle",
+        "plugins/sonar-xoo-plugin/build.gradle",
+        "server/build.gradle",
+        "server/sonar-auth-common/build.gradle",
+        "server/sonar-auth-github/build.gradle",
+        "server/sonar-auth-gitlab/build.gradle",
+        "server/sonar-auth-ldap/build.gradle",
+        "server/sonar-auth-saml/build.gradle",
+        "server/sonar-ce-common/build.gradle",
+        "server/sonar-ce-task-projectanalysis/build.gradle",
+        "server/sonar-ce-task/build.gradle",
+        "server/sonar-ce/build.gradle",
+        "server/sonar-db-core/build.gradle",
+        "server/sonar-db-dao/build.gradle",
+        "server/sonar-db-migration/build.gradle",
+        "server/sonar-docs/build.gradle",
+        "server/sonar-main/build.gradle",
+        "server/sonar-process/build.gradle",
+        "server/sonar-server-common/build.gradle",
+        "server/sonar-web/build.gradle",
+        "server/sonar-webserver-api/build.gradle",
+        "server/sonar-webserver-auth/build.gradle",
+        "server/sonar-webserver-core/build.gradle",
+        "server/sonar-webserver-es/build.gradle",
+        "server/sonar-webserver-webapi/build.gradle",
+        "server/sonar-webserver-ws/build.gradle",
+        "server/sonar-webserver/build.gradle",
+        "sonar-application/build.gradle",
+        "sonar-check-api/build.gradle",
+        "sonar-core/build.gradle",
+        "sonar-duplications/build.gradle",
+        "sonar-markdown/build.gradle",
+        "sonar-plugin-api-impl/build.gradle",
+        "sonar-plugin-api/build.gradle",
+        "sonar-scanner-engine-shaded/build.gradle",
+        "sonar-scanner-engine/build.gradle",
+        "sonar-scanner-protocol/build.gradle",
+        "sonar-shutdowner/build.gradle",
+        "sonar-testing-harness/build.gradle",
+        "sonar-testing-ldap/build.gradle",
+        "sonar-ws-generator/build.gradle",
+        "sonar-ws/build.gradle"
+      ],
+      "root_gradle_settings": [
+        {
+          "path": "settings.gradle",
+          "include_lines": [
+            "include 'plugins:sonar-xoo-plugin'",
+            "include 'server:sonar-auth-common'",
+            "include 'server:sonar-auth-github'",
+            "include 'server:sonar-auth-gitlab'",
+            "include 'server:sonar-auth-ldap'",
+            "include 'server:sonar-auth-saml'",
+            "include 'server:sonar-ce'",
+            "include 'server:sonar-ce-common'",
+            "include 'server:sonar-ce-task'",
+            "include 'server:sonar-ce-task-projectanalysis'",
+            "include 'server:sonar-db-core'",
+            "include 'server:sonar-db-dao'",
+            "include 'server:sonar-db-migration'",
+            "include 'server:sonar-main'",
+            "include 'server:sonar-process'",
+            "include 'server:sonar-server-common'",
+            "include 'server:sonar-web'",
+            "include 'server:sonar-webserver'",
+            "include 'server:sonar-webserver-api'",
+            "include 'server:sonar-webserver-auth'",
+            "include 'server:sonar-webserver-core'",
+            "include 'server:sonar-webserver-es'",
+            "include 'server:sonar-webserver-webapi'",
+            "include 'server:sonar-webserver-ws'",
+            "include 'sonar-application'",
+            "include 'sonar-check-api'",
+            "include 'sonar-core'",
+            "include 'sonar-duplications'",
+            "include 'sonar-markdown'",
+            "include 'sonar-plugin-api'",
+            "include 'sonar-plugin-api-impl'",
+            "include 'sonar-scanner-engine'",
+            "include 'sonar-scanner-engine-shaded'",
+            "include 'sonar-scanner-protocol'",
+            "include 'sonar-shutdowner'",
+            "include 'sonar-testing-harness'",
+            "include 'sonar-testing-ldap'",
+            "include 'sonar-ws'",
+            "include 'sonar-ws-generator'"
+          ]
+        }
+      ],
+      "indicative_category": "gradle_root_present",
+      "indicative_conclusion": "Manifestes Gradle à la racine ; compatibilité avec le périmètre Maven non établie à ce HEAD."
+    },
+    {
+      "project": "square@okhttp",
+      "repository": "data/raw/rtptorrent/MSR2/repo/square@okhttp",
+      "head_sha": "8511ee127f97f8cef2c382740b9cb6675d6ccae7",
+      "root_files": [
+        ".gitignore",
+        ".gitmodules",
+        ".travis.yml",
+        "BUG-BOUNTY.md",
+        "CHANGELOG.md",
+        "CONTRIBUTING.md",
+        "LICENSE.txt",
+        "README.md",
+        "build.gradle",
+        "deploy_website.sh",
+        "gradle.properties",
+        "gradlew",
+        "gradlew.bat",
+        "mkdocs.yml",
+        "settings.gradle"
+      ],
+      "root_build_files": [
+        "build.gradle",
+        "gradlew",
+        "gradlew.bat",
+        "settings.gradle"
+      ],
+      "root_pom": null,
+      "pom_paths": [],
+      "nested_pom_count": 0,
+      "nested_pom_details_when_no_root_pom": [],
+      "root_gradle_files": [
+        "build.gradle",
+        "gradlew",
+        "gradlew.bat",
+        "settings.gradle"
+      ],
+      "nested_gradle_paths": [
+        "android-test/build.gradle",
+        "android-test/settings.gradle",
+        "mockwebserver/build.gradle",
+        "okcurl/build.gradle",
+        "okhttp-brotli/build.gradle",
+        "okhttp-dnsoverhttps/build.gradle",
+        "okhttp-hpacktests/build.gradle",
+        "okhttp-logging-interceptor/build.gradle",
+        "okhttp-sse/build.gradle",
+        "okhttp-testing-support/build.gradle",
+        "okhttp-tls/build.gradle",
+        "okhttp-urlconnection/build.gradle",
+        "okhttp/build.gradle",
+        "samples/crawler/build.gradle",
+        "samples/guide/build.gradle",
+        "samples/simple-client/build.gradle",
+        "samples/slack/build.gradle",
+        "samples/static-server/build.gradle",
+        "samples/unixdomainsockets/build.gradle"
+      ],
+      "root_gradle_settings": [
+        {
+          "path": "settings.gradle",
+          "include_lines": [
+            "include ':mockwebserver'",
+            "include ':android-test'",
+            "include ':okcurl'",
+            "include ':okhttp'",
+            "include ':okhttp-brotli'",
+            "include ':okhttp-dnsoverhttps'",
+            "include ':okhttp-hpacktests'",
+            "include ':okhttp-logging-interceptor'",
+            "include ':okhttp-sse'",
+            "include ':okhttp-testing-support'",
+            "include ':okhttp-tls'",
+            "include ':okhttp-urlconnection'",
+            "include ':samples:crawler'",
+            "include ':samples:guide'",
+            "include ':samples:simple-client'",
+            "include ':samples:slack'",
+            "include ':samples:static-server'",
+            "include ':samples:unixdomainsockets'"
+          ]
+        }
+      ],
+      "indicative_category": "gradle_root_present",
+      "indicative_conclusion": "Manifestes Gradle à la racine ; compatibilité avec le périmètre Maven non établie à ce HEAD."
+    },
+    {
+      "project": "thinkaurelius@titan",
+      "repository": "data/raw/rtptorrent/MSR2/repo/thinkaurelius@titan",
+      "head_sha": "ee226e52415b8bf43b700afac75fa5b9767993a5",
+      "root_files": [
+        ".gitignore",
+        "BUILDING.md",
+        "CHANGELOG.asc",
+        "LICENSE.txt",
+        "NOTICE.txt",
+        "README.textile",
+        "RELEASING.md",
+        "TESTING.md",
+        "UPGRADE.asc",
+        "jre6.xslt",
+        "pom.xml"
+      ],
+      "root_build_files": [
+        "pom.xml"
+      ],
+      "root_pom": {
+        "path": "pom.xml",
+        "artifact_id": "titan",
+        "packaging": "pom",
+        "modules": [
+          "titan-core",
+          "titan-test",
+          "titan-berkeleyje",
+          "titan-cassandra",
+          "titan-hadoop-parent",
+          "titan-hbase-parent",
+          "titan-es",
+          "titan-lucene",
+          "titan-all",
+          "titan-dist",
+          "titan-doc",
+          "titan-solr"
+        ],
+        "profile_modules": []
+      },
+      "pom_paths": [
+        "pom.xml",
+        "titan-all/pom.xml",
+        "titan-berkeleyje/pom.xml",
+        "titan-cassandra/pom.xml",
+        "titan-core/pom.xml",
+        "titan-dist/pom.xml",
+        "titan-dist/titan-dist-hadoop-1/pom.xml",
+        "titan-dist/titan-dist-hadoop-2/pom.xml",
+        "titan-doc/pom.xml",
+        "titan-es/pom.xml",
+        "titan-hadoop-parent/pom.xml",
+        "titan-hadoop-parent/titan-hadoop-1/pom.xml",
+        "titan-hadoop-parent/titan-hadoop-2/pom.xml",
+        "titan-hadoop-parent/titan-hadoop-core/pom.xml",
+        "titan-hadoop-parent/titan-hadoop/pom.xml",
+        "titan-hbase-parent/pom.xml",
+        "titan-hbase-parent/titan-hbase-094/pom.xml",
+        "titan-hbase-parent/titan-hbase-096/pom.xml",
+        "titan-hbase-parent/titan-hbase-098/pom.xml",
+        "titan-hbase-parent/titan-hbase-10/pom.xml",
+        "titan-hbase-parent/titan-hbase-core/pom.xml",
+        "titan-hbase-parent/titan-hbase/pom.xml",
+        "titan-lucene/pom.xml",
+        "titan-rexster/pom.xml",
+        "titan-solr/pom.xml",
+        "titan-test/pom.xml"
+      ],
+      "nested_pom_count": 25,
+      "nested_pom_details_when_no_root_pom": [],
+      "root_gradle_files": [],
+      "nested_gradle_paths": [],
+      "root_gradle_settings": [],
+      "indicative_category": "maven_modules_declared",
+      "indicative_conclusion": "Maven avec modules déclarés dans le POM racine ou ses profils ; contre-indice au périmètre mono-module à ce HEAD."
+    }
+  ]
+}

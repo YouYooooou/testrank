@@ -1,0 +1,229 @@
+{
+  "verified_at_utc": "2026-11-04T17:45:13.028900+00:00",
+  "method": "Independent stdlib SQL/XML/hash/Git recoupments, no production parser/feature functions",
+  "snapshot_sha256": "a719f48aa42536846ef6d3a0bba1f20000db54316ba9e0662190261948938c1d",
+  "retry_protocol_sha256": "416aaefae7b9365501e3b729e05539a71878c90eddbf221662b9602599c307e8",
+  "old_rows_preserved_including_failed_attempt": {
+    "runs": 8,
+    "run_reports": 23,
+    "observations": 23,
+    "provenance": 32,
+    "decisions": 5
+  },
+  "original_seven_runs_preserved": {
+    "runs": 7,
+    "run_reports": 23,
+    "observations": 23,
+    "provenance": 28,
+    "decisions": 4
+  },
+  "retained_failed_attempt": {
+    "run_id": "jade-20261104-01-12a7ee7",
+    "state": "no_reports_nonzero_exit",
+    "report_count": 0,
+    "class_failure_label": null
+  },
+  "runs": [
+    {
+      "run_id": "jade-20261104-r1-12a7ee7",
+      "head_sha": "12a7ee75382229da9019c878e821189a73c56a3f",
+      "first_parent": "b1b95a403c12d41ead35e9c050d1336f313d6dbc",
+      "actual_reported_class_order": [
+        "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+        "de.neuland.jade4j.util.ArgumentSplitterTest",
+        "de.neuland.jade4j.util.JadeEscapeTest"
+      ],
+      "prior_observations_per_class": 0,
+      "methods": [
+        {
+          "classname": "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+          "name": "convert",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.022
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeBlocksInCurlyBraces",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.005
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "testSplit",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeDoubleQuotedParameterWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeSingleQuotedParametersWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeNumberOfParametersWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.JadeEscapeTest",
+          "name": "testEscape",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.115
+        }
+      ],
+      "decision_sha256": "df6881eedaf795259f2380a547453d817697977ee55a73734aa774bd0234e907",
+      "surefire_fork_count": 0
+    },
+    {
+      "run_id": "jade-20261104-r2-5ec464d",
+      "head_sha": "5ec464dce5a6850cce9d764d65a463a42ca90be2",
+      "first_parent": "12a7ee75382229da9019c878e821189a73c56a3f",
+      "actual_reported_class_order": [
+        "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+        "de.neuland.jade4j.util.ArgumentSplitterTest",
+        "de.neuland.jade4j.util.JadeEscapeTest"
+      ],
+      "prior_observations_per_class": 1,
+      "methods": [
+        {
+          "classname": "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+          "name": "convert",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.022
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeBlocksInCurlyBraces",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.002
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "testSplit",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeDoubleQuotedParameterWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeSingleQuotedParametersWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeNumberOfParametersWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.JadeEscapeTest",
+          "name": "testEscape",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.016
+        }
+      ],
+      "decision_sha256": "fff981ba3828d1240671c7b7804569a0d9c5b20570a3ee062d096ff81373d99e",
+      "surefire_fork_count": 0
+    },
+    {
+      "run_id": "jade-20261104-r3-bb914e5",
+      "head_sha": "bb914e57b23e0fd5485f5b971a711fe103839335",
+      "first_parent": "5ec464dce5a6850cce9d764d65a463a42ca90be2",
+      "actual_reported_class_order": [
+        "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+        "de.neuland.jade4j.util.ArgumentSplitterTest",
+        "de.neuland.jade4j.util.JadeEscapeTest"
+      ],
+      "prior_observations_per_class": 2,
+      "methods": [
+        {
+          "classname": "de.neuland.jade4j.parser.expression.BooleanUtilTest",
+          "name": "convert",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.018
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeBlocksInCurlyBraces",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "testSplit",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeDoubleQuotedParameterWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeSingleQuotedParametersWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.ArgumentSplitterTest",
+          "name": "shouldRecognizeNumberOfParametersWhenUsingDoubleQuotesAndSingleQuotes",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.0
+        },
+        {
+          "classname": "de.neuland.jade4j.util.JadeEscapeTest",
+          "name": "testEscape",
+          "status": "no_failure_reported",
+          "duration_seconds": 0.013
+        }
+      ],
+      "decision_sha256": "cfd4dad9b85c60e5ada0e367fa9352ec0258d3cab1ff12aa9ca4444d210a05a1",
+      "surefire_fork_count": 0
+    }
+  ],
+  "main_counts": {
+    "class_observations": 32,
+    "method_executions": 97,
+    "failures": 0,
+    "errors": 5,
+    "skipped": 0,
+    "runs": 11,
+    "reports": 32,
+    "decisions": 8
+  },
+  "new_batch_counts": {
+    "runs": 3,
+    "reports": 9,
+    "class_observations": 9,
+    "method_executions": 21,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "qualification_counts": {
+    "runs": 11,
+    "class_rows": 35,
+    "projects": 2,
+    "project_commit_groups": 9,
+    "eligible_class_rows": 24,
+    "eligible_commit_groups": 6,
+    "observed_failure_groups": 3
+  },
+  "no_failure_detection_metrics_invented": true,
+  "training_ready": false
+}
